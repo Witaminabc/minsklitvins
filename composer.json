@@ -1,0 +1,80 @@
+{
+    "name": "goldteamminsk/wordpress",
+    "description": "WordPress сайт с управлением плагинами через Composer",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Gold Team Minsk",
+            "email": "info@goldteamminsk.by"
+        }
+    ],
+    "repositories":[
+        {
+            "name": "wpackagist",
+            "type": "composer",
+            "url": "https://wpackagist.org",
+            "only": [
+                "wpackagist-plugin/*",
+                "wpackagist-theme/*"
+            ]
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "johnpbloch/wordpress": "^6.0",
+        "composer/installers": "^2.0",
+
+        "wpackagist-plugin/breadcrumb-navxt": "^7.2",
+        "wpackagist-plugin/classic-editor": "^1.6",
+        "wpackagist-plugin/custom-post-type-ui": "^1.15",
+        "wpackagist-plugin/cyr2lat": "^6.0",
+        "wpackagist-plugin/loco-translate": "^2.6",
+        "wpackagist-plugin/post-types-order": "^2.1",
+        "wpackagist-plugin/tinymce-advanced": "^5.9",
+        "wpackagist-plugin/duplicate-post": "^4.5",
+        "wpackagist-plugin/advanced-responsive-video-embedder": "^9.10",
+
+        "wpackagist-plugin/woocommerce": "^8.4",
+        "wpackagist-plugin/flexible-checkout-fields": "^3.5",
+        "wpackagist-plugin/wptelegram": "^4.0",
+
+        "wpackagist-plugin/speed-booster-pack": "^4.5",
+        "wpackagist-plugin/woo-preview-emails": "^2.2",
+        "wpackagist-plugin/remove-category-url": "^1.1"
+    },
+    "require-dev": {
+        "wp-cli/wp-cli": "^2.8"
+    },
+    "extra": {
+        "installer-paths": {
+            "wp-content/plugins/{$name}/": ["type:wordpress-plugin"],
+            "wp-content/themes/{$name}/": ["type:wordpress-theme"],
+            "wp-content/mu-plugins/{$name}/": ["type:wordpress-mu-plugin"]
+        },
+        "wordpress-install-dir": "wp"
+    },
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true,
+            "johnpbloch/wordpress-core-installer": true
+        },
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "platform-check": false
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "echo 'Установка завершена!'"
+        ],
+        "post-update-cmd": [
+            "echo 'Обновление завершено!'"
+        ]
+    },
+    "autoload": {
+        "psr-4": {
+            "GoldTeamMinsk\\": "app/"
+        }
+    }
+}

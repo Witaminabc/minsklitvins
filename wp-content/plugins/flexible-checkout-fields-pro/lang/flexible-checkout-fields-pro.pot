@@ -1,0 +1,813 @@
+# Copyright (C) 2022 WP Desk
+# This file is distributed under the same license as the Flexible Checkout Fields PRO plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Flexible Checkout Fields PRO 3.2.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/flexible-checkout-fields-pro\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2022-02-09T15:26:18+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.4.0\n"
+"X-Domain: flexible-checkout-fields-pro\n"
+
+#. Plugin Name of the plugin
+msgid "Flexible Checkout Fields PRO"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://www.wpdesk.net/products/flexible-checkout-fields-pro-woocommerce/"
+msgstr ""
+
+#. Description of the plugin
+msgid "Extension to the free version. Adds new field types, custom sections and more."
+msgstr ""
+
+#. Author of the plugin
+msgid "WP Desk"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://www.wpdesk.net/"
+msgstr ""
+
+#: classes/flexible-checkout-fields-order-metabox.php:59
+msgid "Flexible Checkout Fields"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro-plugin.php:152
+msgid "Settings"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro-plugin.php:153
+msgid "Docs"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro-plugin.php:154
+msgid "Support"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:98
+msgid "Yes"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:193
+msgid "Before Customer Details"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:194
+msgid "Before Customer Details Fields"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:202
+msgid "After Customer Details"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:203
+msgid "After Customer Details Fields"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:211
+msgid "Before Billing Form"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:212
+msgid "Before Billing Form Fields"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:220
+msgid "After Billing Form"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:221
+msgid "After Billing Form Fields"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:229
+msgid "Before Shipping Form"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:230
+msgid "Before Shipping Form Fields"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:238
+msgid "After Shipping Form"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:239
+msgid "After Shipping Form Fields"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:247
+msgid "Before Registration Form"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:248
+msgid "Before Registration Form Fields"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:256
+msgid "After Registration Form"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:257
+msgid "After Registration Form Fields"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:265
+msgid "Before Order Notes"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:266
+msgid "Before Order Notes Fields"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:274
+msgid "After Order Notes"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:275
+msgid "After Order Notes Fields"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:283
+msgid "Before Submit"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:284
+msgid "Before Submit Fields"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:292
+msgid "After Submit"
+msgstr ""
+
+#: classes/flexible-checkout-fields-pro.php:293
+msgid "After Submit Fields"
+msgstr ""
+
+#: classes/views/order-additional-fields.php:7
+msgid "Additional checkout fields"
+msgstr ""
+
+#: classes/views/shipping-conditional-logic/shipping-conditional-logic.php:20
+msgid "Enable Shipping Methods Logic"
+msgstr ""
+
+#: classes/views/shipping-conditional-logic/shipping-conditional-logic.php:33
+msgid "Show this field if"
+msgstr ""
+
+#: classes/views/shipping-conditional-logic/shipping-conditional-logic.php:40
+msgid "Hide this field if"
+msgstr ""
+
+#: classes/views/shipping-conditional-logic/shipping-conditional-logic.php:49
+#: src/Settings/Option/LogicFieldsGroupOperatorOption.php:58
+#: src/Settings/Option/LogicProductsGroupOperatorOption.php:58
+#: src/Settings/Option/LogicShippingGroupOperatorOption.php:57
+msgid "One or more rules match (or)"
+msgstr ""
+
+#. translators: %s: rule index
+#: classes/views/shipping-conditional-logic/shipping-conditional-logic.php:59
+#: src/Settings/Option/LogicFieldsRulesOption.php:43
+#: src/Settings/Option/LogicProductsRulesOption.php:43
+#: src/Settings/Option/LogicShippingRulesOption.php:43
+msgid "Rule #%s"
+msgstr ""
+
+#: classes/views/shipping-conditional-logic/shipping-conditional-logic.php:62
+msgid "Shipping Zone"
+msgstr ""
+
+#: classes/views/shipping-conditional-logic/shipping-conditional-logic.php:67
+msgid "No shipping zone selected"
+msgstr ""
+
+#: classes/views/shipping-conditional-logic/shipping-conditional-logic.php:69
+#: src/Settings/Route/ShippingZonesRoute.php:30
+msgid "No Shipping Zones or Global Methods"
+msgstr ""
+
+#: classes/views/shipping-conditional-logic/shipping-conditional-logic.php:86
+msgid "Shipping Method"
+msgstr ""
+
+#: classes/views/shipping-conditional-logic/shipping-conditional-logic.php:90
+msgid "No Shipping Method was selected"
+msgstr ""
+
+#: classes/views/shipping-conditional-logic/shipping-conditional-logic.php:108
+msgid "Shipping Method was disabled or deleted"
+msgstr ""
+
+#: classes/views/shipping-conditional-logic/shipping-conditional-logic.php:112
+msgid "No methods found for this zone"
+msgstr ""
+
+#: classes/views/shipping-conditional-logic/shipping-conditional-logic.php:149
+msgid "Delete rule"
+msgstr ""
+
+#: classes/views/shipping-conditional-logic/shipping-conditional-logic.php:157
+msgid "Add rule"
+msgstr ""
+
+#: src/Field/File/FileUploader.php:33
+#: src/Field/File/FileUploader.php:40
+#: src/Field/File/FileUploader.php:179
+msgid "An error occurred while uploading the file."
+msgstr ""
+
+#: src/Field/File/FileUploader.php:46
+msgid "Invalid type of the uploaded file."
+msgstr ""
+
+#: src/Field/File/FileUploader.php:55
+msgid "Invalid extension of the uploaded file."
+msgstr ""
+
+#. translators: %s: file size
+#: src/Field/File/FileUploader.php:64
+msgid "The maximum allowed file weight is %sMB."
+msgstr ""
+
+#: src/Field/File/PreviewGenerator.php:117
+msgid "Sorry, you are not allowed to access this page."
+msgstr ""
+
+#: src/Form/Assets.php:92
+msgid "Sunday,Monday,Tuesday,Wednesday,Thursday,Friday,Saturday"
+msgstr ""
+
+#: src/Form/Assets.php:93
+msgid "Sun,Mon,Tue,Wed,Thu,Fri,Sat"
+msgstr ""
+
+#: src/Form/Assets.php:94
+msgid "Su,Mo,Tu,We,Th,Fr,Sa"
+msgstr ""
+
+#: src/Form/Assets.php:95
+msgid "January,February,March,April,May,June,July,August,September,October,November,December"
+msgstr ""
+
+#: src/Form/Assets.php:96
+msgid "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec"
+msgstr ""
+
+#: src/Form/Assets.php:97
+msgid "Today"
+msgstr ""
+
+#: src/Form/Assets.php:98
+msgid "Clear"
+msgstr ""
+
+#: src/Plugin/Compatibility.php:163
+msgid "Flexible Checkout Fields and Flexible Checkout Fields PRO plugins are not compatible with each other!"
+msgstr ""
+
+#. translators: %s: break-line char
+#: src/Plugin/Compatibility.php:183
+msgid "Update both plugins to the latest versions for trouble-free use of all functionalities. Working with plugins now comes with limitations and risks. %sWe improve both versions on a regular basis. Updating the free and PRO versions at the same time guarantees their correct operation."
+msgstr ""
+
+#. translators: %s: break-line char
+#: src/Plugin/Compatibility.php:196
+msgid "Update both plugins to the latest versions to use all the features of the PRO plugin. This plugin has now been deactivated as it is not compatible. %sWe improve both versions on a regular basis. Updating the free and PRO versions at the same time guarantees their correct operation."
+msgstr ""
+
+#: src/Plugin/Compatibility.php:230
+msgid "Flexible Checkout Fields PRO update needed!"
+msgstr ""
+
+#. translators: %s: Plugins screen URL.
+#: src/Plugin/Compatibility.php:238
+msgid "To manage plugins on your site, visit the Plugins page: %s"
+msgstr ""
+
+#. translators: %s: field label
+#: src/Pricing/Field/FieldAbstract.php:84
+msgid "Pricing options for %s"
+msgstr ""
+
+#. translators: %$1s: price operator (+ or -), %$2s: formatted price
+#: src/Pricing/Type/TypeFixed.php:23
+msgid "(%1$s %2$s ex. VAT)"
+msgstr ""
+
+#. translators: %s: percentage value
+#: src/Pricing/Type/TypePercentSubtotalTaxed.php:30
+msgid "%s%% of Subtotal incl. VAT"
+msgstr ""
+
+#. translators: %s: percentage value
+#: src/Pricing/Type/TypePercentSubtotalTaxed.php:33
+#: src/Pricing/Type/TypePercentSubtotalUntaxed.php:30
+msgid "%s%% of Subtotal"
+msgstr ""
+
+#. translators: %s: percentage value
+#: src/Pricing/Type/TypePercentSubtotalUntaxed.php:33
+msgid "%s%% of Subtotal ex. VAT"
+msgstr ""
+
+#. translators: %s: percentage value
+#: src/Pricing/Type/TypePercentTotal.php:28
+msgid "%s%% of Total"
+msgstr ""
+
+#: src/Settings/Option/DateFormatOption.php:41
+msgid "Date format"
+msgstr ""
+
+#: src/Settings/Option/DateFormatOption.php:48
+msgid "Enter the WordPress date format."
+msgstr ""
+
+#: src/Settings/Option/DateFormatOption.php:56
+#: src/Settings/Option/FileTypesOption.php:48
+#: src/Settings/Option/FirstWeekDayOption.php:49
+#: src/Settings/Option/LogicFieldsGroupActionOption.php:48
+#: src/Settings/Option/LogicFieldsGroupOperatorOption.php:48
+#: src/Settings/Option/LogicFieldsRulesConditionOption.php:49
+#: src/Settings/Option/LogicFieldsRulesFieldOption.php:49
+#: src/Settings/Option/LogicFieldsRulesValueOption.php:49
+#: src/Settings/Option/LogicProductsGroupActionOption.php:48
+#: src/Settings/Option/LogicProductsGroupOperatorOption.php:48
+#: src/Settings/Option/LogicProductsRulesConditionOption.php:48
+#: src/Settings/Option/LogicProductsRulesValueCatsOption.php:49
+#: src/Settings/Option/LogicProductsRulesValueProductsOption.php:49
+#: src/Settings/Option/LogicProductsRulesWhatOption.php:48
+#: src/Settings/Option/LogicShippingGroupActionOption.php:48
+#: src/Settings/Option/LogicShippingGroupOperatorOption.php:48
+#: src/Settings/Option/LogicShippingRulesMethodOption.php:49
+#: src/Settings/Option/LogicShippingRulesZoneOption.php:49
+#: src/Settings/Option/OptionsColorOption.php:41
+#: src/Settings/Option/OptionsImageOption.php:41
+#: src/Settings/Option/OptionsKeyOption.php:41
+#: src/Settings/Option/OptionsValueOption.php:41
+msgid "This field is required."
+msgstr ""
+
+#: src/Settings/Option/DaysAfterOption.php:40
+msgid "Days after"
+msgstr ""
+
+#: src/Settings/Option/DaysAfterOption.php:47
+msgid "Enter the range of days available in the calendar after the current date. Leave blank if the choice is not to be limited. The setting will not skip weekends and holidays."
+msgstr ""
+
+#: src/Settings/Option/DaysBeforeOption.php:40
+msgid "Days before"
+msgstr ""
+
+#: src/Settings/Option/DaysBeforeOption.php:47
+msgid "Enter the range of days available in the calendar before the current date. Leave blank if the choice is not to be limited. The setting will not skip weekends and holidays."
+msgstr ""
+
+#: src/Settings/Option/DefaultCheckboxOption.php:14
+#: src/Settings/Option/DefaultOption.php:23
+#: src/Settings/Option/DefaultOptionsOption.php:14
+msgid "Default value"
+msgstr ""
+
+#: src/Settings/Option/DefaultCheckboxOption.php:21
+msgid "Enter \"Yes\" if the checkbox is to be selected by default."
+msgstr ""
+
+#: src/Settings/Option/DefaultOptionsOption.php:21
+msgid "Enter the value of the option to be set as default."
+msgstr ""
+
+#: src/Settings/Option/ExcludedDates.php:40
+msgid "Excluded dates"
+msgstr ""
+
+#: src/Settings/Option/ExcludedDates.php:47
+msgid "Enter specific dates separating them with commas. Use a valid date format, e.g. dd.mm.yyyy or yyyy-mm-dd."
+msgstr ""
+
+#: src/Settings/Option/ExcludedWeekDays.php:40
+msgid "Excluded days of week"
+msgstr ""
+
+#: src/Settings/Option/ExcludedWeekDays.php:48
+#: src/Settings/Option/FirstWeekDayOption.php:58
+msgid "Sunday"
+msgstr ""
+
+#: src/Settings/Option/ExcludedWeekDays.php:49
+#: src/Settings/Option/FirstWeekDayOption.php:59
+msgid "Monday"
+msgstr ""
+
+#: src/Settings/Option/ExcludedWeekDays.php:50
+#: src/Settings/Option/FirstWeekDayOption.php:60
+msgid "Tuesday"
+msgstr ""
+
+#: src/Settings/Option/ExcludedWeekDays.php:51
+#: src/Settings/Option/FirstWeekDayOption.php:61
+msgid "Wednesday"
+msgstr ""
+
+#: src/Settings/Option/ExcludedWeekDays.php:52
+#: src/Settings/Option/FirstWeekDayOption.php:62
+msgid "Thursday"
+msgstr ""
+
+#: src/Settings/Option/ExcludedWeekDays.php:53
+#: src/Settings/Option/FirstWeekDayOption.php:63
+msgid "Friday"
+msgstr ""
+
+#: src/Settings/Option/ExcludedWeekDays.php:54
+#: src/Settings/Option/FirstWeekDayOption.php:64
+msgid "Saturday"
+msgstr ""
+
+#: src/Settings/Option/FileSizeOption.php:40
+msgid "Maximum file size in MB"
+msgstr ""
+
+#: src/Settings/Option/FilesLimitOption.php:40
+msgid "Selected files limit"
+msgstr ""
+
+#: src/Settings/Option/FilesLimitOption.php:48
+msgid "Invalid number value."
+msgstr ""
+
+#: src/Settings/Option/FileTypesOption.php:40
+msgid "Allowed file types"
+msgstr ""
+
+#: src/Settings/Option/FirstWeekDayOption.php:41
+msgid "First day of week"
+msgstr ""
+
+#: src/Settings/Option/Hour12ClockOption.php:40
+msgid "Use 12-hour clock"
+msgstr ""
+
+#: src/Settings/Option/HourMaxOption.php:40
+msgid "Maximum hour"
+msgstr ""
+
+#: src/Settings/Option/HourMaxOption.php:48
+#: src/Settings/Option/HourMinOption.php:48
+msgid "The required value format is HH:MM."
+msgstr ""
+
+#: src/Settings/Option/HourMinOption.php:40
+msgid "Minimum hour"
+msgstr ""
+
+#: src/Settings/Option/LogicFieldsEnabledOption.php:40
+msgid "Enable conditional logic based on FCF fields"
+msgstr ""
+
+#: src/Settings/Option/LogicFieldsEnabledOption.php:47
+msgid "This logic supports fields with values added using FCF. Default WooCommerce fields are not taken into account."
+msgstr ""
+
+#: src/Settings/Option/LogicFieldsGroupActionOption.php:40
+#: src/Settings/Option/LogicProductsGroupActionOption.php:40
+#: src/Settings/Option/LogicShippingGroupActionOption.php:40
+msgid "What to do?"
+msgstr ""
+
+#: src/Settings/Option/LogicFieldsGroupActionOption.php:57
+#: src/Settings/Option/LogicProductsGroupActionOption.php:57
+#: src/Settings/Option/LogicShippingGroupActionOption.php:57
+msgid "Show this field"
+msgstr ""
+
+#: src/Settings/Option/LogicFieldsGroupActionOption.php:58
+#: src/Settings/Option/LogicProductsGroupActionOption.php:58
+#: src/Settings/Option/LogicShippingGroupActionOption.php:58
+msgid "Hide this field"
+msgstr ""
+
+#: src/Settings/Option/LogicFieldsGroupOperatorOption.php:40
+#: src/Settings/Option/LogicProductsGroupOperatorOption.php:40
+#: src/Settings/Option/LogicShippingGroupOperatorOption.php:40
+msgid "When to do?"
+msgstr ""
+
+#: src/Settings/Option/LogicFieldsGroupOperatorOption.php:57
+#: src/Settings/Option/LogicProductsGroupOperatorOption.php:57
+msgid "All rules match (and)"
+msgstr ""
+
+#: src/Settings/Option/LogicFieldsRulesConditionOption.php:41
+#: src/Settings/Option/LogicProductsRulesConditionOption.php:40
+msgid "Condition"
+msgstr ""
+
+#: src/Settings/Option/LogicFieldsRulesFieldOption.php:41
+msgid "Field"
+msgstr ""
+
+#: src/Settings/Option/LogicFieldsRulesValueOption.php:41
+#: src/Settings/Option/OptionsKeyOption.php:49
+#: src/Settings/Option/PlaceholderCheckboxOption.php:24
+#: src/Settings/Option/PricingValuesValueOption.php:40
+msgid "Value"
+msgstr ""
+
+#. translators: %1$s: anchor opening tag, %2$s: anchor closing tag
+#: src/Settings/Option/LogicInfoOption.php:43
+msgid "You can combine rules from different logic groups. In this case the logic will work when the conditions from each of the active groups are met. %1$sRead more%2$s"
+msgstr ""
+
+#. translators:  %1$s: anchor opening tag, %2$s: anchor closing tag, %3$s: anchor opening tag, %4$s: anchor closing tag
+#: src/Settings/Option/LogicInfoWcOption.php:18
+msgid "You can combine rules from different logic groups. In this case the logic will work when the conditions from each of the active groups are met. WooCommerce forces this field to be %1$srequired%2$s. Make sure hiding is possible and will not cause a validation error. %3$sRead more%4$s"
+msgstr ""
+
+#: src/Settings/Option/LogicProductsEnabledOption.php:40
+msgid "Enable conditional logic based on product/category"
+msgstr ""
+
+#: src/Settings/Option/LogicProductsRulesConditionOption.php:57
+msgid "Cart contains"
+msgstr ""
+
+#: src/Settings/Option/LogicProductsRulesValueCatsOption.php:41
+msgid "Categories"
+msgstr ""
+
+#: src/Settings/Option/LogicProductsRulesValueProductsOption.php:41
+msgid "Products"
+msgstr ""
+
+#: src/Settings/Option/LogicProductsRulesWhatOption.php:40
+msgid "Cart item"
+msgstr ""
+
+#: src/Settings/Option/LogicProductsRulesWhatOption.php:66
+msgid "Product"
+msgstr ""
+
+#: src/Settings/Option/LogicProductsRulesWhatOption.php:67
+msgid "Product category"
+msgstr ""
+
+#: src/Settings/Option/LogicShippingEnabledOption.php:40
+msgid "Enable conditional logic based on shipping methods"
+msgstr ""
+
+#: src/Settings/Option/LogicShippingRulesMethodOption.php:41
+msgid "Shipping method"
+msgstr ""
+
+#: src/Settings/Option/LogicShippingRulesZoneOption.php:41
+msgid "Shipping zone"
+msgstr ""
+
+#: src/Settings/Option/MinuteStepOption.php:40
+msgid "Step minute"
+msgstr ""
+
+#: src/Settings/Option/OptionsCheckedOption.php:40
+msgid "Checked by default"
+msgstr ""
+
+#: src/Settings/Option/OptionsColorOption.php:49
+msgid "Color"
+msgstr ""
+
+#: src/Settings/Option/OptionsImageOption.php:49
+msgid "Image"
+msgstr ""
+
+#: src/Settings/Option/OptionsOption.php:40
+#: src/Settings/Option/OptionsWithCheckedOption.php:40
+#: src/Settings/Option/OptionsWithColorOption.php:40
+#: src/Settings/Option/OptionsWithImageOption.php:40
+msgid "Options"
+msgstr ""
+
+#: src/Settings/Option/OptionsOption.php:47
+#: src/Settings/Option/OptionsWithCheckedOption.php:47
+#: src/Settings/Option/OptionsWithColorOption.php:47
+#: src/Settings/Option/OptionsWithImageOption.php:47
+msgid "Enter a value and a label for each field option. The value will not be visible in the form. The label will be visible."
+msgstr ""
+
+#. translators: %s row index
+#: src/Settings/Option/OptionsOption.php:57
+#: src/Settings/Option/OptionsWithCheckedOption.php:57
+#: src/Settings/Option/OptionsWithColorOption.php:57
+#: src/Settings/Option/OptionsWithImageOption.php:57
+msgid "Option #%s"
+msgstr ""
+
+#: src/Settings/Option/OptionsValueOption.php:49
+msgid "Label"
+msgstr ""
+
+#: src/Settings/Option/PreviewLabelOption.php:40
+msgid "Hide labels for Options"
+msgstr ""
+
+#: src/Settings/Option/PreviewWidthOption.php:40
+msgid "Single item width in px"
+msgstr ""
+
+#: src/Settings/Option/PricingEnabledOption.php:40
+msgid "Enable pricing"
+msgstr ""
+
+#. translators: %1$s: anchor opening tag, %2$s: anchor closing tag
+#: src/Settings/Option/PricingInfoOption.php:43
+msgid "The impact on the final purchase amount depends on the selected price type and its value. %1$sRead more%2$s"
+msgstr ""
+
+#. translators: %s: option value
+#: src/Settings/Option/PricingValuesOption.php:43
+msgid "Pricing options for \"%s\""
+msgstr ""
+
+#: src/Settings/Option/PricingValuesTaxesOption.php:40
+msgid "Tax class"
+msgstr ""
+
+#: src/Settings/Option/PricingValuesTaxesOption.php:64
+msgid "Standard rates"
+msgstr ""
+
+#: src/Settings/Option/PricingValuesTypeOption.php:40
+msgid "Price basis"
+msgstr ""
+
+#: src/Settings/Option/PricingValuesTypeOption.php:48
+msgid "Fixed"
+msgstr ""
+
+#: src/Settings/Option/PricingValuesTypeOption.php:49
+msgid "Percentage of Subtotal (ex. VAT)"
+msgstr ""
+
+#: src/Settings/Option/PricingValuesTypeOption.php:50
+msgid "Percentage of Subtotal (incl. VAT)"
+msgstr ""
+
+#: src/Settings/Option/PricingValuesTypeOption.php:51
+msgid "Percentage of Total"
+msgstr ""
+
+#: src/Settings/Option/SectionCssOption.php:32
+msgid "CSS class"
+msgstr ""
+
+#: src/Settings/Option/SectionTagOption.php:32
+msgid "Section title tag"
+msgstr ""
+
+#: src/Settings/Option/SectionTitleOption.php:32
+msgid "Section title"
+msgstr ""
+
+#: src/Settings/Option/SelectedDatesLimit.php:41
+msgid "Selected days limit"
+msgstr ""
+
+#: src/Settings/Option/SelectedMaxOption.php:40
+msgid "Maximum number of selected values"
+msgstr ""
+
+#: src/Settings/Option/SelectedMinOption.php:40
+msgid "Minimum of selected values"
+msgstr ""
+
+#: src/Settings/Option/SelectedMinOption.php:47
+msgid "Check the \"Required field\" option in the \"General\" tab for the following setting to work."
+msgstr ""
+
+#: src/Settings/Option/SettingSectionsOption.php:32
+msgid "Custom Sections"
+msgstr ""
+
+#: src/Settings/Option/SettingSectionsOption.php:41
+msgid "Selected sections appear as tabs in the plugin menu."
+msgstr ""
+
+#: src/Settings/Option/TodayMaxHour.php:40
+msgid "Time of day closing"
+msgstr ""
+
+#: src/Settings/Option/TodayMaxHour.php:47
+msgid "Enter the value in the HH:MM format. Selecting the current date will not be possible after this time is exceeded."
+msgstr ""
+
+#: src/Settings/Option/TodayMaxHour.php:55
+msgid "Invalid hour format."
+msgstr ""
+
+#: src/Settings/Route/FieldsConditionRoute.php:60
+msgid "is"
+msgstr ""
+
+#: src/Settings/Route/FieldsValueRoute.php:39
+msgid "checked"
+msgstr ""
+
+#: src/Settings/Route/FieldsValueRoute.php:40
+msgid "unchecked"
+msgstr ""
+
+#. translators: %s: field label
+#: src/Validator/Error/DatesLimitError.php:16
+msgid "%s field has too many dates."
+msgstr ""
+
+#. translators: %s: field label
+#: src/Validator/Error/DateTooEarlyError.php:16
+msgid "%s field has a date set too early."
+msgstr ""
+
+#. translators: %s: field label
+#: src/Validator/Error/DateTooLateError.php:16
+msgid "%s field has a date set too late."
+msgstr ""
+
+#. translators: %s: field label
+#: src/Validator/Error/ExcludedDateError.php:16
+msgid "%s field has an excluded date."
+msgstr ""
+
+#. translators: %s: field label
+#: src/Validator/Error/ExcludedWeekDayError.php:16
+msgid "%s field has a date with an excluded day of the week."
+msgstr ""
+
+#. translators: %1$s: field label, %2$s: maximum hour
+#: src/Validator/Error/HourMaxError.php:24
+msgid "The maximum time allowed for the %1$s field is %2$s."
+msgstr ""
+
+#. translators: %1$s: field label, %2$s: minimum hour
+#: src/Validator/Error/HourMinError.php:24
+msgid "The minimum time allowed for the %1$s field is %2$s."
+msgstr ""
+
+#. translators: %s: field label
+#: src/Validator/Error/InvalidDateFormatError.php:16
+msgid "%s field has an invalid date format."
+msgstr ""
+
+#. translators: %1$s: field label, %2$s: maximum of values
+#: src/Validator/Error/SelectedMaxError.php:18
+msgid "The number of selected options for the %1$s is field greater than allowed %2$s."
+msgstr ""
+
+#. translators: %1$s: field label, %2$s: minimum of values
+#: src/Validator/Error/SelectedMinError.php:18
+msgid "The number of selected options for the %1$s is field less than required %2$s."
+msgstr ""
+
+#. translators: %s: field label
+#: src/Validator/Error/UnavailableTodayDateError.php:16
+msgid "%sfield has a current date that is no longer available."
+msgstr ""
+
+#: templates/fields/datepicker.php:22
+#: templates/fields/file.php:28
+#: templates/fields/inspireradio.php:22
+#: templates/fields/multicheckbox.php:24
+#: templates/fields/radiocolors.php:22
+#: templates/fields/radioimages.php:22
+#: templates/fields/select.php:22
+#: templates/fields/timepicker.php:22
+#: templates/fields/wpdeskmultiselect.php:24
+msgid "Required Field"
+msgstr ""
+
+#: templates/fields/file.php:34
+msgid "An unknown error has occurred. Try again."
+msgstr ""
+
+#: templates/fields/file.php:48
+msgid "Select File or Drag & Drop"
+msgstr ""
+
+#: templates/fields/file.php:51
+msgid "Uploading..."
+msgstr ""
+
+#: templates/fields/file.php:61
+msgid "Delete"
+msgstr ""
+
+#: templates/notices/compatibility-error.php:19
+msgid "Learn more"
+msgstr ""

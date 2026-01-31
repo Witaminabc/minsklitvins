@@ -1,0 +1,1123 @@
+# Translation of Plugins - Speed Booster Pack ⚡ PageSpeed Optimization Suite - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - Speed Booster Pack ⚡ PageSpeed Optimization Suite - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-02-15 17:44:51+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.0-alpha.3\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - Speed Booster Pack ⚡ PageSpeed Optimization Suite - Stable (latest release)\n"
+
+#: includes/classes/class-sbp-wp-admin.php:31
+msgid "Report a bug"
+msgstr "Сообщить об ошибке"
+
+#. translators: 1. Speed Booster Pack 2. link to the speedboosterpack.com
+#. contact form 3. link to the GitHub page
+#: admin/class-speed-booster-pack-admin.php:273
+msgid "Don't be afraid to tinker with the settings as you like, and disable any option or module if it causes any issues. After configuring %1$s, make sure you check your website as a visitor and confirm all's well. If you find a bug, you can let us know about it via our contact form on %2$s or create an issue on %3$s."
+msgstr "Не бойтесь изменять настройки по своему усмотрению и отключать любые опции или модули, если они вызывают какие-либо проблемы. После настройки %1$s обязательно проверьте свой сайт в качестве посетителя и убедитесь, что все в порядке. Если вы обнаружили ошибку, вы можете сообщить нам о ней через контактную форму на %2$s или создать проблему на %3$s."
+
+#. translators: 1. opening tag for the newsletter hyperlink 2. closing tag for
+#. the hyperlink
+#: admin/class-speed-booster-pack-admin.php:278
+msgid "We're constantly adding new features to Speed Booster Pack, and improving existing ones. If you'd like to be the first to know about improvements before they're released, plus more tips &amp; tricks about web performance optimization, %1$syou can sign up for our weekly newsletter here%2$s!"
+msgstr "Мы постоянно добавляем новые функции в Speed Booster Pack и улучшаем существующие. Если вы хотите первыми узнавать об улучшениях до их выхода, а также о других советах и рекомендациях по оптимизации веб-производительности, %1$syou можете подписаться на нашу еженедельную рассылку здесь%2$s!"
+
+#: includes/classes/class-sbp-wp-admin.php:246
+msgid "Settings"
+msgstr "Настройки"
+
+#: includes/classes/class-sbp-wp-admin.php:34
+msgid "Pro Services"
+msgstr "Pro услуги"
+
+#: admin/class-speed-booster-pack-admin.php:396
+msgid "Dequeue \"global styles\""
+msgstr "Вывести из очереди \"глобальные стили\""
+
+#: admin/class-speed-booster-pack-admin.php:399
+msgid "With version 5.9, full site editing capabilities has been added to WordPress. However, the new structure has some \"global styles\" that isn't really needed for most themes and/or WordPress users. Enabling this will remove a big chunk of inline CSS that WordPress adds, plus some SVG definitions. If you don't know what this is, you can try enabling it and see if it affects your front-end."
+msgstr "В версии 5.9 в WordPress были добавлены полные возможности редактирования сайта. Однако в новой структуре есть некоторые «глобальные стили», которые на самом деле не нужны для большинства тем и/или пользователей WordPress. Включение этого параметра удалит большую часть встроенного CSS, который добавляет WordPress, а также некоторые определения SVG. Если вы не знаете, что это такое, вы можете попробовать включить его и посмотреть, повлияет ли это на ваш внешний интерфейс."
+
+#: admin/class-speed-booster-pack-admin.php:1453
+msgid "Enable or disable WooCommerce marketing."
+msgstr "Включить или отключить маркетинг WooCommerce."
+
+#: includes/classes/class-sbp-wp-admin.php:310
+msgid "You are using a really old PHP version! In a few months, Speed Booster Pack will stop working with PHP versions below 7.0, so we highly recommend you update PHP to the latest version (or ask your hosting company to do it)."
+msgstr "Вы используете очень старую версию PHP! Через несколько месяцев Speed Booster Pack перестанет работать с версиями PHP ниже 7.0, поэтому мы настоятельно рекомендуем вам обновить PHP до последней версии (или попросить об этом вашу хостинговую компанию)."
+
+#: admin/class-speed-booster-pack-admin.php:1502
+msgid "Optimize Database"
+msgstr "Оптимизация БД"
+
+#: admin/class-speed-booster-pack-admin.php:1445
+msgid "days"
+msgstr "дни"
+
+#: admin/class-speed-booster-pack-admin.php:1462
+msgid "WooCommerce Analytics"
+msgstr "Аналитика WooCommerce"
+
+#: admin/class-speed-booster-pack-admin.php:1056
+msgid "Learn more about lazy loading."
+msgstr "Подробнее об отложенной загрузке."
+
+#: admin/class-speed-booster-pack-admin.php:1398
+msgid "WooCommerce is not active right now, but you can still change the settings below."
+msgstr "WooCommerce сейчас неактивна, но вы все равно можете изменить настройки ниже."
+
+#: admin/class-speed-booster-pack-admin.php:1465
+msgid "Enable or disable WooCommerce analytics."
+msgstr "Включить или отключить аналитику WooCommerce."
+
+#: admin/class-speed-booster-pack-admin.php:1450
+msgid "WooCommerce Marketing"
+msgstr "Маркетинг WooCommerce"
+
+#: admin/class-speed-booster-pack-admin.php:1474
+msgid "WooCommerce Tracking"
+msgstr "Отслеживание WooCommerce"
+
+#: admin/class-speed-booster-pack-admin.php:1477
+msgid "Enable or disable WooCommerce tracking."
+msgstr "Включить или выключить отслеживание WooCommerce."
+
+#: admin/class-speed-booster-pack-admin.php:1444
+msgid "The \"Action Scheduler\" of WooCommerce has a default retention period of 30 days. Change it here, if you know what you are doing."
+msgstr "«Планировщик действий» WooCommerce имеет срок хранения по умолчанию 30 дней. Измените это здесь, если вы знаете, что делаете."
+
+#: admin/class-speed-booster-pack-admin.php:1440
+msgid "Action Scheduler retention period"
+msgstr "Срок хранения Планировщика действий"
+
+#: admin/class-speed-booster-pack-admin.php:267
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: admin/class-speed-booster-pack-admin.php:268
+msgid "And many more"
+msgstr "И многое другое"
+
+#: admin/class-speed-booster-pack-admin.php:265
+msgid "This module allows you to delay loading of your CSS files while injecting \"critical CSS\" to your pages, which will definitely improve your PageSpeed metrics."
+msgstr "Этот модуль позволяет задерживать загрузку ваших CSS-файлов, внедряя \"критический CSS\" на ваши страницы, что определенно улучшит ваши показатели PageSpeed."
+
+#: admin/class-speed-booster-pack-admin.php:267
+msgid "This module has optimizations specific to WooCommerce, speeding up your users' shopping experience."
+msgstr "Этот модуль оптимизирован специально для WooCommerce, что ускоряет процесс совершения покупок вашими пользователями."
+
+#: admin/class-speed-booster-pack-admin.php:268
+msgid "Lots and lots of other features (like Cloudflare integration and database engine conversion) for you to get your website faster than ever!"
+msgstr "Множество других функций (таких как интеграция с CloudFlare и преобразование ядра БД) помогут вам сделать ваш сайт быстрее, чем когда-либо!"
+
+#: admin/class-speed-booster-pack-admin.php:926
+msgid "Enable Critical CSS"
+msgstr "Включить критический CSS"
+
+#: admin/class-speed-booster-pack-admin.php:806
+msgid "This CSS block will be injected into all single posts."
+msgstr "Этот блок CSS будет внедрен во все одиночные записи."
+
+#: admin/class-speed-booster-pack-admin.php:818
+msgid "This CSS block will be injected into all static pages."
+msgstr "Этот блок CSS будет внедрен во все статические страницы."
+
+#: admin/class-speed-booster-pack-admin.php:854
+msgid "This CSS block will be injected into all archive pages."
+msgstr "Этот блок CSS будет внедрен во все страницы архива."
+
+#: admin/class-speed-booster-pack-admin.php:870
+msgid "This CSS block will be injected into the shop page of your website."
+msgstr "Этот блок CSS будет внедрен на страницу магазина вашего сайта."
+
+#. translators: used like "Enable/Disable XXX" where "XXX" is the module name.
+#: admin/class-speed-booster-pack-admin.php:676
+msgid "LiteSpeed Cache"
+msgstr "LiteSpeed Cache"
+
+#: includes/classes/class-sbp-litespeed-cache.php:36
+msgid "Clear LiteSpeed Cache"
+msgstr "Очистить кэш LiteSpeed Cache"
+
+#: admin/class-speed-booster-pack-admin.php:682
+msgid "Cache logged in users"
+msgstr "Кэширование вошедших пользователей"
+
+#: admin/class-speed-booster-pack-admin.php:683
+msgid "Enable cache for logged in users."
+msgstr "Включить кэш для вошедших пользователей."
+
+#: admin/class-speed-booster-pack-admin.php:732
+msgid "Enter one query string per line to cache URLs with those query strings. The cachefiles will be the same with the caches of the same page without any query string."
+msgstr "Введите по одной строке запроса в строку для кэширования URL-адресов с этими строками запроса. Кэш-файлы будут такими же, как и кэш той же страницы без строки запроса."
+
+#: admin/class-speed-booster-pack-admin.php:669
+msgid "Because your server is using LiteSpeed, %s is currently handling its caching system."
+msgstr "Поскольку ваш сервер использует LiteSpeed, %s в настоящее время обрабатывает свою систему кэширования."
+
+#: includes/classes/class-sbp-wp-admin.php:205
+msgid "%s will now send requests to your homepage and all the pages that are linked to in the homepage (including links in navigation menus) so they'll all be cached."
+msgstr "%s теперь будет отправлять запросы на вашу главную страницу и все страницы, на которые есть ссылки на главной странице (включая ссылки в меню навигации), поэтому все они будут кэшированы."
+
+#: admin/class-speed-booster-pack-admin.php:757
+msgid "%1$s cache is enabled but the advanced-cache.php file is created by another plugin. Saving your settings now will overwrite %1$s's advanced-cache.php file. To fix this, you can either disable the other plugin's caching feature or ours."
+msgstr "Кэш %1$s включен, но файл advanced-cache.php создан другим плагином. Если вы сохраните настройки сейчас, файл advanced-cache.php %1$s будет перезаписан. Чтобы это исправить, вы можете либо отключить функцию кэширования другого плагина, либо нашу."
+
+#: admin/class-speed-booster-pack-admin.php:1349
+msgid "CDN domain"
+msgstr "CDN-домен"
+
+#: admin/class-speed-booster-pack-admin.php:1147
+msgid "Preload featured images."
+msgstr "Предварительно загрузите избранные изображения."
+
+#: admin/class-speed-booster-pack-admin.php:1148
+msgid "Enable this if you want featured images to be preloaded."
+msgstr "Включите это, если вы хотите, чтобы избранные изображения были предварительно загружены."
+
+#: admin/class-speed-booster-pack-admin.php:936
+msgid "Default Critical CSS"
+msgstr "Критический CSS по умолчанию"
+
+#: admin/class-speed-booster-pack-admin.php:1683
+#: admin/class-speed-booster-pack-admin.php:1721
+msgid "Main setting"
+msgstr "Основные настройки"
+
+#: admin/class-speed-booster-pack-admin.php:965
+msgid "Critical CSS exclude rules"
+msgstr "Правила исключения критического CSS"
+
+#: admin/class-speed-booster-pack-admin.php:967
+msgid "Enter CSS file names or URLs to exclude from critical CSS."
+msgstr "Введите имена или URL-адреса файлов CSS, чтобы исключить их из критического CSS."
+
+#: admin/class-speed-booster-pack-admin.php:1037
+msgid "Set missing image dimensions"
+msgstr "Задайте отсутствующие размеры изображения"
+
+#: admin/class-speed-booster-pack-admin.php:1040
+msgid "Automatically sets missing image width and height attributes to improve the Cumulative Layout Shift (CLS) and Largest Contentful Paint (LCP) metrics."
+msgstr "Автоматически устанавливает отсутствующие атрибуты ширины и высоты изображения, чтобы улучшить показатели Совокупное смещение макета (CLS) и Скорость загрузки основного контента (LCP)."
+
+#: admin/class-speed-booster-pack-admin.php:1626
+msgid "Preload rules for this content"
+msgstr "Правила предварительной загрузки для этого содержимого"
+
+#: admin/class-speed-booster-pack-admin.php:1647
+msgid "Critical CSS for this content"
+msgstr "Критический CSS для этого содержимого"
+
+#: admin/class-speed-booster-pack-admin.php:1716
+msgid "Move JS to footer for this content"
+msgstr "Переместите JS в подвал для этого содержимого"
+
+#: admin/class-speed-booster-pack-admin.php:1521
+msgid "Actions"
+msgstr "Действия"
+
+#: includes/classes/class-sbp-custom-code-manager.php:25
+#: includes/classes/class-sbp-database-optimizer.php:76
+msgid "Invalid nonce."
+msgstr "Недействительный nonce."
+
+#: includes/classes/class-sbp-wp-admin.php:37
+msgid "Rate Us"
+msgstr "Оцените нас"
+
+#: admin/class-speed-booster-pack-admin.php:1520
+msgid "Table name"
+msgstr "Название таблицы"
+
+#: includes/classes/class-sbp-newsletter.php:57
+msgid "Thank you! ❤"
+msgstr "Спасибо! ❤"
+
+#: admin/class-speed-booster-pack-admin.php:1515
+msgid "This handy little tool converts your database tables from MyISAM to InnoDB. Click the button below to scan your tables. Tables with the MyISAM engine will then be listed so you can convert them one by one."
+msgstr "Этот удобный небольшой инструмент преобразует таблицы вашей базы данных из MyISAM в InnoDB. Нажмите кнопку ниже, чтобы просмотреть таблицы. Затем будут перечислены таблицы с движком MyISAM, чтобы вы могли конвертировать их одну за другой."
+
+#: admin/class-speed-booster-pack-admin.php:1516
+msgid "Scan database tables"
+msgstr "Сканировать таблицы БД"
+
+#: admin/class-speed-booster-pack-admin.php:1627
+msgid "Enter full URLs of files to preload only for this content."
+msgstr "Введите полные URL-адреса файлов для предварительной загрузки только для этого содержимого."
+
+#: includes/classes/class-sbp-database-optimizer.php:60
+msgid "Error occurred while converting. Error details:"
+msgstr "Произошла ошибка при конвертации. Детали ошибки:"
+
+#: includes/classes/class-sbp-database-optimizer.php:65
+msgid "Table converted successfully."
+msgstr "Таблица успешно преобразована."
+
+#: includes/classes/class-sbp-migrator.php:268
+msgid "With version 4.2.0, we've split the JavaScript optimization feature into two: Defer and move to footer. Check your JS optimization settings to ensure the settings are correct."
+msgstr "В версии 4.2.0 мы разделили функцию оптимизации JavaScript на две части: отложить и перейти в нижний колонтитул. Проверьте настройки оптимизации JS, чтобы убедиться, что они правильные."
+
+#: includes/classes/class-sbp-newsletter.php:37
+msgid "Subscribe to our newsletter with <strong>tens of thousands of users</strong>, and get infrequent email updates from our plugin <em>and</em> more performance tips &amp; tricks!"
+msgstr "Подпишитесь на нашу рассылку с <strong>десятками тысяч пользователей</strong> и получайте редкие обновления по электронной почте от нашего подключаемого модуля, <em>и</em> другие советы по повышению производительности &amp; трюки!"
+
+#: includes/classes/class-sbp-newsletter.php:38
+msgid "Visit the subscription page"
+msgstr "Посетите страницу подписки"
+
+#. translators: %s: wp-content/advanced-cache.php
+#. translators: %s: wp-config.php
+#: includes/classes/class-sbp-wp-admin.php:187
+#: includes/classes/class-sbp-wp-admin.php:197
+msgid "%s is not writable. Please check your file permissions, or some features might not work."
+msgstr "%s недоступен для записи. Проверьте права доступа к файлам, иначе некоторые функции могут не работать."
+
+#: includes/classes/class-sbp-wp-admin.php:217
+msgid "If you like our plugin, we would be so grateful if you could %1$sgive us a fair rating on wordpress.org%2$s."
+msgstr "Если вам нравится наш плагин, мы будем очень признательны, если вы %1$s поставите нам справедливую оценку на wordpress.org%2$s."
+
+#: includes/classes/class-sbp-wp-admin.php:298
+msgid "Here's a tutorial on how to change file/directory permissions."
+msgstr "Вот руководство о том, как изменить права доступа к файлу/каталогу."
+
+#: includes/sbp-helpers.php:142
+msgid "You should enable permalinks for the caching module."
+msgstr "Вы должны включить постоянные ссылки для модуля кэширования."
+
+#: admin/class-speed-booster-pack-admin.php:1078
+#: admin/class-speed-booster-pack-admin.php:1686
+msgid "Custom"
+msgstr "Пользовательский"
+
+#. translators: %s: <code>comment-reply.js</code>
+#: admin/class-speed-booster-pack-admin.php:370
+msgid "Dequeue %s"
+msgstr "Выведенные из очереди %s"
+
+#. translators: %s: <code>comment-reply.js</code>
+#: admin/class-speed-booster-pack-admin.php:372
+msgid "Disables the %s script."
+msgstr "Отключение скрипта %s."
+
+#: admin/class-speed-booster-pack-admin.php:1077
+#: admin/class-speed-booster-pack-admin.php:1685
+msgid "Everything"
+msgstr "Всё"
+
+#: admin/class-speed-booster-pack-admin.php:1084
+#: admin/class-speed-booster-pack-admin.php:1692
+msgid "JavaScript to exclude from deferring"
+msgstr "JavaScript для исключения из отсрочки"
+
+#: admin/class-speed-booster-pack-admin.php:1088
+#: admin/class-speed-booster-pack-admin.php:1696
+msgid "Enter JS filenames/URLs or parts of inline JS to exclude from deferring."
+msgstr "Введите имена/URL-адреса JS-файлов или части встроенного JS, чтобы исключить их из отсрочки."
+
+#: admin/class-speed-booster-pack-admin.php:1088
+#: admin/class-speed-booster-pack-admin.php:1098
+#: admin/class-speed-booster-pack-admin.php:1118
+#: admin/class-speed-booster-pack-admin.php:1696
+#: admin/class-speed-booster-pack-admin.php:1707
+#: admin/class-speed-booster-pack-admin.php:1734
+msgid "One rule per line. Each line will be taken as a separate rule, so don't paste entire blocks of inline JS!"
+msgstr "Одно правило на строку. Каждая строка будет восприниматься как отдельное правило, поэтому не вставляйте целые блоки встроенного JS!"
+
+#: admin/class-speed-booster-pack-admin.php:1094
+#: admin/class-speed-booster-pack-admin.php:1703
+msgid "JavaScript to defer"
+msgstr "JavaScript для отсрочки"
+
+#: admin/class-speed-booster-pack-admin.php:1098
+#: admin/class-speed-booster-pack-admin.php:1707
+msgid "Enter JS filenames/URLs or parts of inline JS to defer."
+msgstr "Введите имена/URL-адреса JS-файлов или части встроенного JS для отсрочки."
+
+#: admin/class-speed-booster-pack-admin.php:1104
+msgid "Move JavaScript to footer"
+msgstr "Переместите JavaScript в подвал"
+
+#: admin/class-speed-booster-pack-admin.php:1114
+#: admin/class-speed-booster-pack-admin.php:1730
+msgid "JavaScript to exclude from moving to footer"
+msgstr "JavaScript для исключения из перемещения в подвал"
+
+#: admin/class-speed-booster-pack-admin.php:1118
+#: admin/class-speed-booster-pack-admin.php:1734
+msgid "Enter JS filenames/URLs or parts of inline JS to exclude from moving to footer."
+msgstr "Введите имена/URL-адреса JS-файлов или части встроенного JS-кода, чтобы исключить их перемещение в подвал."
+
+#: admin/class-speed-booster-pack-admin.php:1107
+#: admin/class-speed-booster-pack-admin.php:1725
+msgid "Moves all JS files and inline JS to the bottom of your page sources. Has a high chance to break your website, so be sure to exclude things! If you're using the defer setting, you probably don't need to enable this."
+msgstr "Перемещает все файлы JS и встроенный JS в нижнюю часть источников вашей страницы. Имеет высокий шанс сломать ваш сайт, поэтому обязательно исключите вещи! Если вы используете параметр отсрочки, вам, вероятно, не нужно его включать."
+
+#: admin/class-speed-booster-pack-admin.php:1073
+#: admin/class-speed-booster-pack-admin.php:1680
+msgid "Improves JavaScript loading by deferring all JS files and inline JS, avoiding render blocking issues. You can either defer everything and exclude some JS, or only defer some JS with the Custom option. Be sure what you're doing and use the exclude/include lists, or you might break your front-end JavaScript!"
+msgstr "Улучшает загрузку JavaScript, откладывая все файлы JS и встроенный JS, избегая проблем с блокировкой рендеринга. Вы можете либо отложить все и исключить некоторые JS, либо отложить только некоторые JS с опцией Custom. Будьте уверены в своих действиях и используйте списки исключений/включений, иначе вы можете сломать свой интерфейсный JavaScript!"
+
+#: admin/class-speed-booster-pack-admin.php:1508
+msgid "Database Engine Converter"
+msgstr "Конвертер движка базы данных"
+
+#: admin/class-speed-booster-pack-admin.php:646
+#: admin/class-speed-booster-pack-admin.php:722
+msgid "Exclude Cookies"
+msgstr "Исключить файлы cookie"
+
+#: admin/class-speed-booster-pack-admin.php:647
+#: admin/class-speed-booster-pack-admin.php:723
+msgid "Enter one cookie per line to exclude them from caching."
+msgstr "Введите по одному файлу cookie в строке, чтобы исключить их из кэширования."
+
+#: admin/class-speed-booster-pack-admin.php:1246
+msgid "You need to be a paying Cloudflare user to enable this setting, otherwise it will get disabled again."
+msgstr "Вы должны быть платным пользователем CloudFlare, чтобы включить этот параметр, иначе он снова будет отключен."
+
+#: admin/class-speed-booster-pack-admin.php:882
+msgid "This CSS block will be injected into all single product pages."
+msgstr "Этот блок CSS будет внедрен на все страницы отдельных товаров."
+
+#: admin/class-speed-booster-pack-admin.php:894
+msgid "This CSS block will be injected into all product category pages."
+msgstr "Этот блок CSS будет внедрен на все страницы категорий продуктов."
+
+#: admin/class-speed-booster-pack-admin.php:1300
+msgid "Error occured while connecting to Cloudflare."
+msgstr "Произошла ошибка при подключении к CloudFlare."
+
+#: includes/classes/class-sbp-wp-admin.php:98
+msgid "Clear Localized Scripts"
+msgstr "Очистить локализованные скрипты"
+
+#: includes/classes/class-sbp-wp-admin.php:112
+msgid "Clear Cloudflare Cache"
+msgstr "Очистить кеш CloudFlare"
+
+#: includes/classes/class-sbp-wp-admin.php:126
+msgid "Clear Sucuri Cache"
+msgstr "Очистить кеш Sucuri"
+
+#: includes/classes/class-sbp-cloudflare.php:143
+msgid "Invalid action."
+msgstr "Недопустимое действие."
+
+#: includes/classes/class-sbp-cloudflare.php:157
+msgid "Curl is not enabled in your hosting."
+msgstr "На вашем хостинге отключен Curl."
+
+#: includes/classes/class-sbp-wp-admin.php:83
+msgid "Warmup Cache"
+msgstr "Разогрев кэша"
+
+#: includes/classes/class-sbp-wp-admin.php:140
+msgid "Sucuri cache cleared."
+msgstr "Кэш Sucuri очищен."
+
+#: includes/classes/class-sbp-wp-admin.php:140
+msgid "Error occured while clearing Sucuri cache. "
+msgstr "Произошла ошибка при очистке кэша Sucuri. "
+
+#: includes/classes/class-sbp-wp-admin.php:152
+msgid "Cloudflare cache cleared."
+msgstr "CloudFlare cache cleared."
+
+#: includes/classes/class-sbp-wp-admin.php:155
+msgid "Error occured while clearing Cloudflare cache. Possible reason: Credentials invalid."
+msgstr "Произошла ошибка при очистке кэша CloudFlare. Возможная причина: недопустимые учетные данные."
+
+#: includes/classes/class-sbp-wp-admin.php:177
+msgid "Localized scripts are cleared."
+msgstr "Локализованные скрипты очищены."
+
+#: includes/classes/class-sbp-cloudflare.php:236
+msgid "You did not provide any CloudFlare credentials."
+msgstr "Вы не предоставили никаких учетных данных CloudFlare."
+
+#: admin/class-speed-booster-pack-admin.php:782
+#: admin/class-speed-booster-pack-admin.php:794
+#: admin/class-speed-booster-pack-admin.php:806
+#: admin/class-speed-booster-pack-admin.php:818
+#: admin/class-speed-booster-pack-admin.php:830
+#: admin/class-speed-booster-pack-admin.php:842
+#: admin/class-speed-booster-pack-admin.php:854
+#: admin/class-speed-booster-pack-admin.php:870
+#: admin/class-speed-booster-pack-admin.php:882
+#: admin/class-speed-booster-pack-admin.php:894
+msgid "Learn more about %s."
+msgstr "Узнать больше о %s."
+
+#: admin/class-speed-booster-pack-admin.php:974
+msgid "Inline & Minify CSS"
+msgstr "Встраивание и минификация CSS"
+
+#: admin/class-speed-booster-pack-admin.php:953
+msgid "Remove critical CSS after onload"
+msgstr "Удаление критических CSS после загрузки"
+
+#: admin/class-speed-booster-pack-admin.php:929
+msgid "Critical CSS is a method to optimize CSS delivery, %1$srecommended by Google%2$s. It allows you to defer all your CSS files and inline the styles of your content above the fold. You can generate critical CSS needed for your website %3$susing a tool like this%4$s and paste them below."
+msgstr "Critical CSS - это метод оптимизации доставки CSS, %1$s рекомендованный Google%2$s. Он позволяет отложить все файлы CSS и встроить стили вашего контента выше сгиба. Вы можете сгенерировать критические CSS, необходимые для вашего сайта %3$sс помощью такого инструмента%4$s и вставить их ниже."
+
+#: admin/class-speed-booster-pack-admin.php:938
+msgid "This CSS block will be injected into all pages if there's no critical CSS blocks with higher priority. %1$sLearn more about the template hierarchy of WordPress.%2$s"
+msgstr "Этот блок CSS будет внедрен на все страницы, если нет критических блоков CSS с более высоким приоритетом. %1$sПодробнее об иерархии шаблонов WordPress.%2$s"
+
+#: admin/class-speed-booster-pack-admin.php:782
+msgid "This CSS block will be injected into the front page of your website."
+msgstr "Этот блок CSS будет внедрен на главную страницу вашего сайта."
+
+#: admin/class-speed-booster-pack-admin.php:794
+msgid "This CSS block will be injected into the blog homepage of your website."
+msgstr "Этот блок CSS будет внедрен на главную страницу блога вашего сайта."
+
+#: admin/class-speed-booster-pack-admin.php:830
+msgid "This CSS block will be injected into all category archive pages."
+msgstr "Этот блок CSS будет внедрен во все страницы архива категорий."
+
+#: admin/class-speed-booster-pack-admin.php:842
+msgid "This CSS block will be injected into all tag archive pages."
+msgstr "Этот блок CSS будет внедрен во все страницы архива тегов."
+
+#: admin/class-speed-booster-pack-admin.php:955
+msgid "Remove critical CSS the onload event fires on browser. Enable this only if you're having styling issues when the pages finish loading."
+msgstr "Удалите критический CSS из события загрузки браузера. Включите, только если у вас есть проблемы со стилем, когда страница полностью загружена."
+
+#. translators: used like "Enable/Disable XXX" where "XXX" is the module name.
+#: admin/class-speed-booster-pack-admin.php:265
+#: admin/class-speed-booster-pack-admin.php:905
+#: admin/class-speed-booster-pack-admin.php:912
+msgid "Optimize CSS"
+msgstr "Оптимизация CSS"
+
+#: admin/class-speed-booster-pack-admin.php:1368
+msgid "Excluded Extensions"
+msgstr "Исключённые расширения"
+
+#: admin/class-speed-booster-pack-admin.php:1381
+msgid "CDN & Proxy"
+msgstr "CDN и прокси"
+
+#: admin/class-speed-booster-pack-admin.php:1363
+msgid "Anything other than WordPress's existing directories should be entered here to be rewritten with the CDN domain. Separated by new lines."
+msgstr "Все, кроме существующих каталогов WordPress, должно быть введено здесь, чтобы быть перезаписанным доменом CDN. Разделенные новыми строками."
+
+#: admin/class-speed-booster-pack-admin.php:1371
+msgid "If you want to exclude certain file types, enter the extensions here. Separated by new lines."
+msgstr "Если вы хотите исключить определенные типы файлов, введите здесь расширения. Разделенные новыми строками."
+
+#: admin/class-speed-booster-pack-admin.php:1296
+msgid "Test Cloudflare connection"
+msgstr "Тест подключение к CloudFlare"
+
+#: admin/class-speed-booster-pack-admin.php:1297
+msgid "Fetching Cloudflare settings..."
+msgstr "Получение настроек CloudFlare..."
+
+#: admin/class-speed-booster-pack-admin.php:1301
+msgid "Your Cloudflare credentials are correct."
+msgstr "Ваши учетные данные ClouFlare верны."
+
+#: admin/class-speed-booster-pack-admin.php:1302
+msgid "Enter your Cloudflare credentials and save settings to see CloudFlare options."
+msgstr "Введите свои учетные данные CloudFlare и сохраните настройки, чтобы увидеть параметры CloudFlare."
+
+#: admin/class-speed-booster-pack-admin.php:1316
+msgid "Connect to Sucuri"
+msgstr "Подключиться к Sucuri"
+
+#: admin/class-speed-booster-pack-admin.php:1319
+msgid "When you connect your Sucuri account, you'll be able to clear your Sucuri cache via your admin bar. Plus, every time %1$s's cache is cleared, Sucuri's cache will be cleared as well."
+msgstr "Когда вы подключите свою учетную запись Sucuri, вы сможете очистить кеш Sucuri через панель администратора. Кроме того, каждый раз, когда кеш %1$s очищается, кеш Sucuri также будет очищаться."
+
+#: admin/class-speed-booster-pack-admin.php:629
+msgid "Creates cache files for the front page and all pages that are linked from the front page, each time the cache is cleared. Note that even though you don't turn this option on, you can manually warm up the cache from your admin bar."
+msgstr "Создает файлы кеша для главной страницы и всех страниц, на которые есть ссылки с главной страницы, при каждой очистке кеша. Обратите внимание, что даже если вы не включите эту опцию, вы можете вручную разогреть кеш из панели администратора."
+
+#: admin/class-speed-booster-pack-admin.php:1323
+msgid "Sucuri API key"
+msgstr "Sucuri API key"
+
+#: admin/class-speed-booster-pack-admin.php:1329
+msgid "Sucuri API Secret"
+msgstr "Sucuri API Secret"
+
+#: admin/class-speed-booster-pack-admin.php:628
+msgid "Warm up cache on clear"
+msgstr "Разогрев кэша при очистке"
+
+#: includes/classes/class-sbp-compatibility-checker.php:106
+msgid "The \"%1$s\" plugin has similar features to %2$s's, which might cause overlaps or even conflicts. Make sure you're not using the similar features of each plugin at the same time, test thoroughly and deactivate %1$s if necessary."
+msgstr "Плагин \"%1$s\" имеет функции, аналогичные %2$s, что может привести к дублированию или даже конфликтам. Убедитесь, что вы не используете одинаковые функции каждого плагина одновременно, тщательно протестируйте и при необходимости деактивируйте %1$s."
+
+#: includes/classes/class-sbp-migrator.php:262
+msgid "With the new version of %s, your settings are migrated to the plugin's new options framework. <a href=\"%s\">Click here to review %1$s's options.</a>"
+msgstr "В новой версии %s ваши настройки перенесены в новую структуру опций плагина. <a href=\"%s\">Нажмите здесь, чтобы просмотреть параметры %1$s.</a>"
+
+#: includes/classes/class-sbp-cache.php:249
+msgid "advanced-cache.php can not be removed. Please remove it manually."
+msgstr "advanced-cache.php удалить нельзя. Удалите его вручную."
+
+#: includes/classes/class-sbp-wp-admin.php:70
+msgid "Clear Cache"
+msgstr "Очистить кэш"
+
+#: admin/class-speed-booster-pack-admin.php:1723
+msgid "On"
+msgstr "Вкл"
+
+#: includes/classes/class-sbp-wp-admin.php:169
+msgid "Cache cleared."
+msgstr "Кэш очищен."
+
+#: includes/classes/class-sbp-cloudflare.php:182
+msgid "Cloudflare didn't respond correctly."
+msgstr "CloudFlare ответил неправильно."
+
+#: admin/class-speed-booster-pack-admin.php:1578
+msgid "Contact us"
+msgstr "Связаться с нами"
+
+#. translators: 1. Optimocha 2. Speed Booster Pack
+#: admin/class-speed-booster-pack-admin.php:1575
+msgid "We are %1$s, a small team of speed optimization experts. Along with hundreds of websites we finished optimizing, we acquired %2$s in 2019 and we're working hard to make this plugin the best speed optimization plugin for WordPress ever since!"
+msgstr "Мы %1$s, небольшая команда экспертов по оптимизации скорости. Наряду с сотнями веб-сайтов, которые мы закончили оптимизировать, мы приобрели %2$s в 2019 году, и с тех пор мы прилагаем все усилия, чтобы сделать этот плагин лучшим плагином для оптимизации скорости для WordPress!"
+
+#: admin/class-speed-booster-pack-admin.php:1576
+msgid "Visit our website"
+msgstr "Посетите наш сайт"
+
+#: admin/class-speed-booster-pack-admin.php:1577
+msgid "Learn more about our tailored Complete Speed Optimization services"
+msgstr "Узнайте больше о наших индивидуальных услугах по полной оптимизации скорости"
+
+#: admin/class-speed-booster-pack-admin.php:1582
+msgid "Special thanks"
+msgstr "Особая благодарность"
+
+#. translators: 1. Speed Booster Pack 2. link to the speedboosterpack.com
+#. contact form 3. link to the GitHub page
+#: admin/class-speed-booster-pack-admin.php:1587
+msgid "We made use of the following libraries and frameworks in Speed Booster Pack, so we'd like to give them a shout out and thank them:"
+msgstr "Мы использовали следующие библиотеки и фреймворки в Speed Booster Pack, поэтому мы хотели бы выразить им признательность и поблагодарить их:"
+
+#: admin/class-speed-booster-pack-admin.php:435
+msgid "minutes"
+msgstr "минуты"
+
+#: admin/class-speed-booster-pack-admin.php:495
+msgid "WordPress version"
+msgstr "Версия WordPress"
+
+#: admin/class-speed-booster-pack-admin.php:1538
+msgid "Tools"
+msgstr "Инструменты"
+
+#: admin/class-speed-booster-pack-admin.php:1561
+msgid "About"
+msgstr "О нас"
+
+#: admin/class-speed-booster-pack-admin.php:453
+msgid "Shortlinks"
+msgstr "Короткие ссылки"
+
+#: admin/class-speed-booster-pack-admin.php:460
+msgid "Next/previous posts links"
+msgstr "Ссылки на следующию/предыдущию запись"
+
+#. translators: 1. WP_POST_REVISIONS 2. wp-config.php
+#. translators: 1. AUTOSAVE_INTERVAL 2. wp-config.php
+#: admin/class-speed-booster-pack-admin.php:425
+#: admin/class-speed-booster-pack-admin.php:438
+msgid "Note: If the %1$s constant is set in your %2$s file, it will override this setting."
+msgstr "Примечание. Если в файле %2$s задана константа %1$s, она переопределит этот параметр."
+
+#. translators: 1. opening tag for the hyperlink to the support article for
+#. revisions 2. closing tag for the hyperlink
+#: admin/class-speed-booster-pack-admin.php:423
+msgid "Limits the number of %1$spost revisions%2$s saved for each post. Keeping 3 or 5 revisions for each post should be enough for most sites. Set it to 0 to disable post revisions completely."
+msgstr "Ограничивает количество %1$sредакций записи%2$s, сохраняемых для каждого сообщения. Для большинства сайтов должно быть достаточно 3 или 5 редакций для каждой записи. Установите его на 0, чтобы полностью отключить редакции записей."
+
+#: admin/class-speed-booster-pack-admin.php:436
+msgid "Sets how frequent the content is saved automatically while editing. WordPress sets it to 1 minute by default, and you can't set it to a shorter interval."
+msgstr "Устанавливает частоту автоматического сохранения содержимого при редактировании. По умолчанию WordPress устанавливает значение 1 минута, и вы не можете установить более короткий интервал."
+
+#. translators: %s = <head>
+#: admin/class-speed-booster-pack-admin.php:445
+msgid "Declutter %s"
+msgstr "Наведите порядок %s"
+
+#: admin/class-speed-booster-pack-admin.php:449
+msgid "Enabling these options removes corresponding elements from your HTML source code. If you don't know what they are, it's probably safer for you to keep them disabled."
+msgstr "Включение этих параметров удаляет соответствующие элементы из исходного кода HTML. Если вы не знаете, что это такое, для вас, вероятно, безопаснее оставить их отключенными."
+
+#: admin/class-speed-booster-pack-admin.php:467
+msgid "WLW Manifest link"
+msgstr "Ссылка wlwmanifest"
+
+#: admin/class-speed-booster-pack-admin.php:474
+msgid "Really Simple Discovery (RSD) link"
+msgstr "Ссылка Really Simple Discovery (RSD)"
+
+#: admin/class-speed-booster-pack-admin.php:481
+msgid "REST API links"
+msgstr "Ссылки REST API"
+
+#: admin/class-speed-booster-pack-admin.php:488
+msgid "RSS feed links"
+msgstr "Ссылки RSS feed"
+
+#. translators: %s = Speed Booster Pack
+#: admin/class-speed-booster-pack-admin.php:1545
+msgid "Backup %s Settings"
+msgstr "Настройки резервного копирования %s"
+
+#. translators: %s = Optimocha
+#: admin/class-speed-booster-pack-admin.php:1570
+msgid "About %s"
+msgstr "Об %s"
+
+#: admin/class-speed-booster-pack-admin.php:411
+msgid "Optimized"
+msgstr "Оптимизировано"
+
+#: admin/class-speed-booster-pack-admin.php:421
+msgid "revisions"
+msgstr "редакции"
+
+#: admin/class-speed-booster-pack-admin.php:412
+msgid "Disabled"
+msgstr "Отключить"
+
+#: admin/class-speed-booster-pack-admin.php:346
+msgid "Disabling this will prevent pinging this website to ping itself (its other posts etc.) during publishing, which will improve the speed of publishing posts or pages."
+msgstr "Отключение этого параметра предотвратит пингование этим сайтом самого себя (других записей и т.д.) во время публикации, что повысит скорость публикации записей или страниц."
+
+#: admin/class-speed-booster-pack-admin.php:355
+msgid "Removes the unnecessary emoji scripts from your website front-end. Doesn't remove emojis, don't worry."
+msgstr "Удаляет ненужные скрипты emoji с фронт-энда вашего сайта. Не удаляет эмодзи, не волнуйтесь."
+
+#: admin/class-speed-booster-pack-admin.php:352
+msgid "Dequeue emoji scripts"
+msgstr "Вывести из очереди скрипты emoji"
+
+#: admin/class-speed-booster-pack-admin.php:361
+msgid "Dequeue the post embed script"
+msgstr "Вывести из очереди скрипт встраивания в запись"
+
+#: admin/class-speed-booster-pack-admin.php:364
+msgid "Disables embedding posts from WordPress-based websites (including your own) which converts URLs into heavy iframes."
+msgstr "Отключает встраивание записей с веб-сайтов на основе WordPress (включая ваши собственные), которые преобразуют URL-адреса в тяжелые фреймы."
+
+#: admin/class-speed-booster-pack-admin.php:379
+msgid "Dequeue Dashicons CSS"
+msgstr "Вывести из очереди Dashicons CSS"
+
+#. translators: 1. <strong> 2. </strong>
+#: admin/class-speed-booster-pack-admin.php:383
+msgid "Removes dashicons.css from your front-end for your visitors. Since Dashicons are required for the admin bar, %1$sdashicons.css will not be removed for logged-in users%2$s."
+msgstr "Удаляет dashicons.css из вашего интерфейса для ваших посетителей. Так как Dashicons необходимы для панели администратора, %1$sdashicons.css не будет удален для вошедших в систему пользователей%2$s."
+
+#: admin/class-speed-booster-pack-admin.php:388
+msgid "Dequeue Gutenberg CSS"
+msgstr "Вывести из очереди Gutenberg CSS"
+
+#: admin/class-speed-booster-pack-admin.php:391
+msgid "If you're not using the block editor (Gutenberg) in your posts/pages, this is a safe setting to enable."
+msgstr "Если вы не используете блочный редактор (Gutenberg) в своих записях/страницах, этот параметр можно безопасно включить."
+
+#: admin/class-speed-booster-pack-admin.php:404
+msgid "Heartbeat settings"
+msgstr "Настройки Heartbeat"
+
+#. translators: 1. opening tag for the hyperlink to the Heartbeat API 2.
+#. closing tag for the hyperlink
+#: admin/class-speed-booster-pack-admin.php:407
+msgid "Controls the %1$sHeartbeat API%2$s, which checks if the user is still logged-in or not every 15 to 60 seconds."
+msgstr "Управляет %1$sHeartbeat API%2$s, который каждые 15–60 секунд проверяет, вошел ли пользователь в систему или нет."
+
+#. translators: 1. opening tag for the hyperlink to the Heartbeat API 2.
+#. closing tag for the hyperlink
+#: admin/class-speed-booster-pack-admin.php:407
+msgid "\"Enabled\" lets it run like usual, \"Optimized\" sets both intervals to 120 seconds, and \"Disabled\" disables the Heartbeat API completely."
+msgstr "«Включено» позволяет ему работать как обычно, «Оптимизировано» устанавливает оба интервала в 120 секунд, а «Отключено» полностью отключает API Heartbeat."
+
+#: admin/class-speed-booster-pack-admin.php:410
+msgid "Enabled"
+msgstr "Включено"
+
+#: admin/class-speed-booster-pack-admin.php:338
+msgid "Removes the query strings (characters that come after the question mark) at the end of enqueued asset URLs."
+msgstr "Удаляет строки запроса (символы, идущие после вопросительного знака) в конце URL-адресов ресурсов, поставленных в очередь."
+
+#: admin/class-speed-booster-pack-admin.php:335
+msgid "Trim query strings"
+msgstr "Обрезать строки запроса"
+
+#. translators: %s = hyperlink to the instant.page website
+#: admin/class-speed-booster-pack-admin.php:330
+msgid "Enqueues %s (locally), which basically boosts the speed of navigating through your whole website."
+msgstr "Ставит в очередь %s (локально), что в основном повышает скорость навигации по всему веб-сайту."
+
+#: admin/class-speed-booster-pack-admin.php:1415
+msgid "Disable cart fragments"
+msgstr "Отключить cart fragments"
+
+#: admin/class-speed-booster-pack-admin.php:1424
+msgid "Optimize non-WooCommerce pages"
+msgstr "Оптимизация страниц, отличных от WooCommerce."
+
+#: admin/class-speed-booster-pack-admin.php:1427
+msgid "Prevents loading of WooCommerce-related scripts and styles on non-WooCommerce pages."
+msgstr "Предотвращает загрузку скриптов и стилей, связанных с WooCommerce, на страницах, отличных от WooCommerce."
+
+#: admin/class-speed-booster-pack-admin.php:1435
+msgid "Disables the password strength meter for password inputs during a WooCommerce checkout."
+msgstr "Отключает проверку надежности пароля для ввода пароля во время оформления заказа WooCommerce."
+
+#: admin/class-speed-booster-pack-admin.php:1432
+msgid "Disable password strength meter"
+msgstr "Отключить проверку надежности пароля"
+
+#. translators: %s = cart-fragments.js
+#: admin/class-speed-booster-pack-admin.php:1419
+msgid "Dequeues the %s file if the visitor's cart is empty,  preventing an unnecessary and slow AJAX request."
+msgstr "Выводит из очереди файл %s, если корзина посетителя пуста, предотвращая ненужный и медленный запрос AJAX."
+
+#: admin/class-speed-booster-pack-admin.php:980
+msgid "Inlines all CSS files into the HTML output. Useful for lightweight designs but might be harmful for websites with over 500KB of total CSS."
+msgstr "Встроить все файлы CSS в HTML. Полезно для облегченных дизайнов, но может снизить производительность, если размер CSS превышает 500 КБ."
+
+#: admin/class-speed-booster-pack-admin.php:986
+msgid "Minify all inlined CSS"
+msgstr "Минифицировать все встроенные CSS"
+
+#: admin/class-speed-booster-pack-admin.php:989
+msgid "Minifies the already inlined CSS."
+msgstr "Минифицирует уже встроенный CSS."
+
+#: admin/class-speed-booster-pack-admin.php:999
+msgid "If your design breaks after enabling the CSS options above, you can exclude CSS file URLs here. One rule per line."
+msgstr "Если у вашего дизайна возникли проблемы после включения опции CSS выше, вы можете исключить здесь файлы CSS. Один на строку."
+
+#: admin/class-speed-booster-pack-admin.php:1133
+msgid "Enable preloading of the assets specified below."
+msgstr "Включите предзагрузку активов, указанных ниже."
+
+#: admin/class-speed-booster-pack-admin.php:1355
+msgid "Rewrites all asset URLs with the specified CDN domain. Enter the CDN domain without a protocol or a trailing slash; a relative protocol will be automatically added to all changed asset URLs."
+msgstr "Перезаписывает все URL-адреса активов с указанным доменом CDN. Введите домен CDN без протокола или косой черты в конце; относительный протокол будет автоматически добавлен ко всем измененным URL-адресам активов."
+
+#: admin/class-speed-booster-pack-admin.php:1045
+msgid "Localize Google Analytics & Google Tag Manager"
+msgstr "Локализация Google Analytics и Google Tag Manager"
+
+#: admin/class-speed-booster-pack-admin.php:1048
+msgid "Searches for Google Analytics or Google Tag Manager scripts (analytics.js, gtag.js or gtm.js) in your page sources, and replaces them with a locally saved script."
+msgstr "Ищет скрипты Google Analytics или Google Tag Manager (analytics.js, gtag.js или gtm.js) в источниках ваших страниц и заменяет их локально сохраненным скриптом."
+
+#: admin/class-speed-booster-pack-admin.php:1076
+#: admin/class-speed-booster-pack-admin.php:1684
+#: admin/class-speed-booster-pack-admin.php:1722
+msgid "Off"
+msgstr "Откл"
+
+#: admin/class-speed-booster-pack-admin.php:609
+#: admin/class-speed-booster-pack-admin.php:694
+msgid "hours"
+msgstr "часы"
+
+#: admin/class-speed-booster-pack-admin.php:1071
+msgid "Optimize JavaScript"
+msgstr "Оптимизация JavaScript"
+
+#. translators: used like "Enable/Disable XXX" where "XXX" is the module name.
+#: admin/class-speed-booster-pack-admin.php:317
+#: admin/class-speed-booster-pack-admin.php:598
+#: admin/class-speed-booster-pack-admin.php:676
+#: admin/class-speed-booster-pack-admin.php:912
+#: admin/class-speed-booster-pack-admin.php:1013
+#: admin/class-speed-booster-pack-admin.php:1343
+#: admin/class-speed-booster-pack-admin.php:1406
+msgid "Enable/Disable"
+msgstr "Включить/Отключить"
+
+#: admin/class-speed-booster-pack-admin.php:637
+#: admin/class-speed-booster-pack-admin.php:713
+msgid "Exclude URLs"
+msgstr "Исключить URLs"
+
+#: admin/class-speed-booster-pack-admin.php:1177
+msgid "Connect to Cloudflare"
+msgstr "Подключиться к CloudFlare"
+
+#: admin/class-speed-booster-pack-admin.php:1053
+msgid "Lazy load media"
+msgstr "Отложенная загрузка медиа"
+
+#: admin/class-speed-booster-pack-admin.php:604
+#: admin/class-speed-booster-pack-admin.php:690
+msgid "Cache expiry time"
+msgstr "Время действия кэша"
+
+#: admin/class-speed-booster-pack-admin.php:610
+#: admin/class-speed-booster-pack-admin.php:695
+msgid "How many hours to expire a cached page (1 or higher). Expired cache files are regenerated automatically."
+msgstr "Время, необходимое для обновления кеша страницы (в часах, не менее 1 часа). Кэш с истекшим сроком действия автоматически обновляется."
+
+#: admin/class-speed-booster-pack-admin.php:619
+#: admin/class-speed-booster-pack-admin.php:704
+msgid "Separate mobile cache"
+msgstr "Отдельный мобильный кеш"
+
+#: admin/class-speed-booster-pack-admin.php:620
+#: admin/class-speed-booster-pack-admin.php:705
+msgid "Creates separate cache files for mobile and desktop. Useful if you have mobile-specific plugins or themes. Not necessary if you have a responsive theme."
+msgstr "Создает отдельные файлы кеша для мобильных и настольных компьютеров. Полезно, если у вас есть плагины или темы для мобильных устройств. Не обязательно, если у вас адаптивная тема."
+
+#: admin/class-speed-booster-pack-admin.php:638
+#: admin/class-speed-booster-pack-admin.php:714
+msgid "Enter one URL per line to exclude them from caching. Cart and Checkout pages of WooCommerce are always excluded, so you don't have to set them in here."
+msgstr "Введите по одному URL-адресу в строке, чтобы исключить их из кэширования. Страницы корзины и оформления заказа WooCommerce всегда исключаются, поэтому вам не нужно указывать их здесь."
+
+#: admin/class-speed-booster-pack-admin.php:655
+#: admin/class-speed-booster-pack-admin.php:731
+msgid "Cached query strings"
+msgstr "Кэшированные строки запроса"
+
+#: admin/class-speed-booster-pack-admin.php:656
+msgid "Enter one query string per line to cache URLs with those query strings."
+msgstr "Введите по одной строке запроса в строку, чтобы кэшировать URL-адреса с этими строками запроса."
+
+#. translators: 1. <code> 2. </code>
+#: admin/class-speed-booster-pack-admin.php:658
+msgid "For example, after adding \"foo\" to the list, %1$sexample.com/blog-post/?foo=bar%2$s will be cached."
+msgstr "Например, после добавления «foo» в список %1$sexample.com/blog-post/?foo=bar%2$s будет закеширован."
+
+#. translators: both %s instances are the names of the hosting company.
+#: includes/sbp-helpers.php:59 includes/sbp-helpers.php:67
+#: includes/sbp-helpers.php:75 includes/sbp-helpers.php:80
+#: includes/sbp-helpers.php:85 includes/sbp-helpers.php:90
+#: includes/sbp-helpers.php:95 includes/sbp-helpers.php:100
+#: includes/sbp-helpers.php:105 includes/sbp-helpers.php:110
+msgid "Since you're using %s, cache feature is completely disabled to ensure compatibility with internal caching system of %s."
+msgstr "Поскольку вы используете %s, функция кэширования полностью отключена для обеспечения совместимости с внутренней системой кэширования %s."
+
+#: admin/class-speed-booster-pack-admin.php:1299
+msgid "Your Cloudflare credentials are incorrect."
+msgstr "Ваши учетные данные CloudFlare неверны."
+
+#: admin/class-speed-booster-pack-admin.php:1183
+msgid "Cloudflare global API key"
+msgstr "CloudFlare global API key"
+
+#: admin/class-speed-booster-pack-admin.php:1186
+msgid "You can find it using this tutorial."
+msgstr "Вы можете найти его с помощью этого руководства."
+
+#: admin/class-speed-booster-pack-admin.php:1190
+msgid "Cloudflare email address"
+msgstr "Email-адрес CloudFlare"
+
+#: admin/class-speed-booster-pack-admin.php:1193
+msgid "The email address you signed up for Cloudflare with."
+msgstr "Email-адрес, с помощью которого вы зарегистрировались на CloudFlare."
+
+#: admin/class-speed-booster-pack-admin.php:1197
+msgid "Cloudflare zone ID"
+msgstr "ID зоны CloudFlare"
+
+#: admin/class-speed-booster-pack-admin.php:1200
+msgid "You can find your zone ID in the Overview tab on your Cloudflare panel."
+msgstr "Вы можете найти свой ID зоны на вкладке Overview на панели CloudFlare."
+
+#: admin/class-speed-booster-pack-admin.php:321
+#: admin/class-speed-booster-pack-admin.php:599
+#: admin/class-speed-booster-pack-admin.php:677
+#: admin/class-speed-booster-pack-admin.php:916
+#: admin/class-speed-booster-pack-admin.php:1016
+#: admin/class-speed-booster-pack-admin.php:1410
+msgid "Enables or disables the whole module without resetting its settings."
+msgstr "Включает или отключить весь модуль без сброса его настроек."
+
+#. translators: 1: plugin owner's name (Optimocha) 2: Speed Booster Pack (Speed
+#. Booster Pack) 3: hyperlink to the owner's website
+#: admin/class-speed-booster-pack-admin.php:299
+msgid "As %1$s, we like to brag about completing hundreds of tailored speed optimization jobs for different websites. (This experience is actually the source of the know-how that helps %2$s get better on every release!) If you're willing to invest in speeding up your website, not just with %2$s but as a whole, feel free to contact us on %3$s and benefit from our expertise on speed optimization!"
+msgstr "Как %1$s, мы любим хвастаться выполнением сотен индивидуальных заданий по оптимизации скорости для разных веб-сайтов. (Этот опыт на самом деле является источником ноу-хау, которое помогает %2$s становиться лучше с каждым выпуском!) Если вы готовы инвестировать в ускорение своего веб-сайта не только с %2$s, но и в целом, не стесняйтесь обращаться к нам по адресу %3$s и воспользуйтесь нашим опытом в области оптимизации скорости!"
+
+#: admin/class-speed-booster-pack-admin.php:1056
+msgid "Defers loading of images, videos and iframes to page onload."
+msgstr "Откладывает загрузку изображений, видео и iframe до загрузки страницы."
+
+#: admin/class-speed-booster-pack-admin.php:1062
+msgid "Lazy load exclusions"
+msgstr "Исключения отложенной загрузки"
+
+#: admin/class-speed-booster-pack-admin.php:1024
+msgid "Removes all whitespace characters from the HTML output, minimizing the HTML size."
+msgstr "Удаляет все пробельные символы из вывода HTML, минимизируя размер HTML."
+
+#: admin/class-speed-booster-pack-admin.php:1032
+msgid "Combines all Google Fonts URLs into a single URL and optimizes loading of that URL."
+msgstr "Объединяет все URL-адреса Google Fonts в один URL-адрес и оптимизирует загрузку этого URL-адреса."
+
+#: admin/class-speed-booster-pack-admin.php:1066
+msgid "Excluding important images at the top of your pages (like your logo and such) is a good idea. One URL per line."
+msgstr "Исключение важных изображений в верхней части страниц (напр., логотип и т.п.) - хорошая идея. Один URL в строке."
+
+#: admin/class-speed-booster-pack-admin.php:294
+msgid "If you're looking for professional help..."
+msgstr "Если вам нужна профессиональная помощь..."
+
+#. translators: 1. Speed Booster Pack 2. link to the plugin's reviews page on
+#. wp.org
+#: admin/class-speed-booster-pack-admin.php:290
+msgid "Almost forgot: If you like %1$s, it would mean a lot to us if you gave a fair rating on %2$s, because highly rated plugins are shown to more users on the WordPress plugin directory, meaning that we'll have no choice but to take better care of %1$s!"
+msgstr "Чуть не забыл: если вам нравится %1$s, для нас будет очень важно, если вы дадите справедливую оценку %2$s, потому что плагины с высокими оценками показываются большему количеству пользователей в каталоге плагинов WordPress, а это означает, что мы у меня нет другого выбора, кроме как лучше заботиться о %1$s!"
+
+#. translators: %s = Optimocha
+#: admin/class-speed-booster-pack-admin.php:288
+msgid "Your friends at %s"
+msgstr "Ваши друзья в %s"
+
+#: admin/class-speed-booster-pack-admin.php:282
+msgid "That's it, enjoy!"
+msgstr "Вот и все, наслаждайтесь!"
+
+#: admin/class-speed-booster-pack-admin.php:286
+msgid "We really hope that you'll enjoy working with our plugin. Always remember that this is a powerful tool, and using powerful tools might hurt you if you're not careful. Have fun!"
+msgstr "Мы очень надеемся, что вам понравится работать с нашим плагином. Всегда помните, что это мощный инструмент, и использование мощных инструментов может навредить вам, если вы не будете осторожны. Веселиться!"
+
+#: admin/class-speed-booster-pack-admin.php:266
+msgid "This module helps you optimize the static assets in your pages by minifying HTML, lazy loading media (images, videos and iframes), deferring JavaScript, optimizing Google fonts and preloading any asset you want."
+msgstr "Этот модуль поможет вам оптимизировать статические ресурсы на ваших страницах за счет минимизации HTML, отложенной загрузки мультимедиа (изображения, видео и iframes), отсрочки JavaScript, оптимизации шрифтов Google и предварительной загрузки любых ресурсов, которые вы хотите."
+
+#: admin/class-speed-booster-pack-admin.php:263
+msgid "This module lets you tweak the WordPress core and your page sources by dequeueing core scripts/styles, decluttering &lt;head&gt;, optimizing revisions and the Heartbeat API and so on."
+msgstr "Этот модуль позволяет настроить ядро WordPress и исходные коды страниц, выводя из очереди основные скрипты/стили, очищая &lt;head&gt;, оптимизируя версии и API Heartbeat и так далее."
+
+#. translators: used like "Enable/Disable XXX" where "XXX" is the module name.
+#: admin/class-speed-booster-pack-admin.php:264
+#: admin/class-speed-booster-pack-admin.php:598
+#: admin/class-speed-booster-pack-admin.php:765
+msgid "Caching"
+msgstr "Кеширование"
+
+#. translators: used like "Enable/Disable XXX" where "XXX" is the module name.
+#: admin/class-speed-booster-pack-admin.php:266
+#: admin/class-speed-booster-pack-admin.php:1013
+#: admin/class-speed-booster-pack-admin.php:1160
+msgid "Assets"
+msgstr "Активы"
+
+#. translators: %s = Speed Booster Pack
+#: admin/class-speed-booster-pack-admin.php:262
+msgid "Each module of this plugin has different sets of really cool features that can help speed up your website:"
+msgstr "Каждый модуль этого плагина имеет различные наборы действительно классных функций, которые могут помочь ускорить работу вашего сайта:"
+
+#: admin/class-speed-booster-pack-admin.php:264
+msgid "This module caches your pages into static HTML files, greatly reducing database queries. It also helps browsers cache static assets more efficiently."
+msgstr "Этот модуль кэширует ваши страницы в статические HTML-файлы, значительно сокращая количество запросов к базе данных. Это также помогает браузерам более эффективно кэшировать статические ресурсы."
+
+#. translators: %s = Speed Booster Pack
+#: admin/class-speed-booster-pack-admin.php:252
+msgid "Welcome to %s!"
+msgstr "Добро пожаловать в %s!"
+
+#: admin/class-speed-booster-pack-admin.php:243
+msgid "Dashboard"
+msgstr "Консоль"
+
+#. translators: 1: plugin name 2: opening tag for the hyperlink 3: closing tag
+#. for the hyperlink
+#: admin/class-speed-booster-pack-admin.php:236
+msgid "Thank you for using %1$s! If you like our plugin, be sure to %2$sleave a fair review%3$s."
+msgstr "Спасибо за использование %1$s! Если вам нравится наш плагин, обязательно %2$sоставьте положительный отзыв%3$s."
+
+#. translators: %s = Speed Booster Pack
+#: admin/class-speed-booster-pack-admin.php:257
+msgid "Thank you for installing %s! We really hope you'll like our plugin and greatly benefit from it. On this page, you'll find a small introduction to the plugin's features, and a few other things."
+msgstr "Спасибо за установку %s! Мы очень надеемся, что вам понравится наш плагин и вы извлечете из него большую пользу. На этой странице вы найдете небольшое введение в функции плагина и некоторые другие вещи."
+
+#. Plugin URI of the plugin
+msgid "https://speedboosterpack.com"
+msgstr "https://speedboosterpack.com"
+
+#. Description of the plugin
+msgid "PageSpeed optimization is vital for SEO: A faster website equals better conversions. Optimize & cache your site with this smart plugin!"
+msgstr "Оптимизация PageSpeed жизненно важна для SEO: чем быстрее веб-сайт, тем выше конверсия. Оптимизируйте и кэшируйте свой сайт с помощью этого умного плагина!"
+
+#: admin/class-speed-booster-pack-admin.php:1124
+msgid "Preload assets"
+msgstr "Предварительная загрузка активов"
+
+#: admin/class-speed-booster-pack-admin.php:1139
+msgid "Enter full URLs of the assets you want to preload. One URL per line."
+msgstr "Введите полные URL-адреса ресурсов, которые вы хотите предварительно загрузить. Один URL на строку."
+
+#: admin/class-speed-booster-pack-admin.php:1029
+msgid "Optimize Google Fonts"
+msgstr "Оптимизация шрифтов Google"
+
+#: admin/class-speed-booster-pack-admin.php:326
+msgid "Enable instant.page"
+msgstr "Включить Instant.page"
+
+#: admin/class-speed-booster-pack-admin.php:977
+msgid "Inline all CSS"
+msgstr "Встроить все CSS"
+
+#: admin/class-speed-booster-pack-admin.php:1360
+msgid "Included Directories"
+msgstr "Включенные каталоги"
+
+#: admin/class-speed-booster-pack-admin.php:995
+msgid "CSS exclusions"
+msgstr "Исключения CSS"
+
+#: admin/class-speed-booster-pack-admin.php:431
+msgid "Autosave interval"
+msgstr "Интервал автосохранения"
+
+#: admin/class-speed-booster-pack-admin.php:418
+msgid "Limit post revisions"
+msgstr "Установить лимит редакций записи"
+
+#: admin/class-speed-booster-pack-admin.php:343
+msgid "Disable self pingbacks"
+msgstr "Запретить сайту пинговать себя"
+
+#: admin/class-speed-booster-pack-admin.php:1339
+#: admin/class-speed-booster-pack-admin.php:1343
+msgid "CDN"
+msgstr "CDN"
+
+#. Author of the plugin
+msgid "Optimocha"
+msgstr "Optimocha"
+
+#. Author URI of the plugin
+msgid "https://optimocha.com"
+msgstr "https://optimocha.com"
+
+#. translators: used like "Enable/Disable XXX" where "XXX" is the module name.
+#: admin/class-speed-booster-pack-admin.php:263
+#: admin/class-speed-booster-pack-admin.php:311
+#: admin/class-speed-booster-pack-admin.php:317
+msgid "General"
+msgstr "Основные"
+
+#: admin/class-speed-booster-pack-admin.php:1021
+msgid "Minify HTML"
+msgstr "Минификация HTML"
+
+#. Plugin Name of the plugin
+msgid "Speed Booster Pack"
+msgstr "Speed Booster Pack"

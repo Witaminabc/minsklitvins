@@ -1,0 +1,2749 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: YayMail Pro - WooCommerce Email Customizer\n"
+"POT-Creation-Date: 2023-06-19 10:37+0700\n"
+"PO-Revision-Date: 2023-12-16 16:52+0000\n"
+"Last-Translator: \n"
+"Language-Team: Русский\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10 >= 2 && "
+"n%10<=4 &&(n%100<10||n%100 >= 20)? 1 : 2);\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-Basepath: ../..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: yaymail.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.min.js\n"
+"X-Poedit-SearchPathExcluded-1: release\n"
+"X-Poedit-SearchPathExcluded-2: apps\n"
+"X-Poedit-SearchPathExcluded-3: assets\n"
+"X-Poedit-SearchPathExcluded-4: tools\n"
+"X-Poedit-SearchPathExcluded-5: includes/MailBuilder/languages\n"
+"X-Poedit-SearchPathExcluded-6: "
+"includes/Templates/DefaultTemplate/OrderStatus.php\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: ru-RU\n"
+"X-Loco-Version: 2.6.6; wp-6.4.2"
+
+#: includes/Ajax.php:70
+msgid "Export successfully."
+msgstr "Экспорт успешно выполнен."
+
+#: includes/Ajax.php:203 includes/Ajax.php:282 includes/Ajax.php:428
+#: includes/Ajax.php:620 includes/Ajax.php:678 includes/Ajax.php:701
+#: includes/Ajax.php:872 includes/Ajax.php:902 includes/Ajax.php:925
+#: includes/Ajax.php:953 includes/Ajax.php:1001 includes/Ajax.php:1033
+#: includes/Ajax.php:1068 includes/Ajax.php:1085 includes/Ajax.php:1102
+#: includes/Ajax.php:1120 includes/Ajax.php:1136 includes/Ajax.php:1184
+#: includes/Ajax.php:1236 includes/Ajax.php:1314 includes/Helper/Helper.php:14
+#: includes/MailBuilder/Shortcodes.php:825
+#: includes/YayCommerceMenu/OtherPluginsMenu.php:292
+#: includes/YayCommerceMenu/OtherPluginsMenu.php:341
+#: includes/YayCommerceMenu/OtherPluginsMenu.php:389
+msgid "Nonce is invalid"
+msgstr "Недействительный nonce"
+
+#: includes/Ajax.php:220
+msgid "Plugin installation successful."
+msgstr "Установка плагина успешно завершена."
+
+#: includes/Ajax.php:290
+msgid "Invalid email format!"
+msgstr "Неверный формат электронной почты!"
+
+#: includes/Ajax.php:323
+msgid "Email has been sent."
+msgstr "Письмо отправлено."
+
+#: includes/Ajax.php:330 includes/Ajax.php:604 includes/Ajax.php:658
+#: includes/Ajax.php:661 includes/Ajax.php:744
+msgid "Template not Exists!."
+msgstr "Шаблон не существует!"
+
+#: includes/Ajax.php:334
+msgid "Error send mail!"
+msgstr "Ошибка отправки письма!"
+
+#: includes/Ajax.php:344
+msgid "Email Test"
+msgstr "Тест электронной почты"
+
+#: includes/Ajax.php:433 includes/Page/Source/DefaultElement.php:12
+#: includes/Templates/DefaultTemplate/AdvancedShipmentTracking/PartiallyShipped.php:26
+#: includes/Templates/DefaultTemplate/AdvancedShipmentTracking/ShippedOrder.php:26
+#: includes/Templates/DefaultTemplate/CancelledOrder.php:30
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:50
+#: includes/Templates/DefaultTemplate/CustomerCompletedOrder.php:28
+#: includes/Templates/DefaultTemplate/CustomerInvoice.php:30
+#: includes/Templates/DefaultTemplate/CustomerNote.php:29
+#: includes/Templates/DefaultTemplate/CustomerOnHoldOrder.php:28
+#: includes/Templates/DefaultTemplate/CustomerProcessingOrder.php:30
+#: includes/Templates/DefaultTemplate/CustomerRefundedOrder.php:28
+#: includes/Templates/DefaultTemplate/FailedOrder.php:29
+#: includes/Templates/DefaultTemplate/NewOrder.php:27
+#: views/templates/emails/email-billing-shipping-address-title.php:13
+#: views/templates/emails/email-billing-shipping-address.php:21
+msgid "Shipping Address"
+msgstr "Адрес доставки"
+
+#: includes/Ajax.php:434 includes/Page/Source/DefaultElement.php:13
+#: includes/Templates/DefaultTemplate/AdvancedShipmentTracking/PartiallyShipped.php:27
+#: includes/Templates/DefaultTemplate/AdvancedShipmentTracking/ShippedOrder.php:27
+#: includes/Templates/DefaultTemplate/CancelledOrder.php:31
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:51
+#: includes/Templates/DefaultTemplate/CustomerCompletedOrder.php:29
+#: includes/Templates/DefaultTemplate/CustomerInvoice.php:31
+#: includes/Templates/DefaultTemplate/CustomerNote.php:30
+#: includes/Templates/DefaultTemplate/CustomerOnHoldOrder.php:29
+#: includes/Templates/DefaultTemplate/CustomerProcessingOrder.php:31
+#: includes/Templates/DefaultTemplate/CustomerRefundedOrder.php:29
+#: includes/Templates/DefaultTemplate/FailedOrder.php:30
+#: includes/Templates/DefaultTemplate/NewOrder.php:28
+#: views/templates/emails/email-billing-shipping-address-title.php:14
+#: views/templates/emails/email-billing-shipping-address.php:14
+msgid "Billing Address"
+msgstr "Адрес выставления счета"
+
+#: includes/Ajax.php:597
+msgid "Email has been saved."
+msgstr "Электронное письмо сохранено."
+
+#: includes/Ajax.php:607 includes/Ajax.php:664
+msgid "Error save data."
+msgstr "Ошибка сохранения данных."
+
+#: includes/Ajax.php:653
+msgid "Copied Template successfully."
+msgstr "Шаблон успешно скопирован."
+
+#: includes/Ajax.php:688 includes/Ajax.php:748
+msgid "Error Reset Template!"
+msgstr "Ошибка сброса шаблона!"
+
+#: includes/Ajax.php:731 includes/Ajax.php:742
+msgid "Template reset successfully."
+msgstr "Шаблон успешно сброшен."
+
+#: includes/Ajax.php:850
+msgid "Import Failed."
+msgstr "Импорт не удался."
+
+#: includes/Ajax.php:852
+msgid "Imported successfully."
+msgstr "Успешно импортировано."
+
+#: includes/Ajax.php:854
+msgid "File not found."
+msgstr "Файл не найден."
+
+#: includes/Ajax.php:857
+msgid "File not correct format."
+msgstr "Файл в неверном формате."
+
+#: includes/Ajax.php:860
+msgid "Please upload 1 file to import."
+msgstr "Пожалуйста, загрузите 1 файл для импорта."
+
+#: includes/Ajax.php:886 includes/Ajax.php:910
+msgid "Settings saved."
+msgstr "Настройки сохранены."
+
+#: includes/Ajax.php:888 includes/Ajax.php:912 includes/Ajax.php:940
+#: includes/Ajax.php:988
+msgid "Settings Failed!."
+msgstr "Ошибка сохранения настроек!"
+
+#: includes/Ajax.php:938
+msgid "Language changed. Please wait for reloading page"
+msgstr "Язык изменен. Пожалуйста, дождитесь перезагрузки страницы"
+
+#: includes/Ajax.php:983
+msgid "change revision"
+msgstr "изменить ревизию"
+
+#: includes/Ajax.php:1013
+msgid "clear revision"
+msgstr "очистить ревизию"
+
+#: includes/Ajax.php:1017
+msgid "Not have template"
+msgstr "Шаблон отсутствует"
+
+#: includes/Ajax.php:1020
+msgid "Failed!."
+msgstr "Неудача!"
+
+#: includes/Ajax.php:1058 includes/Ajax.php:1060 includes/Ajax.php:1075
+#: includes/Ajax.php:1077 includes/Ajax.php:1092 includes/Ajax.php:1094
+#: includes/Ajax.php:1109 includes/Ajax.php:1111 includes/Ajax.php:1126
+#: includes/Ajax.php:1128
+msgid "Failed!"
+msgstr "Ошибка!"
+
+#: includes/Ajax.php:1166 includes/Ajax.php:1217 includes/Ajax.php:1295
+#: includes/Ajax.php:1362
+msgid "get successfully."
+msgstr "успешно получено."
+
+#: includes/Fallback.php:11
+msgid ""
+"It looks like you have another YayMail version installed, please delete it "
+"before activating this new version. All current settings and data are still "
+"preserved."
+msgstr ""
+"Похоже, у вас установлена другая версия YayMail, пожалуйста, удалите её "
+"перед активацией этой новой версии. Все текущие настройки и данные сохранены."
+
+#: includes/Fallback.php:12
+msgid "Read more details."
+msgstr "Читать подробнее."
+
+#: includes/Helper/Helper.php:232
+#: views/templates/emails/email-order-details-border-title.php:9
+#: views/templates/emails/sampleOrder/email-order-details-border-title.php:9
+msgid "[Order #"
+msgstr "[Заказ №"
+
+#: includes/Helper/Helper.php:233 includes/Helper/Helper.php:260
+#: views/templates/emails/email-order-details-border.php:143
+#: views/templates/emails/email-order-details.php:145
+#: views/templates/emails/email-order-item-download.php:23
+#: views/templates/emails/email-order-items-preview.php:30
+#: views/templates/emails/email-order-items.php:30
+#: views/templates/emails/sampleOrder/email-order-details-border.php:28
+#: views/templates/emails/sampleOrder/email-order-details.php:27
+#: views/templates/emails/sampleOrder/email-order-item-download.php:23
+msgid "Product"
+msgstr "Продукт"
+
+#: includes/Helper/Helper.php:234
+#: views/templates/emails/email-order-details-border.php:147
+#: views/templates/emails/sampleOrder/email-order-details-border.php:32
+msgid "Cost"
+msgstr "Стоимость"
+
+#: includes/Helper/Helper.php:235
+#: views/templates/emails/email-order-details-border.php:151
+#: views/templates/emails/email-order-details.php:149
+#: views/templates/emails/email-order-details.php:153
+#: views/templates/emails/sampleOrder/email-order-details-border.php:36
+#: views/templates/emails/sampleOrder/email-order-details.php:30
+msgid "Quantity"
+msgstr "Количество"
+
+#: includes/Helper/Helper.php:236 includes/Helper/Helper.php:249
+#: includes/I18n.php:214
+#: views/templates/emails/email-order-details-border.php:154
+#: views/templates/emails/email-order-details.php:156
+#: views/templates/emails/sampleOrder/email-order-details-border.php:39
+#: views/templates/emails/sampleOrder/email-order-details.php:33
+msgid "Price"
+msgstr "Цена"
+
+#: includes/Helper/Helper.php:237
+#: views/templates/emails/sampleOrder/email-order-details-border.php:57
+#: views/templates/emails/sampleOrder/email-order-details.php:51
+msgid "Subtotal:"
+msgstr "Промежуточный итог:"
+
+#: includes/Helper/Helper.php:238
+msgid "Discount:"
+msgstr "Скидка:"
+
+#: includes/Helper/Helper.php:239
+msgid "Shipping:"
+msgstr "Доставка:"
+
+#: includes/Helper/Helper.php:240
+#: views/templates/emails/sampleOrder/email-order-details-border.php:65
+#: views/templates/emails/sampleOrder/email-order-details.php:59
+msgid "Payment method:"
+msgstr "Способ оплаты:"
+
+#: includes/Helper/Helper.php:241
+#: views/templates/emails/email-order-details-border-content.php:105
+#: views/templates/emails/email-order-details-border-content.php:114
+#: views/templates/emails/email-order-details-border-content.php:128
+#: views/templates/emails/email-order-details-border-content.php:145
+msgid "Order fully refunded."
+msgstr "Заказ полностью возвращен."
+
+#: includes/Helper/Helper.php:242
+#: views/templates/emails/sampleOrder/email-order-details-border.php:73
+#: views/templates/emails/sampleOrder/email-order-details.php:67
+msgid "Total:"
+msgstr "Итого:"
+
+#: includes/Helper/Helper.php:243
+#: views/templates/emails/email-order-details-border.php:203
+#: views/templates/emails/email-order-details.php:206
+msgid "Note:"
+msgstr "Примечание:"
+
+#: includes/Helper/Helper.php:244
+msgid "ID"
+msgstr "ИД"
+
+#: includes/Helper/Helper.php:245
+msgid "Start date"
+msgstr "Дата начала"
+
+#: includes/Helper/Helper.php:246
+#: views/templates/emails/fooevents_ticket_details.php:45
+msgid "End date"
+msgstr "Дата окончания"
+
+#: includes/Helper/Helper.php:247
+msgid "Recurring total"
+msgstr "Повторяющийся итог"
+
+#: includes/Helper/Helper.php:248
+msgid "Subscription"
+msgstr "Подписка"
+
+#: includes/Helper/Helper.php:250
+msgid "Last Order Date"
+msgstr "Дата последнего заказа"
+
+#: includes/Helper/Helper.php:251
+msgid "End of Prepaid Term"
+msgstr "Окончание предоплаченного срока"
+
+#: includes/Helper/Helper.php:252
+msgid "Date Suspended"
+msgstr "Дата приостановки"
+
+#: includes/Helper/Helper.php:259
+msgid "Downloads"
+msgstr "Загрузки"
+
+#: includes/Helper/Helper.php:261
+#: views/templates/emails/email-order-item-download.php:24
+#: views/templates/emails/sampleOrder/email-order-item-download.php:24
+msgid "Expires"
+msgstr "Истекает"
+
+#: includes/Helper/Helper.php:262
+#: views/templates/emails/email-order-item-download.php:25
+#: views/templates/emails/sampleOrder/email-order-item-download.php:25
+msgid "Download"
+msgstr "Скачать"
+
+#: includes/Helper/Helper.php:291 includes/Templates/Templates.php:49
+msgid "Order partial shipped"
+msgstr "Заказ частично отправлен"
+
+#: includes/Helper/Helper.php:303 includes/Templates/Templates.php:60
+msgid "AutomateWoo Referrals Email"
+msgstr "Email по реферальной программе AutomateWoo"
+
+#: includes/Helper/LogHelper.php:40
+msgid "SYSTEM ERROR:"
+msgstr "СИСТЕМНАЯ ОШИБКА:"
+
+#: includes/Helper/LogHelper.php:52
+msgid "log-"
+msgstr "лог-"
+
+#: includes/I18n.php:44
+msgid "ELEMENTS"
+msgstr "ЭЛЕМЕНТЫ"
+
+#: includes/I18n.php:45
+msgid "SETTINGS"
+msgstr "НАСТРОЙКИ"
+
+#: includes/I18n.php:46
+msgid "WooCommerce Email Customizer"
+msgstr "Настройка Email в WooCommerce"
+
+#: includes/I18n.php:47
+msgid "BACKGROUND COLOR"
+msgstr "ЦВЕТ ФОНА"
+
+#: includes/I18n.php:48
+msgid "Select Color"
+msgstr "Выбрать цвет"
+
+#: includes/I18n.php:49
+msgid "Basic"
+msgstr "Основной"
+
+#: includes/I18n.php:50
+msgid "General"
+msgstr "Общие"
+
+#: includes/I18n.php:51
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: includes/I18n.php:52
+msgid "DIRECTION RTL"
+msgstr "НАПРАВЛЕНИЕ СПРАВА НАЛЕВО"
+
+#: includes/I18n.php:53
+msgid "CONTAINER WIDTH (PX)"
+msgstr "ШИРИНА КОНТЕЙНЕРА (PX)"
+
+#: includes/I18n.php:54
+msgid "Email width must be 480px (min) - 900px (max)"
+msgstr ""
+"Ширина электронной почты должна быть от 480 пикселей (минимум) до 900 "
+"пикселей (максимум)"
+
+#: includes/I18n.php:55
+msgid "Please input container width!"
+msgstr "Пожалуйста, введите ширину контейнера!"
+
+#: includes/I18n.php:56
+msgid "DISPLAY PAYMENT INSTRUCTION AND DETAILS"
+msgstr "ОТОБРАЗИТЬ ИНСТРУКЦИИ И ДЕТАЛИ ОПЛАТЫ"
+
+#: includes/I18n.php:57
+msgid "Yes"
+msgstr "Да"
+
+#: includes/I18n.php:58
+msgid "No"
+msgstr "Нет"
+
+#: includes/I18n.php:59
+msgid "Only for customer"
+msgstr "Только для клиента"
+
+#: includes/I18n.php:60
+msgid "SHOW PRODUCT IMAGE"
+msgstr "ПОКАЗАТЬ ИЗОБРАЖЕНИЕ ПРОДУКТА"
+
+#: includes/I18n.php:61
+msgid "PRODUCT IMAGE POSITION"
+msgstr "ПОЗИЦИЯ ИЗОБРАЖЕНИЯ ПРОДУКТА"
+
+#: includes/I18n.php:62
+msgid "IMAGE SIZE"
+msgstr "РАЗМЕР ИЗОБРАЖЕНИЯ"
+
+#: includes/I18n.php:63
+msgid "Thumbnail"
+msgstr "Миниатюра"
+
+#: includes/I18n.php:64
+msgid "Full"
+msgstr "Полный"
+
+#: includes/I18n.php:65
+msgid "IMAGE HEIGHT (PX)"
+msgstr "ВЫСОТА ИЗОБРАЖЕНИЯ (PX)"
+
+#: includes/I18n.php:66
+msgid "Image height must be 30px (min) - 300px (max)"
+msgstr "Высота изображения должна быть от 30px (мин) до 300px (макс)"
+
+#: includes/I18n.php:67
+msgid "Please input imgage height!"
+msgstr "Пожалуйста, введите высоту изображения!"
+
+#: includes/I18n.php:68
+msgid "IMAGE WIDTH (PX)"
+msgstr "ШИРИНА ИЗОБРАЖЕНИЯ (PX)"
+
+#: includes/I18n.php:69
+msgid "Image width must be 30px (min) - 300px (max)"
+msgstr "Ширина изображения должна быть от 30px (мин) до 300px (макс)"
+
+#: includes/I18n.php:70
+msgid "Please input imgage width!"
+msgstr "Пожалуйста, введите ширину изображения!"
+
+#: includes/I18n.php:71
+msgid "SHOW PRODUCT SKU"
+msgstr "ПОКАЗАТЬ АРТИКУЛ ПРОДУКТА"
+
+#: includes/I18n.php:72
+msgid "SHOW PRODUCT DESCRIPTION"
+msgstr "ПОКАЗАТЬ ОПИСАНИЕ ПРОДУКТА"
+
+#: includes/I18n.php:73
+msgid "SHOW PRODUCT HYPERLINKS"
+msgstr "ПОКАЗАТЬ ГИПЕРССЫЛКИ НА ПРОДУКТ"
+
+#: includes/I18n.php:74
+msgid "SHOW PRODUCT REGULAR PRICE"
+msgstr "ПОКАЗАТЬ ОБЫЧНУЮ ЦЕНУ ПРОДУКТА"
+
+#: includes/I18n.php:75
+msgid "SHOW PRODUCT ITEM COST"
+msgstr "ПОКАЗАТЬ СТОИМОСТЬ ТОВАРА"
+
+#: includes/I18n.php:76
+msgid "CUSTOM CSS"
+msgstr "ПОЛЬЗОВАТЕЛЬСКИЙ CSS"
+
+#: includes/I18n.php:77
+msgid "Refresh"
+msgstr "Обновить"
+
+#: includes/I18n.php:78
+msgid "Cancel"
+msgstr "Отмена"
+
+#: includes/I18n.php:79
+msgid "Change email subject and form name"
+msgstr "Изменить тему письма и имя формы"
+
+#: includes/I18n.php:80
+msgid "Click here"
+msgstr "Нажмите здесь"
+
+#: includes/I18n.php:81
+msgid "Please check again"
+msgstr "Пожалуйста, проверьте ещё раз"
+
+#: includes/I18n.php:82
+msgid "Save"
+msgstr "Сохранить"
+
+#: includes/I18n.php:83
+msgid ""
+"Please refresh page to apply Custom CSS. Make sure to save your changes "
+"before refreshing."
+msgstr ""
+"Пожалуйста, обновите страницу для применения пользовательского CSS. "
+"Убедитесь в сохранении изменений перед обновлением."
+
+#: includes/I18n.php:84
+msgid "Email Settings"
+msgstr "Настройки электронной почты"
+
+#: includes/I18n.php:85
+msgid "EMAIL CONTENT BACKGROUND COLOR"
+msgstr "ЦВЕТ ФОНА СОДЕРЖИМОГО ПИСЬМА"
+
+#: includes/I18n.php:86
+msgid "Reset default"
+msgstr "Сбросить по умолчанию"
+
+#: includes/I18n.php:87
+msgid "TEXT LINK COLOR"
+msgstr "ЦВЕТ ТЕКСТОВОЙ ССЫЛКИ"
+
+#: includes/I18n.php:88
+msgid "Enable/Disable Templates"
+msgstr "Включить/Отключить Шаблоны"
+
+#: includes/I18n.php:89
+msgid "Reset Templates"
+msgstr "Сбросить Шаблоны"
+
+#: includes/I18n.php:90
+msgid "Reset template"
+msgstr "Сбросить шаблон"
+
+#: includes/I18n.php:91
+msgid "RESET ALL TEMPLATES TO DEFAULT"
+msgstr "СБРОСИТЬ ВСЕ ШАБЛОНЫ НА УМОЛЧАНИЯ"
+
+#: includes/I18n.php:92
+msgid "Reset"
+msgstr "Сброс"
+
+#: includes/I18n.php:93 includes/I18n.php:235
+msgid "Yes, sure!"
+msgstr "Да, конечно!"
+
+#: includes/I18n.php:94
+msgid "All your saved template will be reset to default"
+msgstr "Все ваши сохраненные шаблоны будут сброшены на умолчания"
+
+#: includes/I18n.php:95
+msgid "Import/Export Templates"
+msgstr "Импорт/Экспорт Шаблонов"
+
+#: includes/I18n.php:96
+msgid "EXPORT"
+msgstr "ЭКСПОРТ"
+
+#: includes/I18n.php:97
+msgid "Export Templates"
+msgstr "Экспорт Шаблонов"
+
+#: includes/I18n.php:98
+msgid "IMPORT TEMPLATES"
+msgstr "ИМПОРТ ШАБЛОНОВ"
+
+#: includes/I18n.php:99
+msgid "Choose File"
+msgstr "Выбрать Файл"
+
+#: includes/I18n.php:100 includes/I18n.php:126
+msgid "Import"
+msgstr "Импорт"
+
+#: includes/I18n.php:101
+msgid "No file chosen"
+msgstr "Файл не выбран"
+
+#: includes/I18n.php:102
+msgid "BACK TO DASHBOARD"
+msgstr "ВЕРНУТЬСЯ НА ПАНЕЛЬ УПРАВЛЕНИЯ"
+
+#: includes/I18n.php:103
+msgid "Sample order to show"
+msgstr "Пример заказа для показа"
+
+#: includes/I18n.php:104
+msgid "Shortcodes"
+msgstr "Шорткоды"
+
+#: includes/I18n.php:105
+msgid "generals"
+msgstr "общие"
+
+#: includes/I18n.php:106
+msgid "order Details"
+msgstr "детали заказа"
+
+#: includes/I18n.php:107
+msgid "shippings"
+msgstr "доставки"
+
+#: includes/I18n.php:108
+msgid "billings"
+msgstr "выставление счетов"
+
+#: includes/I18n.php:109
+msgid "Vendor"
+msgstr "Продавец"
+
+#: includes/I18n.php:110
+msgid "payments"
+msgstr "платежи"
+
+#: includes/I18n.php:111
+msgid "new users"
+msgstr "новые пользователи"
+
+#: includes/I18n.php:112
+msgid "reset password"
+msgstr "сбросить пароль"
+
+#: includes/I18n.php:113
+msgid "ORDER TAXES"
+msgstr "НАЛОГИ ЗАКАЗА"
+
+#: includes/I18n.php:114
+msgid "CUSTOM ORDER META"
+msgstr "ПОЛЬЗОВАТЕЛЬСКИЕ МЕТАДАННЫЕ ЗАКАЗА"
+
+#: includes/I18n.php:115
+msgid "AUTOMATEWOO"
+msgstr "AUTOMATEWOO"
+
+#: includes/I18n.php:116
+msgid "Send Email"
+msgstr "Отправить письмо"
+
+#: includes/I18n.php:117
+msgid "Email address for test"
+msgstr "Адрес электронной почты для теста"
+
+#: includes/I18n.php:118
+msgid "Yay! Email sent successfully."
+msgstr "Ура! Письмо успешно отправлено."
+
+#: includes/I18n.php:119
+msgid "To send emails to inbox, we recommend:"
+msgstr "Для отправки писем во входящие, мы рекомендуем:"
+
+#: includes/I18n.php:120
+msgid "YaySMTP – Simple WP SMTP Mail"
+msgstr "YaySMTP – Простая WP SMTP Почта"
+
+#: includes/I18n.php:121
+msgid "Details"
+msgstr "Детали"
+
+#: includes/I18n.php:122
+msgid "Free Install Now"
+msgstr "Установить бесплатно сейчас"
+
+#: includes/I18n.php:123
+msgid "Are you sure you want to leave?"
+msgstr "Вы уверены, что хотите уйти?"
+
+#: includes/I18n.php:124
+msgid "Leave"
+msgstr "Уйти"
+
+#: includes/I18n.php:125
+msgid "Import template from"
+msgstr "Импортировать шаблон из"
+
+#: includes/I18n.php:127
+msgid "Copy From"
+msgstr "Копировать из"
+
+#: includes/I18n.php:128
+msgid "Are you sure you want to reset this template?"
+msgstr "Вы уверены, что хотите сбросить этот шаблон?"
+
+#: includes/I18n.php:129
+msgid "All changes you made won't be saved."
+msgstr "Все внесенные вами изменения не будут сохранены."
+
+#: includes/I18n.php:130
+msgid "Preview"
+msgstr "Предпросмотр"
+
+#: includes/I18n.php:131
+msgid "Email preview"
+msgstr "Предпросмотр электронной почты"
+
+#: includes/I18n.php:132
+msgid "Desktop preview"
+msgstr "Предпросмотр на компьютере"
+
+#: includes/I18n.php:133
+msgid "Mobile preview"
+msgstr "Предпросмотр на мобильном"
+
+#: includes/I18n.php:134
+msgid "Yay! You've made the right choice!"
+msgstr "Ура! Вы сделали правильный выбор!"
+
+#: includes/I18n.php:135
+msgid "Get YayMail Pro"
+msgstr "Получить YayMail Pro"
+
+#: includes/I18n.php:136
+msgid "Unlock full features and premium support"
+msgstr "Разблокировать полный функционал и премиальную поддержку"
+
+#: includes/I18n.php:137
+msgid "Undo & Redo"
+msgstr "Отменить и Вернуть"
+
+#: includes/I18n.php:138
+msgid "Get recent editing actions and revisions"
+msgstr "Получить недавние действия редактирования и версии"
+
+#: includes/I18n.php:139
+msgid "Compatible with 20+ third-party plugins"
+msgstr "Совместимость с 20+ сторонними плагинами"
+
+#: includes/I18n.php:140
+msgid "Custom Order Status"
+msgstr "Пользовательский Статус Заказа"
+
+#: includes/I18n.php:141
+msgid "WooCommerce Shipment Tracking"
+msgstr "Отслеживание Отправлений WooCommerce"
+
+#: includes/I18n.php:142
+msgid "Checkout Field Editor"
+msgstr "Редактор Поля Оформления Заказа"
+
+#: includes/I18n.php:143
+msgid "WPML, Polylang, TranslatePress, and more!"
+msgstr "WPML, Polylang, TranslatePress и другие!"
+
+#: includes/I18n.php:144
+msgid "Buy Now"
+msgstr "Купить Сейчас"
+
+#: includes/I18n.php:145
+msgid "Save template?"
+msgstr "Сохранить шаблон?"
+
+#: includes/I18n.php:146
+msgid "No, don't save"
+msgstr "Нет, не сохранять"
+
+#: includes/I18n.php:147
+msgid "Do you want to save before moving to another template?"
+msgstr "Вы хотите сохранить перед переходом к другому шаблону?"
+
+#: includes/I18n.php:148
+msgid "Email to show"
+msgstr "Письмо для показа"
+
+#: includes/I18n.php:149
+msgid "This feature is available in YayMail Pro"
+msgstr "Эта функция доступна в YayMail Pro"
+
+#: includes/I18n.php:150
+msgid "Input text"
+msgstr "Ввод текста"
+
+#: includes/I18n.php:151
+msgid "Import text"
+msgstr "Импортировать текст"
+
+#: includes/I18n.php:152
+msgid "Text padding"
+msgstr "Отступ текста"
+
+#: includes/I18n.php:153
+msgid "Import path url"
+msgstr "Импортировать URL пути"
+
+#: includes/I18n.php:154
+msgid "Refresh page?"
+msgstr "Обновить страницу?"
+
+#: includes/I18n.php:155
+msgid "Go Pro"
+msgstr "Перейти на Pro"
+
+#: includes/I18n.php:156
+msgid "Blocks"
+msgstr "Блоки"
+
+#: includes/I18n.php:157
+msgid "Elements"
+msgstr "Элементы"
+
+#: includes/I18n.php:158
+msgid "History"
+msgstr "История"
+
+#: includes/I18n.php:159
+msgid "Happy with YayMail"
+msgstr "Довольны YayMail"
+
+#: includes/I18n.php:160
+msgid ""
+"Are you happy with YayMail? You can give a review to motivate our developers "
+msgstr ""
+"Вам нравится YayMail? Вы можете оставить отзыв, чтобы мотивировать наших "
+"разработчиков "
+
+#: includes/I18n.php:161
+msgid "All your saved template will be reset to default."
+msgstr "Все ваши сохранённые шаблоны будут сброшены на значения по умолчанию."
+
+#: includes/I18n.php:162
+msgid "Already Did"
+msgstr "Уже Сделано"
+
+#: includes/I18n.php:163
+msgid "Rate Now"
+msgstr "Оценить Сейчас"
+
+#: includes/I18n.php:164
+msgid "Padding"
+msgstr "Отступ"
+
+#: includes/I18n.php:165
+msgid "Top"
+msgstr "Верхний"
+
+#: includes/I18n.php:166
+msgid "Left"
+msgstr "Левый"
+
+#: includes/I18n.php:167
+msgid "Right"
+msgstr "Правый"
+
+#: includes/I18n.php:168
+msgid "Bottom"
+msgstr "Нижний"
+
+#: includes/I18n.php:169
+msgid "Background color"
+msgstr "Цвет фона"
+
+#: includes/I18n.php:170
+msgid "Title color"
+msgstr "Цвет заголовка"
+
+#: includes/I18n.php:171
+msgid "Text color"
+msgstr "Цвет текста"
+
+#: includes/I18n.php:172
+msgid "Border color"
+msgstr "Цвет границы"
+
+#: includes/I18n.php:173
+msgid "Font family"
+msgstr "Семейство шрифтов"
+
+#: includes/I18n.php:174 includes/I18n.php:179
+msgid "Order item title"
+msgstr "Заголовок элемента заказа"
+
+#: includes/I18n.php:175 includes/I18n.php:180
+msgid "Product title"
+msgstr "Название продукта"
+
+#: includes/I18n.php:176 includes/I18n.php:181
+msgid "Cost title"
+msgstr "Заголовок стоимости"
+
+#: includes/I18n.php:177 includes/I18n.php:182
+msgid "Quantity title"
+msgstr "Заголовок количества"
+
+#: includes/I18n.php:178 includes/I18n.php:183
+msgid "Price title"
+msgstr "Заголовок цены"
+
+#: includes/I18n.php:184
+msgid "Order fully refunded title"
+msgstr "Заголовок полностью возвращенного заказа"
+
+#: includes/I18n.php:185
+msgid "Note title"
+msgstr "Заголовок примечания"
+
+#: includes/I18n.php:186
+msgid "Expires title"
+msgstr "Заголовок срока действия"
+
+#: includes/I18n.php:187
+msgid "Download title"
+msgstr "Заголовок загрузки"
+
+#: includes/I18n.php:188
+msgid "Header title"
+msgstr "Заголовок заголовка"
+
+#: includes/I18n.php:189
+msgid "Title"
+msgstr "Заголовок"
+
+#: includes/I18n.php:190
+msgid "Title size"
+msgstr "Размер заголовка"
+
+#: includes/I18n.php:191
+msgid "Subtitle"
+msgstr "Подзаголовок"
+
+#: includes/I18n.php:192
+msgid "Subtitle size"
+msgstr "Размер подзаголовка"
+
+#: includes/I18n.php:193
+msgid "Billing title"
+msgstr "Заголовок выставления счета"
+
+#: includes/I18n.php:194
+msgid "Shipping title"
+msgstr "Заголовок доставки"
+
+#: includes/I18n.php:195
+msgid "Type"
+msgstr "Тип"
+
+#: includes/I18n.php:196
+msgid "Align"
+msgstr "Выравнивание"
+
+#: includes/I18n.php:197
+msgid "Border width"
+msgstr "Ширина границы"
+
+#: includes/I18n.php:198
+msgid "Border style"
+msgstr "Стиль границы"
+
+#: includes/I18n.php:199
+msgid "Solid"
+msgstr "Сплошной"
+
+#: includes/I18n.php:200
+msgid "Dashed"
+msgstr "Пунктирный"
+
+#: includes/I18n.php:201
+msgid "Dotted"
+msgstr "Точечный"
+
+#: includes/I18n.php:202
+msgid "Border radius"
+msgstr "Радиус скругления границы"
+
+#: includes/I18n.php:203
+msgid "Product type"
+msgstr "Тип продукта"
+
+#: includes/I18n.php:204
+msgid "Sorted by"
+msgstr "Сортировать по"
+
+#: includes/I18n.php:205
+msgid "Categories"
+msgstr "Категории"
+
+#: includes/I18n.php:206
+msgid "Tags"
+msgstr "Теги"
+
+#: includes/I18n.php:207
+msgid "Products"
+msgstr "Продукты"
+
+#: includes/I18n.php:208
+msgid "Number of showing products"
+msgstr "Количество отображаемых продуктов"
+
+#: includes/I18n.php:209
+msgid "View products"
+msgstr "Просмотр продуктов"
+
+#: includes/I18n.php:210
+msgid "Close"
+msgstr "Закрыть"
+
+#: includes/I18n.php:211
+msgid "NoProductFound"
+msgstr "ПродуктыНе найдены"
+
+#: includes/I18n.php:212
+msgid "Image"
+msgstr "Изображение"
+
+#: includes/I18n.php:213 views/templates/emails/fooevents_ticket_details.php:71
+msgid "Name"
+msgstr "Имя"
+
+#: includes/I18n.php:215
+msgid "Change video"
+msgstr "Изменить видео"
+
+#: includes/I18n.php:216
+msgid "Newest"
+msgstr "Новейшие"
+
+#: includes/I18n.php:217
+msgid "On sale"
+msgstr "На распродаже"
+
+#: includes/I18n.php:218
+msgid "Featured"
+msgstr "Избранные"
+
+#: includes/I18n.php:219
+msgid "Category selections"
+msgstr "Выбор категорий"
+
+#: includes/I18n.php:220
+msgid "Tag selections"
+msgstr "Выбор тегов"
+
+#: includes/I18n.php:221
+msgid "Product selections"
+msgstr "Выбор продуктов"
+
+#: includes/I18n.php:222
+msgid "None"
+msgstr "Нет"
+
+#: includes/I18n.php:223
+msgid "Name A-Z"
+msgstr "Имя А-Я"
+
+#: includes/I18n.php:224
+msgid "Name Z-A"
+msgstr "Имя Я-А"
+
+#: includes/I18n.php:225
+msgid "Ascending price"
+msgstr "Возрастающая цена"
+
+#: includes/I18n.php:226
+msgid "Descending price"
+msgstr "Убывающая цена"
+
+#: includes/I18n.php:227 includes/MailBuilder/Shortcodes.php:1762
+#: includes/MailBuilder/Shortcodes.php:1777
+msgid "Random"
+msgstr "Случайный"
+
+#: includes/I18n.php:228
+msgid "Change image"
+msgstr "Изменить изображение"
+
+#: includes/I18n.php:229
+msgid "Image URL"
+msgstr "URL изображения"
+
+#: includes/I18n.php:230
+msgid "URL"
+msgstr "URL"
+
+#: includes/I18n.php:231
+msgid "Width"
+msgstr "Ширина"
+
+#: includes/I18n.php:232
+msgid "Duplicate"
+msgstr "Дублировать"
+
+#: includes/I18n.php:233
+msgid "Copy this element to"
+msgstr "Скопировать этот элемент в"
+
+#: includes/I18n.php:234
+msgid "Remove"
+msgstr "Удалить"
+
+#: includes/I18n.php:236
+msgid "Open mailbox"
+msgstr "Открыть почтовый ящик"
+
+#: includes/I18n.php:237
+msgid "Copy template element"
+msgstr "Скопировать элемент шаблона"
+
+#: includes/I18n.php:238
+msgid "Copy to"
+msgstr "Скопировать в"
+
+#: includes/I18n.php:239
+msgid "Copy Element"
+msgstr "Скопировать элемент"
+
+#: includes/I18n.php:240
+msgid "Import template"
+msgstr "Импортировать шаблон"
+
+#: includes/I18n.php:241
+msgid "Loading products"
+msgstr "Загрузка продуктов"
+
+#: includes/I18n.php:242
+msgid "Blank"
+msgstr "Пустой"
+
+#: includes/I18n.php:243
+msgid "Send test email"
+msgstr "Отправить тестовое письмо"
+
+#: includes/I18n.php:244
+msgid "Select template"
+msgstr "Выбрать шаблон"
+
+#: includes/I18n.php:245
+msgid "Are you sure?"
+msgstr "Вы уверены?"
+
+#: includes/I18n.php:246
+msgid "Search"
+msgstr "Поиск"
+
+#: includes/I18n.php:247
+msgid "Loading"
+msgstr "Загрузка"
+
+#: includes/I18n.php:248
+msgid "Showing items"
+msgstr "Показываются элементы"
+
+#: includes/I18n.php:249
+msgid "Top content"
+msgstr "Верхнее содержимое"
+
+#: includes/I18n.php:250
+msgid "Product price color"
+msgstr "Цвет цены продукта"
+
+#: includes/I18n.php:251
+msgid "Product original price color"
+msgstr "Цвет оригинальной цены продукта"
+
+#: includes/I18n.php:252
+msgid "Buy text"
+msgstr "Текст покупки"
+
+#: includes/I18n.php:253
+msgid "Buy background color"
+msgstr "Цвет фона кнопки покупки"
+
+#: includes/I18n.php:254
+msgid "Buy text color"
+msgstr "Цвет текста кнопки покупки"
+
+#: includes/I18n.php:255
+msgid "Number of products per row"
+msgstr "Количество продуктов в ряду"
+
+#: includes/I18n.php:256
+msgid "Content"
+msgstr "Содержимое"
+
+#: includes/I18n.php:257
+msgid "Button text"
+msgstr "Текст кнопки"
+
+#: includes/I18n.php:258
+msgid "Button url"
+msgstr "URL кнопки"
+
+#: includes/I18n.php:259
+msgid "Button background color"
+msgstr "Цвет фона кнопки"
+
+#: includes/I18n.php:260
+msgid "Button text color"
+msgstr "Цвет текста кнопки"
+
+#: includes/I18n.php:261
+msgid "Content width"
+msgstr "Ширина содержимого"
+
+#: includes/I18n.php:262
+msgid "Content align"
+msgstr "Выравнивание содержимого"
+
+#: includes/I18n.php:263
+msgid "Background image"
+msgstr "Фоновое изображение"
+
+#: includes/I18n.php:264
+msgid "Background repeat"
+msgstr "Повторение фона"
+
+#: includes/I18n.php:265
+msgid "Button align"
+msgstr "Выравнивание кнопки"
+
+#: includes/I18n.php:266
+msgid "Font size"
+msgstr "Размер шрифта"
+
+#: includes/I18n.php:267
+msgid "Height"
+msgstr "Высота"
+
+#: includes/I18n.php:268
+msgid "Weight"
+msgstr "Вес"
+
+#: includes/I18n.php:269
+msgid "Line height"
+msgstr "Высота линии"
+
+#: includes/I18n.php:270
+msgid "Line color"
+msgstr "Цвет линии"
+
+#: includes/I18n.php:271
+msgid "Line type"
+msgstr "Тип линии"
+
+#: includes/I18n.php:272
+msgid "Wc hook order item"
+msgstr "Элемент заказа Wc hook"
+
+#: includes/I18n.php:273
+msgid "Icon spacing"
+msgstr "Расстояние между иконками"
+
+#: includes/I18n.php:274
+msgid "Styles theme"
+msgstr "Тема стилей"
+
+#: includes/I18n.php:275
+msgid "Tracking details"
+msgstr "Детали отслеживания"
+
+#: includes/I18n.php:276
+msgid "Image overlay"
+msgstr "Наложение изображения"
+
+#: includes/I18n.php:277
+msgid "Video url"
+msgstr "URL видео"
+
+#: includes/I18n.php:278
+msgid "Apply to all templates"
+msgstr "Применить ко всем шаблонам"
+
+#: includes/I18n.php:279
+msgid "Set as default"
+msgstr "Установить как стандартное"
+
+#: includes/I18n.php:280
+msgid "Background position"
+msgstr "Позиция фона"
+
+#: includes/I18n.php:281
+msgid "Position"
+msgstr "Позиция"
+
+#: includes/I18n.php:282
+msgid "Default"
+msgstr "Стандартное"
+
+#: includes/I18n.php:283
+msgid "Center"
+msgstr "Центр"
+
+#: includes/I18n.php:284
+msgid "Custom"
+msgstr "Настройка"
+
+#: includes/I18n.php:285
+msgid "Auto"
+msgstr "Авто"
+
+#: includes/I18n.php:286
+msgid "Cover"
+msgstr "Обложка"
+
+#: includes/I18n.php:287
+msgid "Contain"
+msgstr "Содержать"
+
+#: includes/I18n.php:288
+msgid "Column"
+msgstr "Колонка"
+
+#: includes/I18n.php:289
+msgid "Column width"
+msgstr "Ширина колонки"
+
+#: includes/I18n.php:290
+msgid "HTML code"
+msgstr "HTML код"
+
+#: includes/I18n.php:291
+msgid "Import HTML code"
+msgstr "Импортировать HTML код"
+
+#: includes/I18n.php:292 includes/I18n.php:301
+msgid "Select column number"
+msgstr "Выберите количество колонок"
+
+#: includes/I18n.php:293
+msgid "Copy"
+msgstr "Копировать"
+
+#: includes/I18n.php:294
+msgid "Copy column"
+msgstr "Копировать колонку"
+
+#: includes/I18n.php:295
+msgid "Socials"
+msgstr "Социальные сети"
+
+#: includes/I18n.php:296
+msgid "Background size"
+msgstr "Размер фона"
+
+#: includes/I18n.php:297
+msgid "Add social"
+msgstr "Добавить социальную сеть"
+
+#: includes/I18n.php:298
+msgid "Select social"
+msgstr "Выбрать социальную сеть"
+
+#: includes/I18n.php:299
+msgid "Update"
+msgstr "Обновить"
+
+#: includes/I18n.php:300
+msgid "Select button number"
+msgstr "Выбрать количество кнопок"
+
+#: includes/I18n.php:302
+msgid "Translate Integration Priority"
+msgstr "Приоритет интеграции перевода"
+
+#: includes/I18n.php:303
+msgid "Search element"
+msgstr "Поиск элемента"
+
+#: includes/I18n.php:304
+msgid "This email template can be fully customized with YayMail Premium Addon."
+msgstr ""
+"Этот шаблон электронной почты может быть полностью настроен с помощью "
+"дополнения YayMail Premium."
+
+#: includes/I18n.php:305
+msgid "This email template is unavailable at the moment."
+msgstr "Этот шаблон электронной почты в настоящее время недоступен."
+
+#: includes/I18n.php:306
+msgid "to see if it can be customized with"
+msgstr "чтобы узнать, можно ли его настроить с помощью"
+
+#: includes/I18n.php:307
+msgid "Contact us"
+msgstr "Связаться с нами"
+
+#: includes/I18n.php:308
+msgid "Email heading"
+msgstr "Заголовок электронного письма"
+
+#: includes/I18n.php:309
+msgid "Clear all"
+msgstr "Очистить все"
+
+#: includes/I18n.php:310
+msgid "You have no revision."
+msgstr "У вас нет изменений."
+
+#: includes/I18n.php:311
+msgid "saved by"
+msgstr "сохранено"
+
+#: includes/I18n.php:312
+msgid "Disable this template"
+msgstr "Отключить этот шаблон"
+
+#: includes/I18n.php:313
+msgid "Enable this template"
+msgstr "Включить этот шаблон"
+
+#: includes/I18n.php:314
+msgid "Move up"
+msgstr "Переместить вверх"
+
+#: includes/I18n.php:315
+msgid "Move down"
+msgstr "Переместить вниз"
+
+#: includes/I18n.php:316
+msgid "Info"
+msgstr "Информация"
+
+#: includes/I18n.php:317
+msgid "Success"
+msgstr "Успех"
+
+#: includes/I18n.php:318
+msgid "Warning"
+msgstr "Предупреждение"
+
+#: includes/I18n.php:319
+msgid "Danger"
+msgstr "Опасность"
+
+#: includes/I18n.php:320
+msgid "Undo"
+msgstr "Отменить"
+
+#: includes/I18n.php:321
+msgid "Redo"
+msgstr "Вернуть"
+
+#: includes/I18n.php:322
+msgid "Please save before send test"
+msgstr "Пожалуйста, сохраните перед отправкой теста"
+
+#: includes/I18n.php:323
+msgid "Changes you made will be lost."
+msgstr "Внесенные изменения будут утеряны."
+
+#: includes/I18n.php:324
+msgid "Small"
+msgstr "Маленький"
+
+#: includes/I18n.php:325
+msgid "Medium"
+msgstr "Средний"
+
+#: includes/I18n.php:326
+msgid "Large"
+msgstr "Большой"
+
+#: includes/I18n.php:327
+msgid "XL"
+msgstr "XL"
+
+#: includes/I18n.php:328
+msgid "XXL"
+msgstr "XXL"
+
+#: includes/I18n.php:329
+msgid "Button"
+msgstr "Кнопка"
+
+#: includes/I18n.php:330
+msgid "Border"
+msgstr "Граница"
+
+#: includes/I18n.php:331
+msgid "Before"
+msgstr "До"
+
+#: includes/I18n.php:332
+msgid "After"
+msgstr "После"
+
+#: includes/I18n.php:333
+#: views/templates/emails/email-order-items-preview.php:165
+#: views/templates/emails/email-order-items-preview.php:171
+#: views/templates/emails/email-order-items-preview.php:173
+#: views/templates/emails/email-order-items.php:165
+#: views/templates/emails/email-order-items.php:170
+msgid "Product image"
+msgstr "Изображение продукта"
+
+#: includes/I18n.php:334
+msgid "Product name"
+msgstr "Название продукта"
+
+#: includes/I18n.php:335 includes/I18n.php:337
+msgid "Product price"
+msgstr "Цена продукта"
+
+#: includes/I18n.php:336
+msgid "Product original price"
+msgstr "Оригинальная цена продукта"
+
+#: includes/I18n.php:338
+msgid "Buy button"
+msgstr "Кнопка покупки"
+
+#: includes/I18n.php:339
+msgid "Edit"
+msgstr "Редактировать"
+
+#: includes/I18n.php:340
+msgid "No-repeat"
+msgstr "Без повторения"
+
+#: includes/I18n.php:341
+msgid "Repeat"
+msgstr "Повторить"
+
+#: includes/I18n.php:342
+msgid "Repeat-X"
+msgstr "Повторение-X"
+
+#: includes/I18n.php:343
+msgid "Repeat-Y"
+msgstr "Повторение-Y"
+
+#: includes/I18n.php:344
+msgid "Solid Dark"
+msgstr "Темный Сплошной"
+
+#: includes/I18n.php:345
+msgid "Colorful"
+msgstr "Цветной"
+
+#: includes/I18n.php:346
+msgid "Line Dark"
+msgstr "Темная Линия"
+
+#: includes/I18n.php:347
+msgid "Solid Light"
+msgstr "Светлый Сплошной"
+
+#: includes/I18n.php:348
+msgid "Line Light"
+msgstr "Светлая Линия"
+
+#: includes/I18n.php:349
+msgid "Color"
+msgstr "Цвет"
+
+#: includes/I18n.php:350
+msgid "Media Image Library"
+msgstr "Библиотека изображений"
+
+#: includes/I18n.php:351
+msgid "Select a media"
+msgstr "Выберите медиа"
+
+#: includes/I18n.php:352
+msgid "Use this image"
+msgstr "Использовать это изображение"
+
+#: includes/I18n.php:353
+msgid "Use this video"
+msgstr "Использовать это видео"
+
+#: includes/I18n.php:354
+msgid "ACTIONS"
+msgstr "ДЕЙСТВИЯ"
+
+#: includes/I18n.php:355
+msgid "REVISIONS"
+msgstr "ВЕРСИИ"
+
+#: includes/I18n.php:356
+msgid "Save anyway"
+msgstr "Сохранить в любом случае"
+
+#: includes/I18n.php:357
+msgid ""
+"There are invalid values in your conditions, they will be removed when you "
+"proceed to save"
+msgstr ""
+"В ваших условиях есть недопустимые значения, они будут удалены при сохранении"
+
+#. translators: %s: param
+#: includes/License/EDD_SL_Plugin_Updater.php:271
+#, php-format
+msgid ""
+"There is a new version of %1$s available. %2$sView version %3$s details%4$s."
+msgstr "Доступна новая версия %1$s. %2$sПосмотреть детали версии %3$s%4$s."
+
+#. translators: %s: param
+#: includes/License/EDD_SL_Plugin_Updater.php:280
+#, php-format
+msgid ""
+"There is a new version of %1$s available. %2$sView version %3$s details%4$s "
+"or %5$supdate now%6$s."
+msgstr ""
+"Доступна новая версия %1$s. %2$sПосмотреть детали версии %3$s%4$s или "
+"%5$sобновить сейчас%6$s."
+
+#: includes/License/EDD_SL_Plugin_Updater.php:537
+msgid "You do not have permission to install plugin updates"
+msgstr "У вас нет разрешения на установку обновлений плагина"
+
+#: includes/License/EDD_SL_Plugin_Updater.php:537
+msgid "Error"
+msgstr "Ошибка"
+
+#. translators: woocommerce-pip.
+#: includes/MailBuilder/PIPTemplate.php:114
+#, php-format
+msgid "[%1$s] Packing List for invoice %2$s - order %3$s from %4$s"
+msgstr "[%1$s] Список упаковки для счета %2$s - заказ %3$s от %4$s"
+
+#. translators: woocommerce-pip.
+#: includes/MailBuilder/PIPTemplate.php:157
+#, php-format
+msgid "%d order"
+msgid_plural "%d orders"
+msgstr[0] "%d заказ"
+msgstr[1] "%d заказа"
+msgstr[2] "%d заказов"
+
+#. translators: woocommerce-pip.
+#: includes/MailBuilder/PIPTemplate.php:160
+#, php-format
+msgid "[%1$s] Pick List for %2$s"
+msgstr "[%1$s] Список подбора для %2$s"
+
+#. translators: woocommerce-pip.
+#: includes/MailBuilder/PIPTemplate.php:253
+#, php-format
+msgid "[%1$s] Invoice %2$s for order %3$s from %4$s"
+msgstr "[%1$s] Счет %2$s на заказ %3$s от %4$s"
+
+#: includes/MailBuilder/Shortcodes.php:674
+#: includes/MailBuilder/Shortcodes.php:1487
+#: includes/MailBuilder/Shortcodes.php:1780
+msgid "Click here to reset your password"
+msgstr "Нажмите здесь, чтобы сбросить пароль"
+
+#: includes/MailBuilder/Shortcodes.php:1269
+#: includes/MailBuilder/Shortcodes.php:1275
+#: includes/MailBuilder/Shortcodes.php:1277
+#: includes/MailBuilder/Shortcodes.php:1707
+#: includes/MailBuilder/Shortcodes.php:1713
+#: includes/MailBuilder/Shortcodes.php:1715 includes/Page/Settings.php:162
+#: includes/YayCommerceMenu/RegisterMenu.php:148
+msgid "YayMail"
+msgstr "YayMail"
+
+#: includes/MailBuilder/Shortcodes.php:1270
+#: includes/MailBuilder/Shortcodes.php:1278
+#: includes/MailBuilder/Shortcodes.php:1708
+#: includes/MailBuilder/Shortcodes.php:1716
+#: includes/MailBuilder/Shortcodes.php:1732
+msgid "1"
+msgstr "1"
+
+#: includes/MailBuilder/Shortcodes.php:1273
+#: includes/MailBuilder/Shortcodes.php:1274
+#: includes/MailBuilder/Shortcodes.php:1711
+#: includes/MailBuilder/Shortcodes.php:1712
+msgid "yaymail@gmail.com"
+msgstr "yaymail@gmail.com"
+
+#: includes/MailBuilder/Shortcodes.php:1301
+#: includes/MailBuilder/Shortcodes.php:1730
+msgid "Order"
+msgstr "Заказ"
+
+#: includes/MailBuilder/Shortcodes.php:1332
+#: includes/MailBuilder/Shortcodes.php:1744
+msgid "Payment page"
+msgstr "Страница оплаты"
+
+#: includes/MailBuilder/Shortcodes.php:1549
+msgid "Your Order"
+msgstr "Ваш Заказ"
+
+#: includes/MailBuilder/Shortcodes.php:1570
+#: includes/MailBuilder/Shortcodes.php:1900
+msgid "Pay the banking ticket"
+msgstr "Оплатить банковский билет"
+
+#: includes/MailBuilder/Shortcodes.php:1743
+#: views/templates/emails/email-order-details-border-before.php:56
+#: views/templates/emails/email-order-details-border.php:60
+#: views/templates/emails/email-order-details.php:60
+#: views/templates/emails/email-order-payment-gateways.php:35
+#: views/templates/emails/sampleOrder/email-order-details-border.php:68
+#: views/templates/emails/sampleOrder/email-order-details.php:62
+msgid "Direct bank transfer"
+msgstr "Прямой банковский перевод"
+
+#: includes/MailBuilder/Shortcodes.php:1746
+msgid "Payment Instructions"
+msgstr "Инструкции по оплате"
+
+#: includes/MailBuilder/Shortcodes.php:1747
+msgid "Check payments"
+msgstr "Проверить платежи"
+
+#: includes/MailBuilder/Shortcodes.php:1751
+msgid "333"
+msgstr "333"
+
+#: includes/MailBuilder/Shortcodes.php:1753
+#: includes/MailBuilder/Shortcodes.php:1754
+msgid "755 E North Grove Rd"
+msgstr "755 E North Grove Rd"
+
+#: includes/MailBuilder/Shortcodes.php:1755
+msgid "Mayville, Michigan"
+msgstr "Мэйвилл, Мичиган"
+
+#. Author of the plugin/theme
+#: includes/MailBuilder/Shortcodes.php:1756
+#: includes/MailBuilder/Shortcodes.php:1770
+msgid "YayCommerce"
+msgstr "YayCommerce"
+
+#: includes/MailBuilder/Shortcodes.php:1758
+#: includes/MailBuilder/Shortcodes.php:1773
+msgid "John"
+msgstr "Джон"
+
+#: includes/MailBuilder/Shortcodes.php:1759
+#: includes/MailBuilder/Shortcodes.php:1774
+msgid "Doe"
+msgstr "Доу"
+
+#: includes/MailBuilder/Shortcodes.php:1761
+#: includes/MailBuilder/Shortcodes.php:1776
+msgid "48744"
+msgstr "48744"
+
+#: includes/MailBuilder/Shortcodes.php:1763
+#: includes/MailBuilder/Shortcodes.php:1775
+msgid "(910) 529-1147"
+msgstr "(910) 529-1147"
+
+#: includes/MailBuilder/Shortcodes.php:1767
+#: includes/MailBuilder/Shortcodes.php:1768
+msgid "7400 Edwards Rd"
+msgstr "7400 Эдвардс Рд"
+
+#: includes/MailBuilder/Shortcodes.php:1769
+msgid "Edwards Rd"
+msgstr "Эдвардс Рд"
+
+#: includes/MailBuilder/Shortcodes.php:1772
+msgid "johndoe@gmail.com"
+msgstr "johndoe@gmail.com"
+
+#: includes/MailBuilder/Shortcodes.php:1785
+msgid "G(UAM1(eIX#G"
+msgstr "G(UAM1(eIX#G"
+
+#: includes/MailBuilder/Shortcodes.php:1791
+msgid "note"
+msgstr "примечание"
+
+#: includes/MailBuilder/Shortcodes.php:1792
+msgid "notes"
+msgstr "примечания"
+
+#: includes/MailBuilder/Shortcodes.php:1793
+msgid "provided note"
+msgstr "предоставленное примечание"
+
+#: includes/MailBuilder/Shortcodes.php:1797
+msgid "Additional content"
+msgstr "Дополнительное содержание"
+
+#: includes/MailBuilder/Shortcodes.php:1811
+#: includes/MailBuilder/Shortcodes.php:1812
+msgid "sample status"
+msgstr "пример статуса"
+
+#: includes/MailBuilder/Shortcodes.php:1817
+msgid "yaymail_code"
+msgstr "yaymail_code"
+
+#: includes/MailBuilder/Shortcodes.php:2830
+msgid "Sunday"
+msgstr "Воскресенье"
+
+#: includes/MailBuilder/Shortcodes.php:2831
+msgid "Monday"
+msgstr "Понедельник"
+
+#: includes/MailBuilder/Shortcodes.php:2832
+msgid "Tuesday"
+msgstr "Вторник"
+
+#: includes/MailBuilder/Shortcodes.php:2833
+msgid "Wednesday"
+msgstr "Среда"
+
+#: includes/MailBuilder/Shortcodes.php:2834
+msgid "Thursday"
+msgstr "Четверг"
+
+#: includes/MailBuilder/Shortcodes.php:2835
+msgid "Friday"
+msgstr "Пятница"
+
+#: includes/MailBuilder/Shortcodes.php:2836
+msgid "Saturday"
+msgstr "Суббота"
+
+#: includes/MailBuilder/Shortcodes.php:3034
+#: includes/MailBuilder/Shortcodes.php:3037
+msgid "Live track your order"
+msgstr "Отследить ваш заказ в режиме реального времени"
+
+#: includes/MailBuilder/Shortcodes.php:3211
+msgid "Slot"
+msgstr "Слот"
+
+#: includes/MailBuilder/Shortcodes.php:3222
+#: views/templates/emails/chitchats_shipping_shipments.php:20
+#: views/templates/emails/chitchats_shipping_shipments.php:54
+#: views/templates/emails/fooevents_ticket_details.php:31
+#: views/templates/emails/fooevents_ticket_details.php:42
+#: views/templates/emails/sampleOrder/chitchats_shipping_shipments.php:19
+#: views/templates/emails/sampleOrder/chitchats_shipping_shipments.php:34
+#: views/templates/emails/sampleOrder/wc_shipment_tracking-info.php:19
+#: views/templates/emails/wc_shipment_tracking-info.php:19
+msgid "Date"
+msgstr "Дата"
+
+#: includes/MailBuilder/Shortcodes.php:3417
+msgid "DHL Tracking Number"
+msgstr "Номер отслеживания DHL"
+
+#. translators: %s: Order tracking info.
+#: includes/MailBuilder/Shortcodes.php:3419
+#, php-format
+msgid ""
+": <a class=\"yaymai_dhl_tracking_url\" href=\"%s%s\" target=\"_blank\">%s</a>"
+msgstr ""
+": <a class=\"yaymai_dhl_tracking_url\" href=\"%s%s\" target=\"_blank\">%s</a>"
+
+#. translators: WC Order Number, New Status & Date on which the order was placed.
+#: includes/MailBuilder/WooTemplate.php:268
+#, php-format
+msgid "[%1$s] Order #%2$s status changed to %3$s - %4$s"
+msgstr "[%1$s] Статус заказа #%2$s изменен на %3$s - %4$s"
+
+#. translators: none.
+#: includes/MailBuilder/WooTemplate.php:433
+#, php-format
+msgid "[%s] Password Reset"
+msgstr "[%s] Сброс пароля"
+
+#: includes/Page/Settings.php:111
+msgid "Customize with YayMail"
+msgstr "Настроить с помощью YayMail"
+
+#: includes/Page/Settings.php:116
+msgid "View WooCommerce Email Builder"
+msgstr "Просмотреть конструктор электронных писем WooCommerce"
+
+#: includes/Page/Settings.php:116
+msgid "Start Customizing"
+msgstr "Начать настройку"
+
+#: includes/Page/Settings.php:131 includes/Page/Settings.php:132
+msgid "Email Template"
+msgstr "Шаблон электронного письма"
+
+#: includes/Page/Settings.php:133
+msgid "Add New Email Template"
+msgstr "Добавить новый шаблон электронного письма"
+
+#: includes/Page/Settings.php:134
+msgid "Add a new Email Template"
+msgstr "Добавить новый шаблон электронного письма"
+
+#: includes/Page/Settings.php:135
+msgid "Edit Email Template"
+msgstr "Редактировать шаблон электронного письма"
+
+#: includes/Page/Settings.php:136
+msgid "New Email Template"
+msgstr "Новый шаблон электронного письма"
+
+#: includes/Page/Settings.php:137
+msgid "View Email Template"
+msgstr "Просмотр шаблона электронного письма"
+
+#: includes/Page/Settings.php:138
+msgid "Search Email Template"
+msgstr "Поиск шаблона электронного письма"
+
+#: includes/Page/Settings.php:139
+msgid "No Email Template found"
+msgstr "Шаблоны электронного письма не найдены"
+
+#: includes/Page/Settings.php:140
+msgid "No Email Template currently trashed"
+msgstr "В настоящее время нет удаленных шаблонов электронного письма"
+
+#: includes/Page/Settings.php:162 includes/YayCommerceMenu/RegisterMenu.php:148
+msgid "Email Builder Settings"
+msgstr "Настройки конструктора электронных писем"
+
+#: includes/Page/Settings.php:512
+msgid "Custom Shortcode For "
+msgstr "Пользовательский шорткод для "
+
+#: includes/Page/Settings.php:516
+msgid "Custom Shortcode"
+msgstr "Пользовательский шорткод"
+
+#: includes/Page/Source/DefaultElement.php:713
+#: views/templates/emails/additional-order-details.php:32
+msgid "Additional Order Details"
+msgstr "Дополнительные детали заказа"
+
+#: includes/Page/Source/DisplayAddonNotice.php:211
+msgid ""
+"Recommended: You can use YayMail Addons to customize all email templates of:"
+msgstr ""
+"Рекомендуется: Вы можете использовать дополнения YayMail для настройки всех "
+"шаблонов электронной почты:"
+
+#: includes/Page/Source/DisplayAddonNotice.php:222
+msgid "See Addons"
+msgstr "Посмотреть дополнения"
+
+#: includes/Page/Source/DisplayAddonNotice.php:223
+#: includes/Page/Source/DisplayNotice.php:26
+msgid "No, thanks"
+msgstr "Нет, спасибо"
+
+#: includes/Page/Source/DisplayNotice.php:16
+msgid "Please upgrade to YayMail Pro to customize emails with:"
+msgstr ""
+"Пожалуйста, обновитесь до YayMail Pro для настройки электронных писем с:"
+
+#: includes/Page/Source/DisplayNotice.php:25
+msgid "Upgrade Now"
+msgstr "Обновить сейчас"
+
+#: includes/Page/Source/DisplayNotice.php:33
+msgid "WooCommerce Subscriptions (PRO)"
+msgstr "WooCommerce Подписки (PRO)"
+
+#: includes/Page/Source/DisplayNotice.php:39
+msgid "WooCommerce Shipment Tracking (PRO)"
+msgstr "WooCommerce Отслеживание Отправлений (PRO)"
+
+#: includes/Page/Source/DisplayNotice.php:45
+msgid "WooCommerce Order Status Manager (PRO)"
+msgstr "WooCommerce Менеджер Статусов Заказов (PRO)"
+
+#: includes/Page/Source/DisplayNotice.php:54
+msgid "WooCommerce Custom Email Templates (PRO)"
+msgstr "WooCommerce Пользовательские Шаблоны Электронных Писем (PRO)"
+
+#: includes/Page/Source/DisplayNotice.php:60
+msgid "WooCommerce Admin Custom Order fields (PRO)"
+msgstr "WooCommerce Пользовательские Поля Заказа для Администратора (PRO)"
+
+#: includes/Templates/DefaultTemplate/AdvancedShipmentTracking/PartiallyShipped.php:24
+msgid "Your Order is Partially Shipped"
+msgstr "Ваш заказ частично отправлен"
+
+#: includes/Templates/DefaultTemplate/AdvancedShipmentTracking/PartiallyShipped.php:25
+msgid "Hi there. we thought you'd like to know that your recent order from "
+msgstr ""
+"Привет. Мы подумали, что вам будет интересно узнать, что ваш недавний заказ "
+"от "
+
+#: includes/Templates/DefaultTemplate/AdvancedShipmentTracking/PartiallyShipped.php:25
+msgid " has been partially shipped."
+msgstr " был частично отправлен."
+
+#: includes/Templates/DefaultTemplate/AdvancedShipmentTracking/ShippedOrder.php:24
+msgid "Your Order is Shipped"
+msgstr "Ваш заказ отправлен"
+
+#: includes/Templates/DefaultTemplate/AdvancedShipmentTracking/ShippedOrder.php:25
+msgid "Hi there. We thought you’d like to know that your recent order from "
+msgstr ""
+"Привет. Мы подумали, что вам будет интересно узнать, что ваш недавний заказ "
+"от "
+
+#: includes/Templates/DefaultTemplate/AdvancedShipmentTracking/ShippedOrder.php:25
+msgid " has been shipped."
+msgstr " был отправлен."
+
+#: includes/Templates/DefaultTemplate/BackInStockNotifier/NotifierInstockMail.php:24
+#: includes/Templates/DefaultTemplate/BackInStockNotifier/NotifierSubscribeMail.php:24
+msgid "Product [yaymail_notifier_product_name] has back in stock"
+msgstr "Продукт [yaymail_notifier_product_name] снова в наличии"
+
+#: includes/Templates/DefaultTemplate/CancelledOrder.php:26
+msgid "Order Cancelled: #{order_number}"
+msgstr "Заказ отменен: #{order_number}"
+
+#: includes/Templates/DefaultTemplate/CancelledOrder.php:28
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:27
+msgid "Notification to let you know &mdash; order #"
+msgstr "Уведомление, чтобы вы знали &mdash; заказ #"
+
+#: includes/Templates/DefaultTemplate/CancelledOrder.php:28
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:27
+msgid " belonging to "
+msgstr " принадлежащий "
+
+#: includes/Templates/DefaultTemplate/CancelledOrder.php:28
+msgid " has been cancelled:"
+msgstr " был отменен:"
+
+#: includes/Templates/DefaultTemplate/CancelledOrder.php:29
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:28
+#: includes/Templates/DefaultTemplate/CustomerNote.php:28
+#: includes/Templates/DefaultTemplate/CustomerResetPassword.php:29
+msgid "Thanks for reading."
+msgstr "Спасибо за внимание."
+
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:30
+msgid "You have received a subscription renewal order from "
+msgstr "Вы получили заказ на продление подписки от "
+
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:30
+msgid " . Their order is as follows:"
+msgstr " . Их заказ следующий:"
+
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:31
+#: includes/Templates/DefaultTemplate/NewOrder.php:26
+msgid "Congratulations on the sale."
+msgstr "Поздравляем с продажей."
+
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:34
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:38
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:42
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:46
+#: includes/Templates/DefaultTemplate/CustomerCompletedOrder.php:25
+#: includes/Templates/DefaultTemplate/CustomerInvoice.php:26
+#: includes/Templates/DefaultTemplate/CustomerNewAccount.php:27
+#: includes/Templates/DefaultTemplate/CustomerNote.php:25
+#: includes/Templates/DefaultTemplate/CustomerOnHoldOrder.php:25
+#: includes/Templates/DefaultTemplate/CustomerProcessingOrder.php:26
+#: includes/Templates/DefaultTemplate/CustomerRefundedOrder.php:25
+#: includes/Templates/DefaultTemplate/CustomerResetPassword.php:25
+msgid "Hi "
+msgstr "Привет "
+
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:34
+msgid ""
+"Just to let you know &mdash; we've received your subscription renewal order #"
+msgstr ""
+"Просто чтобы вы знали &mdash; мы получили ваш заказ на продление подписки #"
+
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:34
+#: includes/Templates/DefaultTemplate/CustomerProcessingOrder.php:27
+msgid ", and it is now being processed:"
+msgstr ", и он сейчас обрабатывается:"
+
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:35
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:47
+msgid "Thanks for using "
+msgstr "Спасибо за использование "
+
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:38
+msgid "We have finished processing your subscription renewal order."
+msgstr "Мы завершили обработку вашего заказа на продление подписки."
+
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:39
+#: includes/Templates/DefaultTemplate/CustomerCompletedOrder.php:27
+msgid "Thanks for shopping with us."
+msgstr "Спасибо за покупки у нас."
+
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:42
+msgid ""
+"Thanks for your renewal order. It's on-hold until we confirm that payment "
+"has been received. In the meantime, here's a reminder of your order:"
+msgstr ""
+"Спасибо за ваш заказ на продление. Он находится на удержании, пока мы не "
+"подтвердим получение оплаты. Тем временем, вот напоминание о вашем заказе:"
+
+#: includes/Templates/DefaultTemplate/CustomOrderStastus.php:43
+#: includes/Templates/DefaultTemplate/CustomerOnHoldOrder.php:27
+msgid "We look forward to fulfilling your order soon."
+msgstr "Мы с нетерпением ждем выполнения вашего заказа в ближайшее время."
+
+#: includes/Templates/DefaultTemplate/CustomerCompletedOrder.php:24
+msgid "Thanks for shopping with us"
+msgstr "Спасибо за покупки у нас"
+
+#: includes/Templates/DefaultTemplate/CustomerCompletedOrder.php:26
+msgid "We have finished processing your order."
+msgstr "Мы завершили обработку вашего заказа."
+
+#: includes/Templates/DefaultTemplate/CustomerInvoice.php:24
+msgid "Your invoice for order #{order_number}"
+msgstr "Ваш счет за заказ №{order_number}"
+
+#: includes/Templates/DefaultTemplate/CustomerInvoice.php:27
+msgid "Here are the details of your order placed on "
+msgstr "Вот детали вашего заказа, сделанного "
+
+#: includes/Templates/DefaultTemplate/CustomerInvoice.php:28
+#: includes/Templates/DefaultTemplate/CustomerProcessingOrder.php:28
+msgid "Thanks for using {site_url}!"
+msgstr "Спасибо за использование {site_url}!"
+
+#: includes/Templates/DefaultTemplate/CustomerNewAccount.php:25
+msgid "Welcome to {site_title}"
+msgstr "Добро пожаловать в {site_title}"
+
+#: includes/Templates/DefaultTemplate/CustomerNewAccount.php:28
+msgid "Thanks for creating an account on "
+msgstr "Спасибо за создание аккаунта на "
+
+#: includes/Templates/DefaultTemplate/CustomerNewAccount.php:28
+msgid ". Your username is "
+msgstr ". Ваше имя пользователя "
+
+#: includes/Templates/DefaultTemplate/CustomerNewAccount.php:28
+msgid ""
+". You can access your account area to view orders, change your password, and "
+"more at: "
+msgstr ""
+". Вы можете зайти в свою учетную запись, чтобы просмотреть заказы, изменить "
+"пароль и другое на: "
+
+#: includes/Templates/DefaultTemplate/CustomerNewAccount.php:29
+msgid "We look forward to seeing you soon."
+msgstr "С нетерпением ждем скорой встречи с вами."
+
+#. translators: %s: Auto generated password
+#: includes/Templates/DefaultTemplate/CustomerNewAccount.php:34
+#, php-format
+msgid "Your password has been automatically generated: %s"
+msgstr "Ваш пароль был сгенерирован автоматически: %s"
+
+#: includes/Templates/DefaultTemplate/CustomerNote.php:24
+msgid "A note has been added to your order"
+msgstr "К вашему заказу была добавлена заметка"
+
+#: includes/Templates/DefaultTemplate/CustomerNote.php:26
+msgid "The following note has been added to your order:"
+msgstr "К вашему заказу была добавлена следующая заметка:"
+
+#: includes/Templates/DefaultTemplate/CustomerNote.php:27
+msgid "As a reminder, here are your order details:"
+msgstr "В качестве напоминания, вот детали вашего заказа:"
+
+#: includes/Templates/DefaultTemplate/CustomerOnHoldOrder.php:24
+#: includes/Templates/DefaultTemplate/CustomerProcessingOrder.php:25
+msgid "Thank you for your order"
+msgstr "Спасибо за ваш заказ"
+
+#: includes/Templates/DefaultTemplate/CustomerOnHoldOrder.php:26
+msgid ""
+"Thanks for your order. It's on-hold until we confirm that payment has been "
+"received. In the meantime, here's a reminder of what you ordered:"
+msgstr ""
+"Спасибо за ваш заказ. Он находится на удержании, пока мы не подтвердим "
+"получение оплаты. Тем временем, вот напоминание о том, что вы заказали:"
+
+#: includes/Templates/DefaultTemplate/CustomerProcessingOrder.php:27
+msgid "Just to let you know &mdash; we've received your order #"
+msgstr "Просто чтобы вы знали &mdash; мы получили ваш заказ №"
+
+#: includes/Templates/DefaultTemplate/CustomerRefundedOrder.php:26
+msgid "Your order on "
+msgstr "Ваш заказ на "
+
+#: includes/Templates/DefaultTemplate/CustomerRefundedOrder.php:26
+msgid " has been refunded. There are more details below for your reference:"
+msgstr ""
+" был возвращен. Ниже приведены дополнительные детали для вашей информации:"
+
+#: includes/Templates/DefaultTemplate/CustomerRefundedOrder.php:27
+msgid "We hope to see you again soon."
+msgstr "Надеемся скоро снова увидеть вас."
+
+#: includes/Templates/DefaultTemplate/CustomerResetPassword.php:24
+msgid "Password Reset Request"
+msgstr "Запрос на сброс пароля"
+
+#: includes/Templates/DefaultTemplate/CustomerResetPassword.php:26
+msgid "Someone has requested a new password for the following account on "
+msgstr "Кто-то запросил новый пароль для следующего аккаунта на "
+
+#: includes/Templates/DefaultTemplate/CustomerResetPassword.php:27
+msgid ""
+"If you didn't make this request, just ignore this email. If you'd like to "
+"proceed:"
+msgstr ""
+"Если вы не делали этот запрос, просто проигнорируйте это письмо. Если вы "
+"хотите продолжить:"
+
+#: includes/Templates/DefaultTemplate/CustomerResetPassword.php:28
+msgid "Username"
+msgstr "Имя пользователя"
+
+#: includes/Templates/DefaultTemplate/FailedOrder.php:24
+msgid "Order Failed: #{order_number}"
+msgstr "Заказ не удался: #{order_number}"
+
+#: includes/Templates/DefaultTemplate/FailedOrder.php:26
+msgid "Payment for order #"
+msgstr "Оплата за заказ #"
+
+#: includes/Templates/DefaultTemplate/FailedOrder.php:26
+msgid " from "
+msgstr " от "
+
+#: includes/Templates/DefaultTemplate/FailedOrder.php:26
+msgid " has failed. The order was as follows:"
+msgstr " не удалась. Заказ был следующим:"
+
+#: includes/Templates/DefaultTemplate/FailedOrder.php:27
+msgid ""
+"Hopefully they'll be back. Read more about <a href=\\\"https://docs."
+"woocommerce.com/document/managing-orders/\\\">troubleshooting failed "
+"payments</a>."
+msgstr ""
+"Надеемся, они вернутся. Узнайте больше о <a href=\\\"https://docs."
+"woocommerce.com/document/managing-orders/\\\">устранении проблем с "
+"неудачными платежами</a>."
+
+#: includes/Templates/DefaultTemplate/NewOrder.php:24
+msgid "New order"
+msgstr "Новый заказ"
+
+#: includes/Templates/DefaultTemplate/NewOrder.php:25
+msgid "You've received the following order from "
+msgstr "Вы получили следующий заказ от "
+
+#: includes/Templates/Elements/YayMail/FooEventsTicket.php:24
+msgid "Ticket Details"
+msgstr "Детали билета"
+
+#: includes/Templates/Elements/YayMail/ShippingTaxShipmentTracking.php:24
+msgid "Tracking"
+msgstr "Отслеживание"
+
+#: includes/YayCommerceMenu/OtherPluginsMenu.php:122
+msgid "Other Plugins"
+msgstr "Другие плагины"
+
+#: includes/YayCommerceMenu/OtherPluginsMenu.php:310
+msgid "Get data success"
+msgstr "Успешное получение данных"
+
+#: includes/YayCommerceMenu/OtherPluginsMenu.php:318
+#: includes/YayCommerceMenu/OtherPluginsMenu.php:362
+#: includes/YayCommerceMenu/OtherPluginsMenu.php:472
+msgid "Error exception."
+msgstr "Исключение ошибки."
+
+#: includes/YayCommerceMenu/OtherPluginsMenu.php:327
+#: includes/YayCommerceMenu/OtherPluginsMenu.php:371
+#: includes/YayCommerceMenu/OtherPluginsMenu.php:481
+msgid "Error."
+msgstr "Ошибка."
+
+#: includes/YayCommerceMenu/OtherPluginsMenu.php:355
+msgid "Activate success"
+msgstr "Активация успешна"
+
+#: includes/YayCommerceMenu/OtherPluginsMenu.php:438
+msgid "Install success"
+msgstr "Установка успешна"
+
+#: includes/YayCommerceMenu/OtherPluginsMenu.php:462
+msgid "Update success"
+msgstr "Обновление успешно"
+
+#: includes/YayCommerceMenu/RegisterMenu.php:87
+msgid "Help"
+msgstr "Помощь"
+
+#: includes/YayCommerceMenu/RegisterMenu.php:94
+msgid "Licenses"
+msgstr "Лицензии"
+
+#: includes/YayCommerceMenu/RegisterMenu.php:101
+msgid "Other plugins"
+msgstr "Другие плагины"
+
+#. translators: %s: Plugin name and version.
+#: includes/YayCommerceMenu/views/other-plugins-content.php:76
+#: includes/YayCommerceMenu/views/other-plugins-content.php:84
+#, php-format
+msgctxt "plugin"
+msgid "Install %s now"
+msgstr "Установите %s сейчас"
+
+#: includes/YayCommerceMenu/views/other-plugins-content.php:77
+#: includes/YayCommerceMenu/views/other-plugins-content.php:85
+msgid "Install Now"
+msgstr "Установить сейчас"
+
+#: includes/YayCommerceMenu/views/other-plugins-content.php:91
+msgctxt "plugin"
+msgid "Cannot Install"
+msgstr "Не удается установить"
+
+#. translators: %s: Plugin name and version.
+#: includes/YayCommerceMenu/views/other-plugins-content.php:108
+#: includes/YayCommerceMenu/views/other-plugins-content.php:119
+#, php-format
+msgctxt "plugin"
+msgid "Update %s now"
+msgstr "Обновите %s сейчас"
+
+#: includes/YayCommerceMenu/views/other-plugins-content.php:110
+#: includes/YayCommerceMenu/views/other-plugins-content.php:121
+msgid "Update Now"
+msgstr "Обновить сейчас"
+
+#: includes/YayCommerceMenu/views/other-plugins-content.php:127
+msgctxt "plugin"
+msgid "Cannot Update"
+msgstr "Не удается обновить"
+
+#: includes/YayCommerceMenu/views/other-plugins-content.php:144
+msgctxt "plugin"
+msgid "Activated"
+msgstr "Активировано"
+
+#: includes/YayCommerceMenu/views/other-plugins-content.php:149
+msgid "Activate"
+msgstr "Активировать"
+
+#. translators: %s: Plugin name.
+#: includes/YayCommerceMenu/views/other-plugins-content.php:151
+#, php-format
+msgctxt "plugin"
+msgid "Activate %s"
+msgstr "Активировать %s"
+
+#: includes/YayCommerceMenu/views/other-plugins-content.php:162
+msgid "Network Activate"
+msgstr "Активировать для сети"
+
+#. translators: %s: Plugin name.
+#: includes/YayCommerceMenu/views/other-plugins-content.php:164
+#, php-format
+msgctxt "plugin"
+msgid "Network Activate %s"
+msgstr "Активировать для сети %s"
+
+#: includes/YayCommerceMenu/views/other-plugins-content.php:177
+msgctxt "plugin"
+msgid "Cannot Activate"
+msgstr "Не удается активировать"
+
+#: includes/YayCommerceMenu/views/other-plugins-content.php:183
+msgctxt "plugin"
+msgid "Installed"
+msgstr "Установлено"
+
+#: includes/YayCommerceMenu/views/other-plugins-content.php:213
+msgid "This plugin doesn&#8217;t work with your versions of WordPress and PHP."
+msgstr "Этот плагин не совместим с вашими версиями WordPress и PHP."
+
+#. translators: 1: URL to WordPress Updates screen, 2: URL to Update PHP page.
+#: includes/YayCommerceMenu/views/other-plugins-content.php:217
+#, php-format
+msgid ""
+"<a href=\"%1$s\">Please update WordPress</a>, and then <a href=\"%2$s\">"
+"learn more about updating PHP</a>."
+msgstr ""
+"<a href=\"%1$s\">Пожалуйста, обновите WordPress</a>, а затем <a "
+"href=\"%2$s\">узнайте больше об обновлении PHP</a>."
+
+#. translators: %s: URL to WordPress Updates screen.
+#: includes/YayCommerceMenu/views/other-plugins-content.php:225
+#: includes/YayCommerceMenu/views/other-plugins-content.php:241
+#, php-format
+msgid "<a href=\"%s\">Please update WordPress</a>."
+msgstr "<a href=\"%s\">Пожалуйста, обновите WordPress</a>."
+
+#. translators: %s: URL to Update PHP page.
+#: includes/YayCommerceMenu/views/other-plugins-content.php:231
+#: includes/YayCommerceMenu/views/other-plugins-content.php:250
+#, php-format
+msgid "<a href=\"%s\">Learn more about updating PHP</a>."
+msgstr "<a href=\"%s\">Узнайте больше об обновлении PHP</a>."
+
+#: includes/YayCommerceMenu/views/other-plugins-content.php:237
+msgid "This plugin doesn&#8217;t work with your version of WordPress."
+msgstr "Этот плагин не работает с вашей версией WordPress."
+
+#: includes/YayCommerceMenu/views/other-plugins-content.php:246
+msgid "This plugin doesn&#8217;t work with your version of PHP."
+msgstr "Этот плагин не работает с вашей версией PHP."
+
+#: views/templates/emails/LatePoint/SampleTemplate/latepoint-booking-detail.php:11
+msgid "Booking Number:"
+msgstr "Номер бронирования:"
+
+#: views/templates/emails/LatePoint/SampleTemplate/latepoint-booking-detail.php:18
+#: views/templates/emails/LatePoint/latepoint-booking-detail.php:51
+msgid "Date/Tanggal"
+msgstr "Дата"
+
+#: views/templates/emails/LatePoint/SampleTemplate/latepoint-booking-detail.php:21
+#: views/templates/emails/LatePoint/latepoint-booking-detail.php:54
+#: views/templates/emails/sampleOrder/jet-booking-details.php:28
+msgid "Time"
+msgstr "Время"
+
+#: views/templates/emails/LatePoint/SampleTemplate/latepoint-booking-detail.php:24
+#: views/templates/emails/LatePoint/latepoint-booking-detail.php:57
+msgid "Name/Nama"
+msgstr "Имя"
+
+#: views/templates/emails/LatePoint/SampleTemplate/latepoint-booking-detail.php:27
+#: views/templates/emails/LatePoint/latepoint-booking-detail.php:60
+msgid "Adult"
+msgstr "Взрослый"
+
+#: views/templates/emails/LatePoint/SampleTemplate/latepoint-booking-detail.php:31
+#: views/templates/emails/LatePoint/latepoint-booking-detail.php:64
+msgid "Child"
+msgstr "Ребенок"
+
+#: views/templates/emails/LatePoint/latepoint-booking-detail.php:45
+msgid "Booking Detail"
+msgstr "Детали бронирования"
+
+#: views/templates/emails/advanced_local_pickup_instruction.php:182
+msgid " - "
+msgstr " - "
+
+#: views/templates/emails/advanced_local_pickup_instruction.php:203
+msgid " To "
+msgstr " До "
+
+#. translators: %1$s: search number, %2$s: search total trackings
+#: views/templates/emails/ast-pro-tpi-email-order-details.php:107
+#, php-format
+msgid "Shipment %1$s (out of %2$s):"
+msgstr "Отправка %1$s (из %2$s):"
+
+#: views/templates/emails/ast_pro_shipment_tracking-info.php:75
+#: views/templates/emails/ast_pro_shipment_tracking-info.php:123
+#: views/templates/emails/wc_advanced_shipment_tracking-info.php:69
+msgid "Shipped"
+msgstr "Отправлено"
+
+#: views/templates/emails/ast_pro_shipment_tracking-info.php:80
+#: views/templates/emails/ast_pro_shipment_tracking-info.php:87
+#: views/templates/emails/ast_pro_shipment_tracking-info.php:128
+#: views/templates/emails/ast_pro_shipment_tracking-info.php:135
+#: views/templates/emails/wc_advanced_shipment_tracking-info.php:74
+#: views/templates/emails/wc_advanced_shipment_tracking-info.php:81
+msgid "Shipped on"
+msgstr "Отправлено"
+
+#: views/templates/emails/chitchats_shipping_shipments.php:18
+#: views/templates/emails/chitchats_shipping_shipments.php:29
+#: views/templates/emails/ph_shipment_tracking_api_manager.php:28
+#: views/templates/emails/sampleOrder/chitchats_shipping_shipments.php:17
+#: views/templates/emails/sampleOrder/chitchats_shipping_shipments.php:25
+#: views/templates/emails/sampleOrder/ph_shipment_tracking_api_manager.php:28
+#: views/templates/emails/sampleOrder/wc_shipment_tracking-info.php:18
+#: views/templates/emails/sampleOrder/wc_shipment_tracking-info.php:42
+#: views/templates/emails/wc_shipment_tracking-info.php:18
+#: views/templates/emails/wc_shipment_tracking-info.php:60
+msgid "Tracking Number"
+msgstr "Номер отслеживания"
+
+#: views/templates/emails/chitchats_shipping_shipments.php:19
+#: views/templates/emails/chitchats_shipping_shipments.php:42
+#: views/templates/emails/ph_shipment_tracking_api_manager.php:31
+#: views/templates/emails/sampleOrder/chitchats_shipping_shipments.php:18
+#: views/templates/emails/sampleOrder/chitchats_shipping_shipments.php:28
+#: views/templates/emails/sampleOrder/ph_shipment_tracking_api_manager.php:31
+#: views/templates/emails/sampleOrder/wc_shipment_tracking-info.php:45
+#: views/templates/emails/wc_shipment_tracking-info.php:65
+msgid "Status"
+msgstr "Статус"
+
+#: views/templates/emails/chitchats_shipping_shipments.php:57
+#: views/templates/emails/chitchats_shipping_shipments.php:58
+#: views/templates/emails/sampleOrder/chitchats_shipping_shipments.php:37
+#: views/templates/emails/sampleOrder/chitchats_shipping_shipments.php:38
+#: views/templates/emails/sampleOrder/wc_shipment_tracking-info.php:49
+#: views/templates/emails/wc_shipment_tracking-info.php:72
+msgid "Track"
+msgstr "Отслеживать"
+
+#. translators: %s: Formatted shipping date
+#: views/templates/emails/dpdch_tracking_number.php:16
+#, php-format
+msgid ""
+"Die Bestellung wird am %s mit DPD verschickt. Hier der Link um die Sendung "
+"zu verfolgen: "
+msgstr ""
+"Заказ будет отправлен %s с помощью DPD. Вот ссылка для отслеживания "
+"отправления: "
+
+#: views/templates/emails/email-order-details-border-before.php:12
+#: views/templates/emails/email-order-details-border.php:14
+#: views/templates/emails/email-order-details.php:14
+#: views/templates/emails/email-order-payment-gateways.php:12
+msgid "Cash on delivery"
+msgstr "Оплата при доставке"
+
+#: views/templates/emails/email-order-details-border-before.php:74
+#: views/templates/emails/email-order-details-border.php:79
+#: views/templates/emails/email-order-details.php:79
+#: views/templates/emails/email-order-payment-gateways.php:42
+msgid "Our bank details"
+msgstr "Наши банковские реквизиты"
+
+#. translators: %s: Order ID.
+#: views/templates/emails/email-order-details-border.php:128
+#: views/templates/emails/email-order-details-border.php:133
+#: views/templates/emails/email-order-details.php:129
+#: views/templates/emails/email-order-details.php:134
+#: views/templates/emails/sampleOrder/email-order-details-border.php:20
+#: views/templates/emails/sampleOrder/email-order-details.php:19
+#, php-format
+msgid "[Order #%s]"
+msgstr "[Заказ #%s]"
+
+#: views/templates/emails/email-order-item-download.php:74
+msgid "Never"
+msgstr "Никогда"
+
+#: views/templates/emails/fooevents_ticket_details.php:34
+#: views/templates/emails/fooevents_ticket_details.php:48
+#: views/templates/emails/fooevents_ticket_details.php:62
+msgid "Start time"
+msgstr "Время начала"
+
+#: views/templates/emails/fooevents_ticket_details.php:37
+#: views/templates/emails/fooevents_ticket_details.php:51
+#: views/templates/emails/fooevents_ticket_details.php:65
+msgid "End time"
+msgstr "Время окончания"
+
+#: views/templates/emails/fooevents_ticket_details.php:58
+msgid "Day "
+msgstr "День "
+
+#: views/templates/emails/fooevents_ticket_details.php:72
+msgid "Email"
+msgstr "Электронная почта"
+
+#: views/templates/emails/fooevents_ticket_details.php:74
+msgid "Telephone"
+msgstr "Телефон"
+
+#: views/templates/emails/fooevents_ticket_details.php:77
+msgid "Company"
+msgstr "Компания"
+
+#: views/templates/emails/fooevents_ticket_details.php:80
+msgid "Designation"
+msgstr "Обозначение"
+
+#. translators:  booking options
+#: views/templates/emails/fooevents_ticket_details.php:87
+#: views/templates/emails/fooevents_ticket_details.php:93
+#, php-format
+msgid "Booking %s"
+msgstr "Бронирование %s"
+
+#: views/templates/emails/fooevents_ticket_details.php:99
+msgid "Row"
+msgstr "Ряд"
+
+#: views/templates/emails/fooevents_ticket_details.php:100
+msgid "Seat"
+msgstr "Место"
+
+#: views/templates/emails/jet-booking-details.php:9
+#: views/templates/emails/sampleOrder/jet-booking-details.php:9
+msgid "Booking Details"
+msgstr "Детали бронирования"
+
+#: views/templates/emails/ph_shipment_tracking_api_manager.php:21
+#: views/templates/emails/sampleOrder/ph_shipment_tracking_api_manager.php:21
+msgid "Tracking No."
+msgstr "Номер отслеживания"
+
+#: views/templates/emails/ph_shipment_tracking_api_manager.php:22
+#: views/templates/emails/sampleOrder/ph_shipment_tracking_api_manager.php:22
+msgid "Description"
+msgstr "Описание"
+
+#: views/templates/emails/sampleOrder/ast_pro_shipment_tracking-info.php:61
+#: views/templates/emails/sampleOrder/ast_pro_shipment_tracking-info.php:101
+#: views/templates/emails/sampleOrder/wc_advanced_shipment_tracking-info.php:72
+#: views/templates/emails/sampleOrder/wc_advanced_shipment_tracking-info.php:112
+msgid "Shipped on:"
+msgstr "Отправлено:"
+
+#: views/templates/emails/sampleOrder/email-order-details-border-content.php:43
+msgid "Happy YayCommerce"
+msgstr "Счастливый YayCommerce"
+
+#: views/templates/emails/sampleOrder/email-order-details-border.php:46
+#: views/templates/emails/sampleOrder/email-order-details.php:40
+msgid "Happy YayCommerce2"
+msgstr "Счастливый YayCommerce2"
+
+#: views/templates/emails/sampleOrder/email-order-details-border.php:51
+#: views/templates/emails/sampleOrder/email-order-details-border.php:60
+#: views/templates/emails/sampleOrder/email-order-details-border.php:76
+#: views/templates/emails/sampleOrder/email-order-details.php:45
+#: views/templates/emails/sampleOrder/email-order-details.php:54
+#: views/templates/emails/sampleOrder/email-order-details.php:70
+msgid "£18.00"
+msgstr "£18.00"
+
+#: views/templates/emails/sampleOrder/email-order-item-download.php:48
+msgid "Downloadable Product"
+msgstr "Скачиваемый продукт"
+
+#: views/templates/emails/sampleOrder/email-order-item-download.php:54
+msgid "Download.doc"
+msgstr "Скачать.doc"
+
+#: views/templates/emails/sampleOrder/jet-booking-details.php:16
+msgid "Check In"
+msgstr "Регистрация"
+
+#: views/templates/emails/sampleOrder/jet-booking-details.php:19
+msgid "adults"
+msgstr "взрослые"
+
+#: views/templates/emails/sampleOrder/jet-booking-details.php:22
+msgid "children"
+msgstr "дети"
+
+#: views/templates/emails/sampleOrder/jet-booking-details.php:25
+msgid "name"
+msgstr "имя"
+
+#: views/templates/emails/sampleOrder/shipping_tax_shipment_tracking.php:18
+#: views/templates/emails/sampleOrder/wc_shipment_tracking-info.php:17
+#: views/templates/emails/sampleOrder/wc_shipment_tracking-info.php:28
+#: views/templates/emails/sampleOrder/wc_shipment_tracking-info.php:34
+#: views/templates/emails/sampleOrder/wc_shipment_tracking-info.php:37
+#: views/templates/emails/shipping_tax_shipment_tracking.php:18
+#: views/templates/emails/wc_shipment_tracking-info.php:17
+#: views/templates/emails/wc_shipment_tracking-info.php:33
+#: views/templates/emails/wc_shipment_tracking-info.php:52
+#: views/templates/emails/wc_shipment_tracking-info.php:55
+msgid "Provider"
+msgstr "Провайдер"
+
+#: views/templates/emails/sampleOrder/shipping_tax_shipment_tracking.php:19
+#: views/templates/emails/shipping_tax_shipment_tracking.php:19
+msgid "Tracking number"
+msgstr "Номер отслеживания"
+
+#: views/templates/emails/sampleOrder/tracking_more_info.php:9
+#: views/templates/emails/tracking_more_info.php:104
+msgid "Your order was shipped via "
+msgstr "Ваш заказ был отправлен через "
+
+#: views/templates/emails/sampleOrder/tracking_more_info.php:10
+#: views/templates/emails/tracking_more_info.php:105
+msgid "Tracking number is "
+msgstr "Номер отслеживания "
+
+#: views/templates/emails/sampleOrder/wc_shipment_tracking-info.php:29
+#: views/templates/emails/sampleOrder/wc_shipment_tracking-info.php:38
+msgid "yaymail"
+msgstr "yaymail"
+
+#: views/templates/emails/sampleOrder/wc_shipment_tracking-info.php:43
+msgid "123"
+msgstr "123"
+
+#. translators: Version.
+#: views/templates/emails/software_add_on.php:22
+#, php-format
+msgid "Version %s"
+msgstr "Версия %s"
+
+#: views/templates/emails/software_add_on.php:27
+msgid "License Email:"
+msgstr "Email лицензии:"
+
+#: views/templates/emails/software_add_on.php:28
+msgid "License Key:"
+msgstr "Ключ лицензии:"
+
+#. translators: activations remaining.
+#: views/templates/emails/software_add_on.php:33
+#, php-format
+msgid "%d activations remaining"
+msgstr "Осталось активаций: %d"
+
+#: views/templates/emails/tracking_more_info.php:24
+msgid "Tracking number:"
+msgstr "Номер отслеживания:"
+
+#: views/templates/emails/tracking_more_info.php:84
+msgid "l jS F Y"
+msgstr "l jS F Y"
+
+#: views/templates/emails/wc_shipment_tracking-title.php:12
+msgid "Tracking Information"
+msgstr "Информация об отслеживании"
+
+#: views/templates/emails/yith_barcode.php:21
+msgid "No barcode is available for this element."
+msgstr "Для этого элемента нет доступного штрихкода."
+
+#. translators: %s: search WooCommerce plugin link
+#: yaymail.php:91
+#, php-format
+msgid ""
+"is enabled but not effective. It requires %1$sWooCommerce%2$s in order to "
+"work."
+msgstr "включено, но не эффективно. Для работы требуется %1$sWooCommerce%2$s."
+
+#. Plugin Name of the plugin/theme
+msgid "YayMail Pro - WooCommerce Email Customizer"
+msgstr "YayMail Pro - настройщик электронной почты WooCommerce"
+
+#. Plugin URI of the plugin/theme
+msgid "https://yaycommerce.com/yaymail-woocommerce-email-customizer/"
+msgstr "https://yaycommerce.com/yaymail-woocommerce-email-customizer/"
+
+#. Description of the plugin/theme
+msgid "Create awesome transactional emails with a drag and drop email builder"
+msgstr ""
+"Создавайте потрясающие транзакционные письма с помощью конструктора "
+"электронной почты перетаскивания"
+
+#. Author URI of the plugin/theme
+msgid "https://yaycommerce.com"
+msgstr "https://yaycommerce.com"

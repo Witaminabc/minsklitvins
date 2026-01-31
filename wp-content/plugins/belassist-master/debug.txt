@@ -1,0 +1,15 @@
+-------------------------
+[January 9, 2024, 6:12 pm]: 
+http://litvini.exocs.ru/?wc-api=wc_assist&assist=fail&billnumber=6471888610337997&ordernumber=815&payerdenial=0
+GET: Array
+(
+    [wc-api] => wc_assist
+    [assist] => fail
+    [billnumber] => 6471888610337997
+    [ordernumber] => 815
+    [payerdenial] => 0
+)
+POST: Array
+(
+)
+-------------------------

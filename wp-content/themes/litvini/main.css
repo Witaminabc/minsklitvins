@@ -1,0 +1,1679 @@
+@media screen and (max-width: 1406px) {
+  .page_single .container {
+    margin: 0 auto;
+    max-width: calc(100% - 30px);
+  }
+}
+@media screen and (max-width: 1390px) {
+  .main_interior_scroll img:nth-child(1) {
+    max-width: 600px;
+  }
+  .main_interior_scroll img:nth-child(3) {
+    right: 100px;
+  }
+  .restaurants_wrapp {
+    overflow-y: hidden;
+    padding-bottom: 10px;
+    overflow-x: auto;
+  }
+  .restaurants_wrapp .restaurants_item_wrapp {
+    width: 25%;
+    max-width: 25%;
+  }
+  .restaurants_item h3 {
+    font-size: 25px;
+    line-height: 1.3;
+  }
+  .restaurants_item p.time {
+    font-size: 15px;
+  }
+  .restaurants_item p.adress {
+    font-size: 15px;
+  }
+  .restaurants_item a.phone {
+    font-size: 15px;
+  }
+  .restaurants_item a.read_restaurants_tours {
+    font-size: 16px;
+  }
+}
+@media screen and (max-width: 1340px) {
+  .catalog_souvenirs .product_item_wrapp .product_item h3 {
+    font-size: 17px;
+    line-height: 1.4;
+  }
+}
+@media screen and (max-width: 1270px) {
+  .h_menu li {
+    margin-right: 25px;
+  }
+  .h_menu li a {
+    font-size: 16px;
+  }
+  .page_cart_content {
+    max-width: calc(40% - 32px);
+  }
+  #payment.woocommerce-checkout-payment {
+    max-width: calc(40% - 32px);
+  }
+  .page_checkout_content {
+    max-width: 60%;
+  }
+  .page_checkout_content .woocommerce-checkout-review-order-table {
+    max-width: calc(60% - 48px);
+  }
+  .page_checkout_content .choice_restaurant_wrapp .choice_restaurant {
+    width: 50%;
+    max-width: 50%;
+  }
+  .main_interior_container .main_interior_scroll {
+    height: 1450px;
+  }
+  .main_interior_container .main_interior_scroll img {
+    width: 100%;
+    height: auto;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(1) {
+    top: 91px;
+    right: 0;
+    max-width: 490px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(2) {
+    top: 466px;
+    left: 0;
+    max-width: 490px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(3) {
+    top: 813px;
+    right: 50px;
+    max-width: 490px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(4) {
+    top: 1114px;
+    left: 30px;
+    max-width: 490px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(5) {
+    top: 1426px;
+    right: 34px;
+    max-width: 490px;
+  }
+}
+@media screen and (max-width: 1199px) {
+  .product_item .product_item_nav {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+  }
+  .product_item .product_item_state {
+    margin-bottom: 10px;
+  }
+  .catalog_nav li {
+    margin-right: 30px;
+  }
+  .btn_filter_cats {
+    font-size: 14px;
+  }
+  .catalog_product .product_item_wrapp {
+    width: 33.33%;
+    max-width: 33.33%;
+  }
+  .product_item {
+    padding-bottom: 140px;
+  }
+}
+@media screen and (min-width: 1101px) {
+  .menu_mobile, .btn_mobile_menu {
+    display: none;
+  }
+}
+@media screen and (max-width: 1100px) {
+  header .h_menu {
+    display: none;
+  }
+  header .btn_mobile_menu .icon span {
+    background: #fff;
+  }
+  header.stickytop .btn_mobile_menu .icon span, header.header_inner .btn_mobile_menu .icon span {
+    background: #1D1D1D;
+  }
+  .btn_mobile_menu {
+    margin-left: 24px;
+    padding: 0;
+    background: none;
+    border: none;
+  }
+  .btn_mobile_menu .icon span {
+    display: block;
+    width: 30px;
+    height: 3px;
+    background: #1D1D1D;
+    margin-bottom: 4px;
+    border-radius: 3px;
+  }
+  .btn_mobile_menu .icon span:last-child {
+    margin-bottom: 0;
+  }
+  .menu_mobile {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 999;
+    -webkit-transform: translate(110%, 0);
+            transform: translate(110%, 0);
+    overflow-y: auto;
+    background: #F8F5F0;
+    -webkit-box-shadow: 0 20px 30px rgba(0, 0, 0, 0.05);
+            box-shadow: 0 20px 30px rgba(0, 0, 0, 0.05);
+    max-width: 350px;
+    width: 100%;
+    -webkit-transition: all 0.3s;
+    transition: all 0.3s;
+    padding: 24px;
+    padding-top: 100px;
+  }
+  .menu_mobile.open {
+    -webkit-transform: translate(0, 0);
+            transform: translate(0, 0);
+  }
+  .menu_mobile .btn_close_menu {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    width: 46px;
+    height: 46px;
+    background: rgba(221, 174, 81, 0.1);
+    padding: 0;
+    border-radius: 100%;
+    border: none;
+    opacity: 1 !important;
+    -webkit-transition: all 0.3s;
+    transition: all 0.3s;
+    cursor: pointer;
+    position: absolute;
+    top: 26px;
+    right: 26px;
+  }
+  .menu_mobile .btn_close_menu svg path {
+    fill: #DDAE51;
+    -webkit-transition: all 0.3s;
+    transition: all 0.3s;
+  }
+  .menu_mobile .btn_close_menu:hover, .menu_mobile .btn_close_menu:active, .menu_mobile .btn_close_menu:focus {
+    text-decoration: none;
+    background: rgb(221, 174, 81);
+    opacity: 1 !important;
+  }
+  .menu_mobile .btn_close_menu:hover svg path, .menu_mobile .btn_close_menu:active svg path, .menu_mobile .btn_close_menu:focus svg path {
+    fill: #fff;
+  }
+  .menu_mobile .h_menu ul {
+    display: block;
+  }
+  .menu_mobile .h_menu ul li {
+    margin-right: 0;
+    text-align: center;
+    width: 100%;
+    display: block;
+    margin-bottom: 15px;
+  }
+  .menu_mobile .h_menu ul a {
+    color: #595C6F;
+    text-align: center;
+  }
+  .h_nav_call .nav_call_btn {
+    height: 57px;
+  }
+  .page_tittle a {
+    margin-left: 0;
+    top: 18px;
+  }
+  .page_tittle h1 {
+    font-size: 50px;
+    margin-left: 31px;
+  }
+  .inner_breadcrumbs .breadcrumbs {
+    padding-left: 34px;
+  }
+  .page_single {
+    margin-bottom: 100px;
+  }
+  .f_contacts_item .phone {
+    font-size: 21px;
+  }
+  .f_contacts_item .email {
+    font-size: 14px;
+  }
+  .quantity_cart_item input.qty {
+    min-width: 80px;
+  }
+  .page_cart_content {
+    max-width: calc(42% - 32px);
+  }
+  #payment.woocommerce-checkout-payment {
+    max-width: calc(42% - 32px);
+  }
+  .page_checkout_content {
+    max-width: 58%;
+  }
+  .page_checkout_content .woocommerce-checkout-review-order-table {
+    max-width: calc(58% - 48px);
+  }
+  .main_promo_logo {
+    top: 40%;
+  }
+  .catalog_nav li {
+    margin-right: 20px;
+  }
+  .main_catalog h2 {
+    font-size: 60px;
+  }
+  .catalog_time {
+    top: -3px;
+  }
+}
+@media screen and (max-width: 1090px) {
+  .restaurants_wrapp {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+    margin: 0 -12px;
+  }
+  .restaurants_wrapp .restaurants_item_wrapp {
+    width: 50%;
+    max-width: 50%;
+    margin: 0;
+    padding: 0 12px;
+    margin-bottom: 24px;
+  }
+}
+@media screen and (max-width: 991px) {
+  .f_contacts {
+    margin-bottom: -24px;
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+  }
+  .f_contacts .f_contacts_item {
+    width: 50%;
+    max-width: 50%;
+    margin-bottom: 50px;
+  }
+  .f_contacts_item .phone {
+    font-size: 24px;
+  }
+  .f_contacts_item .email {
+    font-size: 16px;
+  }
+  .f_phone a {
+    font-size: 91px;
+  }
+  .page_information {
+    margin-bottom: 90px;
+  }
+  .contacts_tabs_item .contacts_tabs_item_info .contacts_tabs_item_content {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+  }
+  .contacts_tabs_item .contacts_tabs_item_info .contacts_tabs_item_content .boxs {
+    width: 50%;
+    max-width: 50%;
+    margin-bottom: 50px;
+  }
+  .contacts_tabs_item .contacts_tabs_item_info .contacts_tabs_item_content .boxs:nth-child(3), .contacts_tabs_item .contacts_tabs_item_info .contacts_tabs_item_content .boxs:nth-child(4) {
+    margin-bottom: 0;
+  }
+  .zone_dilevery .zone_dilevery_color .zone_text {
+    max-width: 50%;
+  }
+  .zone_dilevery .zone_dilevery_color .zone_color {
+    margin-bottom: 20px;
+  }
+  .page_about_quote {
+    padding-right: 50px;
+    padding-left: 50px;
+  }
+  .page_about_quote h2 {
+    font-size: 40px;
+    text-align: center;
+    line-height: 1.3;
+  }
+  .page_about_desc {
+    font-size: 40px;
+    text-align: center;
+    line-height: 1.3;
+  }
+  .page_about_wrapp .image {
+    max-width: 300px;
+    min-width: 300px;
+  }
+  .page_about_wrapp.num_left .image {
+    margin-right: 24px;
+  }
+  .page_about_wrapp .image {
+    margin-left: 23px;
+  }
+  .page_article .col-lg-4 {
+    -webkit-box-flex: 0;
+        -ms-flex: 0 0 50%;
+            flex: 0 0 50%;
+    max-width: 50%;
+  }
+  .page_single .wp-block-quote p {
+    padding: 0;
+    font-size: 30px;
+    line-height: 35px;
+  }
+  .page_single .wp-block-quote .has-background {
+    padding: 40px 30px;
+    font-size: 30px;
+    line-height: 35px;
+  }
+  .page_single p {
+    margin-bottom: 20px;
+  }
+  .page_single {
+    font-size: 17px;
+    line-height: 24px;
+  }
+  .page_cart_wrapper {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+    -webkit-box-pack: left;
+        -ms-flex-pack: left;
+            justify-content: left;
+  }
+  .page_cart_content {
+    position: relative;
+    top: 0;
+    right: 0;
+    left: 0;
+    max-width: 100%;
+    width: 100%;
+    margin-bottom: 24px;
+  }
+  .page_cart_content .woocommerce-cart-form {
+    max-height: 100%;
+  }
+  .page_cart_content .woocommerce {
+    border-bottom: none !important;
+    padding-bottom: 0;
+  }
+  .page_checkout_content {
+    max-width: 100%;
+    position: relative;
+  }
+  .page_checkout_content .woocommerce-checkout-review-order-table {
+    max-width: calc(100% - 48px);
+  }
+  #payment.woocommerce-checkout-payment {
+    max-width: 100% !important;
+    width: 100% !important;
+    position: relative !important;
+    top: unset !important;
+    left: 0;
+    right: 0;
+    -webkit-transform: none;
+            transform: none;
+    padding: 0;
+    padding-top: 60px;
+  }
+  .page_cart_wrapper_height {
+    padding-bottom: 0 !important;
+  }
+  .woocommerce table.shop_table_responsive tr:nth-child(2n) td, .woocommerce-page table.shop_table_responsive tr:nth-child(2n) td {
+    background: none !important;
+  }
+  .modal .modal-dialog {
+    max-width: calc(100% - 30px);
+  }
+  .modal_order_table h2 {
+    font-size: 55px;
+    line-height: 1.3;
+  }
+  .modal .modal-body {
+    padding: 24px;
+  }
+  .modal_review h3 {
+    font-size: 55px;
+  }
+  .main_promo {
+    min-height: 743px;
+    height: auto;
+  }
+  .main_promo_logo {
+    top: 35%;
+  }
+  .main_promo_logo img {
+    max-width: 300px;
+  }
+  .catalog_souvenirs {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+  }
+  .catalog_souvenirs .product_item_wrapp {
+    width: 50%;
+    max-width: 50%;
+  }
+  .product_item .product_item_nav {
+    -ms-flex-flow: nowrap;
+        flex-flow: nowrap;
+  }
+  .product_item .product_item_state {
+    margin-bottom: 0px;
+  }
+  .main_quote {
+    border-radius: 150px 0px;
+    padding: 50px 50px;
+  }
+  .main_quote:after, .main_quote:before {
+    opacity: 0.5;
+  }
+  .main_quote .main_quote_content h2 {
+    font-size: 30px;
+  }
+  .main_quote .main_quote_content p {
+    font-size: 16px;
+  }
+  .catalog_product .product_item_wrapp {
+    width: 50%;
+    max-width: 50%;
+  }
+  .catalog_nav {
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+  .catalog_nav li {
+    margin-right: 30px;
+  }
+  .product_item {
+    padding-bottom: 90px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .f_info {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+  }
+  .f_info .f_logo {
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+  }
+  .f_info .f_logo img {
+    margin: 0 auto;
+  }
+  .f_info .f_phone {
+    margin: 0 auto;
+  }
+  .f_info .f_phone a {
+    font-size: 96px;
+  }
+  .page_single .container {
+    padding: 24px;
+  }
+  .page_information .page_information_content {
+    padding: 24px;
+  }
+  .page_information .page_information_content {
+    padding: 24px;
+  }
+  .contacts_nav {
+    margin: 0 -8px;
+    margin-right: -40px;
+    padding-bottom: 19px;
+    margin-bottom: 30px;
+    overflow-y: hidden;
+    overflow-x: auto;
+    padding-right: 50px;
+  }
+  .contacts_nav .contacts_nav_item {
+    padding: 0 8px;
+    min-width: 225px;
+    width: 225px;
+  }
+  .page_information .page_information_content {
+    padding: 24px;
+  }
+  .woocommerce table.shop_table_responsive tr td::before, .woocommerce-page table.shop_table_responsive tr td::before {
+    display: none !important;
+  }
+  .page_cart_content .shop_table tr.cart_item td.product-name {
+    text-align: left !important;
+  }
+  .page_cart_content .shop_table .product-remove a.remove {
+    opacity: 1;
+  }
+  .form_order_table .choice_restaurant_wrapp {
+    overflow-y: hidden;
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+  .form_order_table .choice_restaurant {
+    min-width: 225px;
+    width: 225px;
+    max-width: 100%;
+    margin-right: 12px;
+  }
+  .modal_order_table .modal-dialog {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .modal_select_city h3 {
+    font-size: 60px;
+    line-height: 1.3;
+  }
+  .select_city_wrapp {
+    overflow-y: hidden;
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+  .select_city_wrapp .select_city_item {
+    min-width: 225px;
+    width: 225px;
+    max-width: 100%;
+    margin-right: 12px;
+    padding: 0;
+  }
+  .main_interior {
+    padding: 50px 0 70px 0;
+  }
+  .main_interior h2 {
+    font-size: 60px;
+    margin-bottom: 30px;
+  }
+  .main_restaurants {
+    padding: 50px 0 70px 0;
+  }
+  .main_restaurants h2 {
+    font-size: 60px;
+    margin-bottom: 30px;
+  }
+  .main_restaurants .sub_tittle {
+    font-size: 17px;
+    line-height: 1.4;
+    margin-bottom: 30px;
+  }
+  .main_souvenirs {
+    padding: 50px 0 70px 0;
+  }
+  .main_souvenirs h2 {
+    font-size: 60px;
+    margin-bottom: 30px;
+  }
+  .main_souvenirs .sub_tittle {
+    font-size: 17px;
+    line-height: 1.4;
+    margin-bottom: 30px;
+  }
+  .main_review {
+    padding: 50px 0 70px 0;
+  }
+  .main_review h2 {
+    font-size: 60px;
+    margin-bottom: 30px;
+  }
+  .main_catalog {
+    padding-top: 90px;
+  }
+  .main_catalog h2 {
+    padding: 0;
+  }
+  .catalog_time {
+    top: -70px;
+    padding: 15px 15px;
+    max-width: 320px;
+  }
+  .catalog_time p {
+    font-size: 14px;
+  }
+  .informer_promo {
+    display: none;
+  }
+  .form_order_table .choice_restaurant_wrapp {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+  }
+  .form_order_table .choice_restaurant_wrapp .choice_restaurant {
+    margin: 0;
+    margin-bottom: 12px;
+    min-width: auto;
+    width: 49%;
+    max-width: 49%;
+  }
+  .select_city_wrapp {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    margin: 0;
+  }
+  .select_city_wrapp .select_city_item {
+    margin: 0;
+    margin-bottom: 12px;
+    min-width: auto;
+    width: 49%;
+    max-width: 49%;
+  }
+  .modal_select_city .select_city_wrapp {
+    margin: 0 -6px;
+  }
+  .modal_select_city .select_city_wrapp .select_city_item {
+    padding: 0 6px;
+  }
+  .catalog_informer p {
+    font-size: 14px;
+  }
+  .catalog_informer svg {
+    width: 32px;
+    min-width: 32px;
+    height: 32px;
+    margin-right: 10px;
+  }
+  .catalog_souvenirs .product_item_wrapp .product_item h3 {
+    font-size: 19px;
+  }
+}
+.cart_zone_dilevery {
+  padding-right: 80px;
+}
+
+@media screen and (max-width: 690px) {
+  footer {
+    padding: 24px 0;
+  }
+  .page_tittle a {
+    top: 8px;
+  }
+  .page_tittle h1 {
+    font-size: 36px;
+    font-style: normal;
+    letter-spacing: -0.18px;
+  }
+  .page_single {
+    font-size: 17px;
+    line-height: 26px;
+  }
+  .page_single p {
+    margin-bottom: 20px;
+  }
+  .contacts_tabs_item .contacts_tabs_item_info .contacts_tabs_item_content .boxs {
+    width: 100%;
+    max-width: 100%;
+  }
+  .page_about_wrapp {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+  }
+  .page_about_wrapp .image {
+    -webkit-box-ordinal-group: 2 !important;
+        -ms-flex-order: 1 !important;
+            order: 1 !important;
+    margin: 0 !important;
+    margin-bottom: 20px !important;
+    max-width: 100%;
+    min-width: 100%;
+  }
+  .page_about_wrapp .content {
+    -webkit-box-ordinal-group: 3 !important;
+        -ms-flex-order: 2 !important;
+            order: 2 !important;
+    font-size: 17px;
+    line-height: 25px;
+  }
+  .page_about_desc {
+    font-size: 30px;
+  }
+  .page_about_quote {
+    padding: 30px;
+  }
+  .page_about_quote h2 {
+    font-size: 35px;
+  }
+  .page_about_quote p {
+    font-size: 17px;
+    line-height: 25px;
+  }
+  .page_article .col-lg-4 {
+    -webkit-box-flex: 0;
+        -ms-flex: 0 0 100%;
+            flex: 0 0 100%;
+    max-width: 100%;
+  }
+  .loop_article h3 {
+    min-height: auto;
+  }
+  .page_checkout_content #billing_first_name_field, .page_checkout_content #billing_phone_field, .page_checkout_content #billing_email_field {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-bottom: 24px !important;
+  }
+  .page_checkout_content.active #billing_first_name_field, .page_checkout_content.active #billing_phone_field, .page_checkout_content.active #billing_email_field {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-bottom: 24px !important;
+  }
+  .page_checkout_content.active #billing_email_field {
+    margin-bottom: 180px !important;
+  }
+  .page_checkout_content #billing_email_field {
+    margin-bottom: 260px !important;
+  }
+  .page_checkout_content .woocommerce-checkout-review-order-table {
+    top: 440px;
+  }
+  .page_checkout_content #billing_city_2_field {
+    width: 100%;
+    max-width: 100%;
+  }
+  .page_checkout_content #billing_city_2_field {
+    width: 36.5% !important;
+    max-width: 36.5% !important;
+  }
+  .page_checkout_content #billing_address_1_field {
+    width: 60% !important;
+    max-width: 60% !important;
+    margin-bottom: 24px !important;
+  }
+  .page_checkout_thanks h3 {
+    font-size: 40px;
+    line-height: 1.2;
+  }
+  .page_checkout_thanks h4 {
+    font-size: 17px;
+    line-height: 1.3;
+  }
+  .modal_thanks h3 {
+    font-size: 40px;
+    line-height: 1.2;
+  }
+  .main_promo_logo {
+    top: 32%;
+  }
+  .main_promo_wrapp .main_promo_content {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+  }
+  .main_promo_social {
+    width: 100%;
+    -webkit-box-pack: left;
+        -ms-flex-pack: left;
+            justify-content: left;
+    margin-top: 24px;
+  }
+  .restaurants_wrapp {
+    overflow-y: hidden;
+    padding-bottom: 10px;
+    overflow-x: auto;
+    padding-right: 50px;
+  }
+  .restaurants_wrapp .restaurants_item_wrapp {
+    min-width: 250px;
+    width: 250px;
+  }
+  .restaurants_item {
+    height: 320px;
+  }
+  .restaurants_item h3 {
+    font-size: 20px;
+    line-height: 24px;
+  }
+  .restaurants_item p.time {
+    font-size: 14px;
+    margin-bottom: 25px;
+  }
+  .restaurants_item p.adress {
+    font-size: 14px;
+  }
+  .restaurants_item a.phone {
+    font-size: 14px;
+  }
+  .restaurants_item a.read_restaurants_tours {
+    font-size: 16px;
+  }
+  .main_catalog h2 {
+    padding: 0;
+    font-size: 50px;
+  }
+  .restaurants_wrapp {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+    margin: 0 -12px;
+    padding: 0;
+  }
+  .restaurants_wrapp .restaurants_item_wrapp {
+    width: 50%;
+    max-width: 50%;
+    margin: 0;
+    padding: 0 12px;
+    margin-bottom: 24px;
+  }
+  .page_checkout_content .woocommerce-checkout-review-order-table {
+    top: 360px;
+  }
+}
+@media screen and (max-width: 640px) {
+  .booking_information_wrapp label {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-bottom: 24px;
+  }
+  .booking_information_wrapp label:nth-child(4), .booking_information_wrapp label:nth-child(5) {
+    width: 47% !important;
+    max-width: 47% !important;
+    margin: 0;
+  }
+  .main_promo_logo img {
+    max-width: 250px;
+  }
+}
+@media screen and (max-width: 590px) {
+  .f_info {
+    margin-bottom: 64px;
+  }
+  .f_info .f_logo {
+    margin-bottom: 10px;
+  }
+  .f_info .f_phone {
+    text-align: center;
+  }
+  .f_info .f_phone a {
+    font-size: 56px;
+    line-height: normal;
+  }
+  .f_contacts {
+    margin: 0;
+    margin-bottom: 36px;
+  }
+  .f_contacts .f_contacts_item {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    margin-bottom: 50px;
+  }
+  .f_contacts .f_contacts_item:nth-child(1) {
+    -webkit-box-ordinal-group: 3;
+        -ms-flex-order: 2;
+            order: 2;
+  }
+  .f_contacts .f_contacts_item:nth-child(2) {
+    -webkit-box-ordinal-group: 4;
+        -ms-flex-order: 3;
+            order: 3;
+  }
+  .f_contacts .f_contacts_item:nth-child(3) {
+    -webkit-box-ordinal-group: 5;
+        -ms-flex-order: 4;
+            order: 4;
+    margin-bottom: 0;
+  }
+  .f_contacts .f_contacts_item:nth-child(4) {
+    -webkit-box-ordinal-group: 2;
+        -ms-flex-order: 1;
+            order: 1;
+  }
+  .f_contacts .f_contacts_item button {
+    margin: 0 auto;
+    max-width: 310px;
+    width: 100%;
+    padding: 0;
+    padding-bottom: 2px;
+  }
+  .f_contacts .f_contacts_item p {
+    text-align: center;
+  }
+  .f_contacts .f_contacts_item a.phone {
+    margin: 0 auto;
+    margin-bottom: 8px;
+  }
+  .f_contacts .f_contacts_item a.email {
+    margin: 0 auto;
+  }
+  .page_error .main_btn {
+    max-width: 310px;
+    width: 100%;
+  }
+  .contacts_tabs_item .contacts_tabs_item_info .contacts_tabs_item_iframe {
+    height: 340px;
+  }
+  .zone_dilevery .zone_dilevery_wrapp {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+    -webkit-box-pack: left;
+        -ms-flex-pack: left;
+            justify-content: left;
+  }
+  .zone_dilevery .zone_dilevery_color {
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 21px;
+  }
+  .zone_dilevery .zone_dilevery_color:last-child {
+    margin-bottom: 0;
+  }
+  .zone_dilevery .desc {
+    font-size: 17px;
+    line-height: 25px;
+  }
+  .zone_dilevery .iframe {
+    height: 340px;
+  }
+  .zone_dilevery .iframe iframe {
+    height: 340px;
+  }
+  .zone_description img {
+    max-width: 100%;
+    width: auto;
+    height: auto;
+  }
+  .page_single .wp-block-quote p {
+    padding: 0;
+    font-size: 20px;
+    line-height: 25px;
+  }
+  .page_single .wp-block-quote .has-background {
+    padding: 16px;
+    font-size: 20px;
+    line-height: 30px;
+  }
+  .mini_cart {
+    width: 300px;
+    right: -60px;
+  }
+  .page_checkout_content .choice_restaurant_wrapp {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+  }
+  .page_checkout_content .choice_restaurant_wrapp .choice_restaurant {
+    max-width: 100%;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  .page_checkout_content .choice_restaurant_wrapp .choice_restaurant:last-child {
+    margin-bottom: 0;
+  }
+  .data_and_time_dilevery_wrapp .data_and_time_dilevery_cont .cart_inp_field {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+  }
+  .data_and_time_dilevery_wrapp .data_and_time_dilevery_cont .cart_inp_field label {
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+  .data_and_time_dilevery_wrapp .data_and_time_dilevery_cont .cart_inp_field label:last-child {
+    margin-bottom: 0;
+  }
+  .page_checkout_content #billing_dom_field, .page_checkout_content #billing_corpus_field, .page_checkout_content #billing_krartira_field, .page_checkout_content #billing_podezd_field, .page_checkout_content #billing_etaz_field {
+    width: 47% !important;
+    max-width: 47% !important;
+    margin-bottom: 24px !important;
+  }
+  .page_checkout_content #billing_etaz_field {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-bottom: 0 !important;
+  }
+  .modal_order_table h2 {
+    font-size: 40px;
+    max-width: 400px;
+  }
+  h3.choice_restaurant_tittle {
+    font-size: 16px;
+  }
+  .modal_review_thaks .modal-body {
+    min-height: 300px;
+  }
+  .modal_select_city h3 {
+    font-size: 40px;
+    line-height: 1.2;
+  }
+  .select_city_foots {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+  }
+  .select_city_foots .select_city_checks {
+    width: 100%;
+    margin-top: 24px;
+    -webkit-box-ordinal-group: 3;
+        -ms-flex-order: 2;
+            order: 2;
+  }
+  .add_select_city {
+    max-width: 310px;
+    width: 100;
+    -webkit-box-ordinal-group: 2;
+        -ms-flex-order: 1;
+            order: 1;
+  }
+  .modal_review h3 {
+    font-size: 40px;
+  }
+  .main_interior h2 {
+    font-size: 50px;
+  }
+  .main_restaurants h2 {
+    font-size: 50px;
+  }
+  .main_review h2 {
+    font-size: 50px;
+  }
+  .carousel_review {
+    margin-bottom: 30px;
+  }
+  .btn_add_review {
+    margin-right: 24px;
+  }
+  .catalog_souvenirs {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+  }
+  .catalog_souvenirs .product_item_wrapp {
+    width: 100%;
+    max-width: 100%;
+  }
+  .product_item h3 {
+    min-height: auto !important;
+  }
+  .catalog_product .product_item_wrapp {
+    width: 100%;
+    max-width: 100%;
+  }
+  .modal_select_city .select_city_wrapp .select_city_item button {
+    height: 100px;
+  }
+  .modal_select_city .select_city_wrapp .select_city_item button .city {
+    font-size: 20px;
+    line-height: 1.3;
+  }
+}
+@media screen and (max-width: 500px) {
+  .booking_information_wrapp label {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-bottom: 24px;
+  }
+  .booking_information_wrapp label:nth-child(4), .booking_information_wrapp label:nth-child(5) {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0;
+  }
+  .booking_information_wrapp label:nth-child(4) {
+    margin-bottom: 24px;
+  }
+  .modal_order_table h2 {
+    font-size: 30px;
+  }
+  .main_quote {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+  .main_quote .main_quote_content h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+  }
+  .main_quote .main_quote_content p {
+    font-size: 15px;
+    line-height: 1.3;
+  }
+  .restaurants_wrapp {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+    margin: 0 -12px;
+    padding: 0;
+  }
+  .restaurants_wrapp .restaurants_item_wrapp {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0 12px;
+    margin-bottom: 24px;
+  }
+  .restaurants_item {
+    height: 280px;
+    padding-top: 50px;
+  }
+}
+@media screen and (max-width: 480px) {
+  .h_nav .h_nav_call {
+    display: none;
+  }
+  .page_about_desc {
+    font-size: 25px;
+  }
+  .page_about_quote {
+    padding: 20px;
+  }
+  .page_about_quote h2 {
+    font-size: 30px;
+  }
+  .page_about_quote p {
+    font-size: 17px;
+    line-height: 25px;
+  }
+  .loop_article {
+    padding: 16px;
+  }
+  .page_checkout_content #billing_city_2_field {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  .page_checkout_content #billing_address_1_field {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-bottom: 24px !important;
+  }
+  .label_data_and_time_dilevery span {
+    margin-right: 0;
+  }
+  .label_data_and_time_dilevery p {
+    line-height: 1.2;
+  }
+  .quantity_cart_item input.qty {
+    min-width: 70px;
+  }
+  .page_checkout_content .woocommerce-checkout-review-order-table .woocommerce-shipping-methods label {
+    line-height: 1;
+  }
+  #payment.woocommerce-checkout-payment div.payment_methods .label_method_payments {
+    padding-left: 4px;
+    padding-right: 4px;
+    font-size: 13px;
+  }
+  .page_checkout_content {
+    padding: 16px;
+  }
+  .page_cart_content {
+    padding: 16px;
+  }
+  .modal .modal-body {
+    padding: 16px;
+  }
+  .modal .modal-body button.close {
+    top: 16px;
+    right: 16px;
+  }
+  .booking_order button {
+    max-width: 100%;
+    width: 100%;
+  }
+  .modal_thanks h3 {
+    font-size: 35px;
+    line-height: 1.2;
+    margin-top: 45px;
+  }
+  .modal_review .sub_tittle {
+    margin-bottom: 20px;
+    font-size: 16px;
+    line-height: 1.3;
+  }
+  .main_promo_nav {
+    margin: 0 auto;
+    max-width: 220px;
+    width: 100%;
+  }
+  .main_promo_select {
+    margin: 0 auto;
+    margin-bottom: 27px;
+  }
+  .main_promo_nav_btn {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+  }
+  .main_promo_nav_btn {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+  .main_promo_nav_btn a {
+    margin: 0;
+  }
+  .main_promo_nav_btn button {
+    margin: 0;
+    margin-top: 24px;
+    max-width: 216px;
+    width: 100%;
+    text-align: center;
+  }
+  .main_promo_logo {
+    top: 30%;
+  }
+  .main_promo_logo img {
+    max-width: 190px;
+  }
+  .main_promo_social {
+    width: 100%;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+  }
+  .informer_promo {
+    padding: 16px;
+  }
+  .informer_promo h3 {
+    font-size: 18px;
+  }
+  .informer_promo p {
+    font-size: 11px;
+  }
+  .informer_promo a {
+    font-size: 14px;
+    height: 35px;
+  }
+}
+@media screen and (max-width: 450px) {
+  #comment-form .comment_form_wrapp label {
+    width: 100%;
+    max-width: 100%;
+  }
+  .modal_review h3 {
+    font-size: 33px;
+  }
+  #comment-form #submit-comment {
+    max-width: 100%;
+    width: 100%;
+  }
+  .main_catalog h2 {
+    font-size: 40px;
+  }
+  .main_catalog {
+    padding-top: 120px;
+  }
+  .catalog_time {
+    top: -100px;
+  }
+  .modal_select_city h3 {
+    padding-right: 100px;
+  }
+}
+@media screen and (max-width: 374px) {
+  .page_single .container {
+    padding: 16px;
+  }
+  .page_information .page_information_content {
+    padding: 16px;
+  }
+  .page_information .page_information_content {
+    padding: 16px;
+  }
+  .contacts_tabs_item .contacts_tabs_item_info {
+    padding: 16px;
+  }
+  .contacts_tabs_item .contacts_tabs_item_info .contacts_tabs_item_content .phone {
+    font-size: 21px;
+  }
+  .contacts_tabs_item .contacts_tabs_item_info .contacts_tabs_item_content .email {
+    font-size: 14px;
+  }
+  .zone_dilevery .zone_dilevery_color .zone_text {
+    position: relative;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: block;
+    margin-top: -10px;
+    margin-bottom: 10px;
+    max-width: 100%;
+    text-align: left;
+  }
+  .modal_review h3 {
+    max-width: 240px;
+  }
+  .main_catalog {
+    padding-top: 120px;
+  }
+  .catalog_time {
+    top: -100px;
+  }
+  .main_catalog h2 {
+    font-size: 40px;
+  }
+  .main_interior h2 {
+    font-size: 45px;
+  }
+  .main_quote .main_quote_content h2 {
+    font-size: 20px;
+  }
+  .main_restaurants h2 {
+    font-size: 45px;
+  }
+  .main_souvenirs h2 {
+    font-size: 45px;
+  }
+  .main_review h2 {
+    font-size: 40px;
+  }
+  .btn_add_review {
+    margin-right: 15px;
+  }
+  .review_carousel_nav button {
+    margin-right: 15px;
+  }
+  .review_carousel_nav button:last-child {
+    margin-right: 0;
+  }
+  .review_item_wrapp {
+    width: 290px;
+    min-width: 290px;
+  }
+  .modal_select_city .select_city_wrapp {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+  }
+  .modal_select_city .select_city_wrapp .select_city_item {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+@media screen and (max-width: 360px) {
+  .f_info .f_phone a {
+    font-size: 53px;
+  }
+  #payment.woocommerce-checkout-payment div.payment_methods .label_method_payments {
+    font-size: 12px;
+  }
+  .page_cart_content .shop_table tr.cart_item {
+    padding-right: 38px;
+  }
+  .page_cart_content .shop_table tr.cart_item td.product-subtotal {
+    font-size: 17px;
+  }
+  .quantity_cart_item button {
+    width: 42px;
+    height: 42px;
+  }
+  .quantity_cart_item input.qty {
+    height: 42px;
+    min-width: 50px;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .modal_order_table h2 {
+    font-size: 27px;
+  }
+  .modal_thanks h3 {
+    font-size: 30px;
+    line-height: 1.2;
+    margin-top: 35px;
+  }
+}
+.modal-dialog {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media screen and (max-width: 1130px) {
+  .main_interior_container .main_interior_scroll {
+    height: 1300px;
+  }
+  .main_interior_container .main_interior_scroll img {
+    width: 100%;
+    height: auto;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(1) {
+    top: 0px;
+    right: 0;
+    max-width: 400px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(2) {
+    top: 300px;
+    left: 0;
+    max-width: 400px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(3) {
+    top: 650px;
+    right: 50px;
+    max-width: 400px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(4) {
+    top: 900px;
+    left: 30px;
+    max-width: 400px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(5) {
+    top: 1200px;
+    right: 34px;
+    max-width: 400px;
+  }
+}
+@media screen and (max-width: 991px) {
+  .main_interior_container .main_interior_scroll {
+    height: 1200px;
+  }
+  .main_interior_container .main_interior_scroll img {
+    width: 100%;
+    height: auto;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(1) {
+    top: 0px;
+    right: 0;
+    max-width: 300px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(2) {
+    top: 200px;
+    left: 0;
+    max-width: 300px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(3) {
+    top: 400px;
+    right: 50px;
+    max-width: 300px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(4) {
+    top: 600px;
+    left: 30px;
+    max-width: 300px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(5) {
+    top: 1000px;
+    right: 34px;
+    max-width: 300px;
+  }
+}
+@media screen and (max-width: 690px) {
+  .main_interior_container .main_interior_scroll {
+    height: 750px;
+  }
+  .main_interior_container .main_interior_scroll img {
+    width: 100%;
+    height: auto;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(1) {
+    top: 0px;
+    right: 0;
+    max-width: 250px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(2) {
+    top: 100px;
+    left: 0;
+    max-width: 250px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(3) {
+    top: 250px;
+    right: 50px;
+    max-width: 250px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(4) {
+    top: 450px;
+    left: 30px;
+    max-width: 250px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(5) {
+    top: 550px;
+    right: 34px;
+    max-width: 250px;
+  }
+}
+@media screen and (max-width: 589px) {
+  .main_interior_container .main_interior_scroll {
+    height: 800px;
+  }
+  .main_interior_container .main_interior_scroll img {
+    width: 100%;
+    height: auto;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(1) {
+    top: 0px;
+    right: 50px !important;
+    max-width: 220px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(2) {
+    top: 170px;
+    left: 50px !important;
+    max-width: 220px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(3) {
+    top: 350px;
+    right: 50px !important;
+    max-width: 220px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(4) {
+    top: 530px;
+    left: 50px !important;
+    max-width: 220px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(5) {
+    top: 710px;
+    right: 50px !important;
+    max-width: 220px;
+  }
+  .footer_bottom {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+  }
+  .footer_bottom .f_copyright {
+    -webkit-box-ordinal-group: 3;
+        -ms-flex-order: 2;
+            order: 2;
+  }
+  .footer_bottom .main_promo_social {
+    -webkit-box-ordinal-group: 2;
+        -ms-flex-order: 1;
+            order: 1;
+    width: 100%;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    margin: 0 !important;
+    margin-bottom: 35px !important;
+  }
+}
+@media screen and (max-width: 479px) {
+  .main_interior_container .main_interior_scroll {
+    height: 800px;
+  }
+  .main_interior_container .main_interior_scroll img {
+    width: 100%;
+    height: auto;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(1) {
+    top: 0px;
+    right: 0;
+    max-width: 220px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(2) {
+    top: 180px;
+    left: 0;
+    max-width: 220px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(3) {
+    top: 360px;
+    right: 10px;
+    max-width: 220px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(4) {
+    top: 540px;
+    left: 10px;
+    max-width: 220px;
+  }
+  .main_interior_container .main_interior_scroll img:nth-child(5) {
+    top: 710px;
+    right: 34px;
+    max-width: 220px;
+  }
+}
+@media screen and (max-width: 420px) {
+  .modal_order_table h2 {
+    max-width: 350px;
+  }
+}
+@media screen and (max-width: 590px) {
+  .informer_promo {
+    right: 0;
+    left: 0;
+    margin: 0 auto;
+  }
+  .modal_order_table h2 {
+    max-width: 100% !important;
+    padding-right: 40px;
+  }
+  .catalog_time {
+    left: 0;
+    margin: 0 auto;
+  }
+}
+@media screen and (max-width: 550px) {
+  .main_quote .main_quote_content h2 {
+    font-size: 21px;
+  }
+}
+@media screen and (max-width: 505px) {
+  .select_city_wrapp {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    margin: 0;
+  }
+  .select_city_wrapp .select_city_item {
+    margin: 0;
+    margin-bottom: 12px;
+    min-width: auto;
+    width: 100%;
+    max-width: 100%;
+  }
+  .form_order_table .choice_restaurant_wrapp {
+    -ms-flex-flow: wrap;
+        flex-flow: wrap;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+  }
+  .form_order_table .choice_restaurant_wrapp .choice_restaurant {
+    margin: 0;
+    margin-bottom: 12px;
+    min-width: auto;
+    width: 100%;
+    max-width: 100%;
+  }
+}
+@media screen and (max-width: 440px) {
+  .main_quote .main_quote_content p {
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+@media screen and (min-width: 992px) {
+  .zone_dilevery .zone_dilevery_color p br {
+    display: none;
+  }
+}
+@media screen and (max-width: 991px) {
+  .zone_dilevery .zone_dilevery_color .zone_text {
+    max-width: 150px;
+    line-height: 1.2;
+  }
+  #comment-form .comment_form_wrapp label {
+    width: 100%;
+    max-width: 100%;
+  }
+}

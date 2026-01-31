@@ -1,0 +1,1225 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WAD\n"
+"POT-Creation-Date: 2020-06-25 17:32+0100\n"
+"PO-Revision-Date: 2020-06-25 17:40+0100\n"
+"Last-Translator: \n"
+"Language-Team: ORION <support@orionorigin.com>\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 1.8.12\n"
+"X-Poedit-KeywordsList: _;gettext;gettext_noop;__;_e\n"
+"X-Poedit-Basepath: .\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Poedit-SearchPath-0: ..\n"
+
+#: ../admin/class-wad-admin.php:97
+msgid ""
+"This purchase code has been used on another website. If you want to use it "
+"anyway, please go to the your account page on https://discountsuiteforwp.com/"
+"my-account to cancel your previous activation."
+msgstr ""
+
+#: ../admin/class-wad-admin.php:137
+msgid "Products Lists"
+msgstr "Listes de produits"
+
+#: ../admin/class-wad-admin.php:138
+msgid "Settings"
+msgstr "Préférences"
+
+#: ../admin/class-wad-admin.php:139
+msgid "Get Started"
+msgstr ""
+
+#: ../admin/class-wad-admin.php:140
+msgid "User Manual"
+msgstr "Manuel utilisateur"
+
+#: ../admin/class-wad-admin.php:141
+msgid "Submit a ticket"
+msgstr ""
+
+#: ../admin/class-wad-admin.php:174
+msgid "Woocommerce All Discounts Settings"
+msgstr "Préférences"
+
+#: ../admin/class-wad-admin.php:185
+msgid "Mailchimp API KEY"
+msgstr "Clé API Mailchimp"
+
+#: ../admin/class-wad-admin.php:188
+msgid ""
+"Used when a MailChimp based discount need to be set. <a href=\"http://kb."
+"mailchimp.com/accounts/management/about-api-keys\" target=\"blank\">How to "
+"find my API Key?</a>"
+msgstr ""
+"Utilisée lorsqu’une réduction basée sur Mailchimp est définie. <a href="
+"\"http://kb.mailchimp.com/accounts/management/about-api-keys\" target=\"blank"
+"\">Où trouver ma clé d’API?</a>"
+
+#: ../admin/class-wad-admin.php:192
+msgid "SendinBlue API KEY"
+msgstr "Clé API SendinBlue"
+
+#: ../admin/class-wad-admin.php:195
+msgid ""
+"Used when a SendinBlue based discount need to be set.<a href=\"https://my."
+"sendinblue.com/advanced/apikey\" target=\"blank\">How to find my API Key?</a>"
+msgstr ""
+"Utilisée lorsqu’une réduction basée sur SendinBlue est définie.<a href="
+"\"https://my.sendinblue.com/advanced/apikey\" target=\"blank\">Où trouver ma "
+"clé d’API?</a>"
+
+#: ../admin/class-wad-admin.php:200
+msgid "Licence key"
+msgstr ""
+
+#: ../admin/class-wad-admin.php:208
+msgid "Include shipping in taxes"
+msgstr ""
+
+#: ../admin/class-wad-admin.php:212
+msgid "Wether or not to consider shipping as part of taxes"
+msgstr ""
+
+#: ../admin/class-wad-admin.php:217
+msgid "Disable coupons"
+msgstr "Désactiver les coupons"
+
+#: ../admin/class-wad-admin.php:221
+msgid ""
+"whether or not to disable the coupons usage when a cart discount is active."
+msgstr ""
+"Permet de désactiver l’utilisation des coupons lorsqu’une réduction sur le "
+"sous total du panier est active."
+
+#: ../admin/class-wad-admin.php:225
+msgid "Display cart discounts individually"
+msgstr "Afficher les réductions sur le panier individuellement"
+
+#: ../admin/class-wad-admin.php:229
+msgid ""
+"whether or not to display each cart discount individually on cart pages."
+msgstr "Permet d’afficher les réductions sur le panier de façon individuelle"
+
+#: ../admin/class-wad-admin.php:233
+msgid "Display each discounted product original price crossed on the cart page"
+msgstr ""
+
+#: ../admin/class-wad-admin.php:237
+msgid ""
+"whether or not to display each discounted product original price crossed on "
+"the cart page"
+msgstr ""
+
+#: ../admin/class-wad-admin.php:241
+msgid "Display the total products discounts"
+msgstr ""
+
+#: ../admin/class-wad-admin.php:245
+msgid ""
+"whether or not to display total discounts on products below the cart "
+"subtotal."
+msgstr ""
+
+#: ../admin/class-wad-admin.php:249
+msgid "Automatically add free gifts to the cart"
+msgstr ""
+
+#: ../admin/class-wad-admin.php:253
+msgid ""
+"Wether or not to automatically add the free gift to the cart if there is "
+"only one product in the gifts list."
+msgstr ""
+
+#: ../admin/class-wad-admin.php:257
+msgid "Completed Orders Statuses"
+msgstr "Statuts des commandes terminées"
+
+#: ../admin/class-wad-admin.php:261
+msgid ""
+"List of order statuses considered as completed (used when manipulating "
+"previous orders in the discounts conditions)."
+msgstr ""
+"Liste des statuts des commandes considérées comme terminées (utile par "
+"exemple lorsqu’une réduction contient des conditions faisant appel aux "
+"commandes passées)."
+
+#: ../admin/class-wad-admin.php:293
+msgid "Save"
+msgstr "Enregistrer"
+
+#: ../admin/class-wad-admin.php:313
+msgid "Getting Started"
+msgstr "Démarrer"
+
+#: ../admin/class-wad-admin.php:318
+msgid "HOW TO CREATE A PRODUCTS LIST?"
+msgstr ""
+
+#: ../admin/class-wad-admin.php:319
+msgid ""
+"A product list is a subset of your shop's products that you can target in "
+"the discount conditions or the products on which they apply while setting up "
+"a dynamic..."
+msgstr ""
+
+#: ../admin/class-wad-admin.php:320 ../admin/class-wad-admin.php:326
+#: ../admin/class-wad-admin.php:332 ../admin/class-wad-admin.php:338
+#: ../admin/class-wad-admin.php:344 ../admin/class-wad-admin.php:350
+#: ../admin/class-wad-admin.php:356
+msgid "Learn More"
+msgstr ""
+
+#: ../admin/class-wad-admin.php:324
+msgid ""
+"HOW TO CREATE A WOOCOMMERCE DISCOUNT BASED ON THE CUSTOMER EMAIL DOMAIN?"
+msgstr ""
+
+#: ../admin/class-wad-admin.php:325
+msgid ""
+"Email addresses from a company are grouped under the same email domain and "
+"can be easily used to target a group of customers for multiple purposes."
+msgstr ""
+
+#: ../admin/class-wad-admin.php:330
+msgid "HOW TO CREATE A WOOCOMMERCE DISCOUNT ON A PRODUCT VARIATION?"
+msgstr ""
+
+#: ../admin/class-wad-admin.php:331
+msgid ""
+"Variable products are a product type in WooCommerce that lets you offer a "
+"set of variations on a product, with control over prices, stock, image and "
+"more for ..."
+msgstr ""
+
+#: ../admin/class-wad-admin.php:336
+msgid "HOW TO CREATE A WOOCOMMERCE DISCOUNT PER PAYMENT METHOD?"
+msgstr ""
+
+#: ../admin/class-wad-admin.php:337
+msgid ""
+"A payment gateway is a service that allows a customer to pay for his order "
+"using credit cards or direct payments methods. While there are hundreds of "
+"payment methods..."
+msgstr ""
+
+#: ../admin/class-wad-admin.php:342
+msgid ""
+"HOW TO CREATE A WOOCOMMERCE DISCOUNT ON THE FIRST ORDER OR THE NTH ORDER?"
+msgstr ""
+
+#: ../admin/class-wad-admin.php:343
+msgid ""
+"A discount on the first order is the most effective way to convert a first "
+"time visitor into a paying customer. That conversion is the first and "
+"hardest step into..."
+msgstr ""
+
+#: ../admin/class-wad-admin.php:348
+msgid "HOW TO CREATE A WOOCOMMERCE BULK DISCOUNT PER CUSTOMER ROLE OR GROUP?"
+msgstr ""
+
+#: ../admin/class-wad-admin.php:349
+msgid ""
+"Bulk discounts per customer are particularly useful if you have different "
+"types of customers or different pricing strategies to apply."
+msgstr ""
+
+#: ../admin/class-wad-admin.php:354
+msgid "HOW TO CREATE A WOOCOMMERCE BULK DISCOUNT PER PRODUCT CATEGORY?"
+msgstr ""
+
+#: ../admin/class-wad-admin.php:355
+msgid ""
+"Bulk discounts are one of the most popular deals mainly used to increase the "
+"average order size on online stores. Despite WooCommerce being one of the "
+"most..."
+msgstr ""
+
+#: ../admin/class-wad-admin.php:431
+msgid ""
+"No licence key found in the settings. Please click <a href='edit.php?"
+"post_type=o-discount&page=wad-manage-settings'>here</a> to define one."
+msgstr ""
+
+#: ../admin/class-wad-admin.php:441
+msgid ""
+"You have not activated your license yet. Please activate it in order to get "
+"the plugin working."
+msgstr ""
+
+#: ../admin/class-wad-admin.php:442
+msgid "Activate"
+msgstr ""
+
+#: ../includes/class-wad-discount.php:64 ../includes/class-wad-discount.php:65
+#: ../includes/class-wad-discount.php:983
+msgid "Discount"
+msgstr "Réduction"
+
+#: ../includes/class-wad-discount.php:66 ../includes/class-wad-discount.php:67
+#: ../includes/class-wad-discount.php:69
+msgid "New discount"
+msgstr "Nouvelle réduction"
+
+#: ../includes/class-wad-discount.php:68
+msgid "Edit discount"
+msgstr "Modifier réduction"
+
+#: ../includes/class-wad-discount.php:70
+msgid "View discount"
+msgstr "Voir réduction"
+
+#: ../includes/class-wad-discount.php:72
+msgid "No discount found"
+msgstr "Aucune réduction trouvée"
+
+#: ../includes/class-wad-discount.php:73
+msgid "No discount in the trash"
+msgstr "Aucune réduction dans la corbeille"
+
+#: ../includes/class-wad-discount.php:74
+msgid "Discounts"
+msgstr "Réductions"
+
+#: ../includes/class-wad-discount.php:107
+msgid "Discount settings"
+msgstr "Réglages de la réduction"
+
+#: ../includes/class-wad-discount.php:139
+msgid "Start date"
+msgstr "Date de début"
+
+#: ../includes/class-wad-discount.php:144
+msgid ""
+"Date from which the discount is applied. Not mandatory. </br></br>Local "
+"time: "
+msgstr ""
+
+#: ../includes/class-wad-discount.php:149
+msgid "End date"
+msgstr "Date de fin"
+
+#: ../includes/class-wad-discount.php:154
+msgid "Date when the discount ends.  Not mandatory. </br></br>Local time: "
+msgstr ""
+
+#: ../includes/class-wad-discount.php:171
+msgid "days"
+msgstr "jours"
+
+#: ../includes/class-wad-discount.php:172
+msgid "months"
+msgstr "mois"
+
+#: ../includes/class-wad-discount.php:173
+msgid "years"
+msgstr "années"
+
+#: ../includes/class-wad-discount.php:177
+msgid "Repeat every"
+msgstr "Répéter chaque"
+
+#: ../includes/class-wad-discount.php:179
+msgid "Interval to repeat the discount. Leave empty to disable that feature."
+msgstr ""
+"Intervalle de répétition de la réduction. Laissez vide pour désactiver la "
+"fonctionnalité."
+
+#: ../includes/class-wad-discount.php:183
+msgid "Users Limit"
+msgstr "Limite d’utilisateurs"
+
+#: ../includes/class-wad-discount.php:185
+msgid ""
+"Autorized number of customers that can use the discount (leave empty to "
+"disable that feature)."
+msgstr ""
+"Nombre de clients autorisés à bénéficier de cette réduction (laissez vide "
+"pour désactiver la fonctionnalité)."
+
+#: ../includes/class-wad-discount.php:190
+#: ../includes/class-wad-discount.php:1745
+msgid "Action"
+msgstr "Action"
+
+#: ../includes/class-wad-discount.php:194
+msgid "Type of discount to apply."
+msgstr "Type de réduction à appliquer."
+
+#: ../includes/class-wad-discount.php:202
+msgid "Gifts List"
+msgstr "List des cadeaux"
+
+#: ../includes/class-wad-discount.php:206
+msgid "List of products the customer can choose his gift from"
+msgstr ""
+"Liste des produits à partir de laquelle le client peut choisir son cadeau"
+
+#: ../includes/class-wad-discount.php:211
+msgid "Gifts Limit"
+msgstr "Nombre maximum de cadeaux"
+
+#: ../includes/class-wad-discount.php:215
+msgid ""
+"Maximum number of products the customer can select within the gifts list"
+msgstr ""
+"Nombre maximal de produits que le client peut sélectionner parmi la liste "
+"des cadeaux"
+
+#: ../includes/class-wad-discount.php:222
+msgid "Products list"
+msgstr "Liste de produits"
+
+#: ../includes/class-wad-discount.php:227
+msgid "List of products the selected action applies on"
+msgstr "Liste de produits sur laquelle l’action sélectionnée s’exécute"
+
+#: ../includes/class-wad-discount.php:233
+msgid "NB. Cheapest products"
+msgstr "Nombre de produits les moins chers"
+
+#: ../includes/class-wad-discount.php:237
+msgid ""
+"How many products should be considered when applying the discounts on the "
+"cheapest products?"
+msgstr ""
+"Combien de produits devraient être considérés lors de l’application des "
+"réductions sur les produits les moins chers?"
+
+#: ../includes/class-wad-discount.php:242
+msgid "Shipping methods"
+msgstr "Méthodes de livraison"
+
+#: ../includes/class-wad-discount.php:244
+msgid "Shipping methods on which the selected action applies on"
+msgstr "Méthodes de livraisons sur lesquelles s’applique l’action sélectionnée"
+
+#: ../includes/class-wad-discount.php:250
+msgid "Disable on products and shop pages"
+msgstr "Désactiver sur les pages produits et catégories"
+
+#: ../includes/class-wad-discount.php:255
+msgid ""
+"Disables the display of discounted prices on all pages except cart and "
+"checkout"
+msgstr ""
+"Désactive l’affichage des prix réduits sur toutes les pages à l’exception du "
+"panier et paiement"
+
+#: ../includes/class-wad-discount.php:264
+msgid "Percentage / Fixed amount"
+msgstr "Pourcentage / Montant fixe"
+
+#: ../includes/class-wad-discount.php:270
+msgid "Percentage or fixed amount to apply."
+msgstr "Pourcentage ou montant fixe à appliquer"
+
+#: ../includes/class-wad-discount.php:276
+msgid "Evaluate per product"
+msgstr "Evaluer par produit"
+
+#: ../includes/class-wad-discount.php:280
+msgid "Run the calculations of each product in the list independantly."
+msgstr ""
+"Permet de faire les calculs produit par produit et non pour tous les "
+"produits ensemble"
+
+#: ../includes/class-wad-discount.php:286
+msgid "Cumulable ?"
+msgstr "Cumulable ?"
+
+#: ../includes/class-wad-discount.php:290
+msgid ""
+"whether or not the discount can be applied if the condition is fullfilled "
+"more than once."
+msgstr ""
+"La réduction doit elle être appliquée plusieurs fois si la condition est "
+"valide plus d’une fois?"
+
+#: ../includes/class-wad-discount.php:298
+msgid "Taxable ?"
+msgstr ""
+
+#: ../includes/class-wad-discount.php:303
+msgid "whether or not the discount should be taxable."
+msgstr ""
+
+#: ../includes/class-wad-discount.php:305
+msgid "Yes"
+msgstr ""
+
+#: ../includes/class-wad-discount.php:306
+msgid "No"
+msgstr ""
+
+#: ../includes/class-wad-discount.php:307
+msgid "Default"
+msgstr ""
+
+#: ../includes/class-wad-discount.php:312
+msgid "Rules groups relationship"
+msgstr "Relation entre les groupes de règles"
+
+#: ../includes/class-wad-discount.php:315
+msgid ""
+"AND: All groups rules must be verified to have the discount action applied."
+msgstr ""
+"ET: Toutes les règles doivent être vérifiées avant que la réduction ne soit "
+"appliquée."
+
+#: ../includes/class-wad-discount.php:315
+msgid ""
+"OR: AT least one group rules must be verified to have the discount action "
+"applied."
+msgstr ""
+"OU: Au moins une des règles doit être vérifiée avant que la réduction ne "
+"soit appliquée."
+
+#: ../includes/class-wad-discount.php:324
+msgid "Rules"
+msgstr "Règles"
+
+#: ../includes/class-wad-discount.php:325
+msgid ""
+"Allows you to define which rules should be checked in order to apply the "
+"discount. Not mandatory."
+msgstr ""
+"Permet de définir quelles règles doivent être vérifiées afin d’appliquer la "
+"réduction. Optionnel."
+
+#: ../includes/class-wad-discount.php:414
+msgid "and"
+msgstr "et"
+
+#: ../includes/class-wad-discount.php:456
+msgid "multiple sepated by ,"
+msgstr "plusieurs valeurs séparées par ,"
+
+#: ../includes/class-wad-discount.php:516
+msgid "IN"
+msgstr "est parmi"
+
+#: ../includes/class-wad-discount.php:517
+msgid "NOT IN"
+msgstr "n’est pas parmi"
+
+#: ../includes/class-wad-discount.php:523
+msgid "is less than"
+msgstr "est inférieur à"
+
+#: ../includes/class-wad-discount.php:524
+msgid "is less or equal to"
+msgstr "est inférieur ou égal à"
+
+#: ../includes/class-wad-discount.php:525
+msgid "equals"
+msgstr "est égal à"
+
+#: ../includes/class-wad-discount.php:526
+msgid "is more than"
+msgstr "est supérieur à"
+
+#: ../includes/class-wad-discount.php:527
+msgid "is more or equal to"
+msgstr "est supérieur ou égal à"
+
+#: ../includes/class-wad-discount.php:528
+msgid "is a multiple of"
+msgstr "est multiple de"
+
+#: ../includes/class-wad-discount.php:620
+msgid "Add rules group"
+msgstr "Ajouter un groupe de règles"
+
+#: ../includes/class-wad-discount.php:772
+msgid "Reductions on cart"
+msgstr "Réductions dans le panier"
+
+#: ../includes/class-wad-discount.php:964
+msgid "Total products discounts"
+msgstr "Total des réductions sur produits"
+
+#: ../includes/class-wad-discount.php:965
+msgid "Total Discounts"
+msgstr "Total des réductions"
+
+#: ../includes/class-wad-discount.php:983
+msgid "Rule "
+msgstr "Règle"
+
+#: ../includes/class-wad-discount.php:983
+msgid " requires at least one parameter selected in the values"
+msgstr "requiert au moins un paramètres sélectionné dans la liste des valeurs"
+
+#: ../includes/class-wad-discount.php:1334
+msgid "If Customer role"
+msgstr "Si le rôle du client"
+
+#: ../includes/class-wad-discount.php:1335
+msgid "If Customer email domain name"
+msgstr "Si le nom de domaine de l’email du client"
+
+#: ../includes/class-wad-discount.php:1336
+msgid "If Customer"
+msgstr "Si le client"
+
+#: ../includes/class-wad-discount.php:1337
+msgid "If Previous orders count"
+msgstr "Si le nombre de commandes précédentes"
+
+#: ../includes/class-wad-discount.php:1338
+msgid "If Total spent in shop"
+msgstr "If le total dépensé dans la boutique"
+
+#: ../includes/class-wad-discount.php:1339
+msgid "If Previously ordered products count"
+msgstr "Si le nombre de produits précédemment achetés"
+
+#: ../includes/class-wad-discount.php:1340
+msgid "If Previously ordered products"
+msgstr "Si les produits précédemment achetés"
+
+#: ../includes/class-wad-discount.php:1341
+msgid "If Order subtotal"
+msgstr "Si le total de la commande"
+
+#: ../includes/class-wad-discount.php:1342
+msgid "If Order subtotal (inc. taxes)"
+msgstr "Si le total de la commande (inc. taxes)"
+
+#: ../includes/class-wad-discount.php:1343
+msgid "If Order items count"
+msgstr "If le nombre de produits dans le panier"
+
+#: ../includes/class-wad-discount.php:1344
+msgid "If Different Order items count"
+msgstr "Si nombre de produits différents commandés"
+
+#: ../includes/class-wad-discount.php:1345
+msgid "If Order products"
+msgstr "Si les produits commandés"
+
+#: ../includes/class-wad-discount.php:1346
+msgid "If Customer reviewed any product"
+msgstr "Si le client a noté n’importe quel produit"
+
+#: ../includes/class-wad-discount.php:1348
+msgid "If Payment gateway"
+msgstr "Si la méthode de paiement"
+
+#: ../includes/class-wad-discount.php:1349
+msgid "If Customer billing country"
+msgstr "Si le pays de facturation du client"
+
+#: ../includes/class-wad-discount.php:1350
+msgid "If Billing state"
+msgstr "Si adresse de facturation"
+
+#: ../includes/class-wad-discount.php:1351
+msgid "If Shipping country"
+msgstr "Si adresse de livraison"
+
+#: ../includes/class-wad-discount.php:1352
+msgid "If Shipping state"
+msgstr "Si région de livraison"
+
+#: ../includes/class-wad-discount.php:1353
+msgid "If Shipping method"
+msgstr "Si la méthode de livraison"
+
+#: ../includes/class-wad-discount.php:1354
+msgid "If Customer subscribed to Mailchimp list"
+msgstr "Si client abonné à une liste MailChimp"
+
+#: ../includes/class-wad-discount.php:1355
+msgid "If Customer subscribed to a Sendinblue list"
+msgstr "Si client abonné à une liste SendinBlue"
+
+#: ../includes/class-wad-discount.php:1356
+msgid "If Customer subscribed to a NewsletterPlugin list"
+msgstr "Si client abonné à une liste NewsletterPlugin"
+
+#: ../includes/class-wad-discount.php:1357
+msgid "If Customer is following an affiliation link"
+msgstr "Si client suit un lien d’affiliation"
+
+#: ../includes/class-wad-discount.php:1358
+msgid "If Customer belongs to specified groups"
+msgstr "Si client appartient au groupe spécifié"
+
+#: ../includes/class-wad-discount.php:1359
+msgid "If shop currency"
+msgstr "Si la monnaie de la boutique"
+
+#: ../includes/class-wad-discount.php:1365
+#: ../includes/class-wad-discount.php:2002
+msgid "Percentage off product price"
+msgstr "Pourcentage du prix produit"
+
+#: ../includes/class-wad-discount.php:1366
+#: ../includes/class-wad-discount.php:2003
+msgid "Fixed amount off product price"
+msgstr "Montant fixe du prix produit"
+
+#: ../includes/class-wad-discount.php:1367
+#: ../includes/class-wad-discount.php:2004
+msgid "Fixed product price"
+msgstr "Prix produit"
+
+#: ../includes/class-wad-discount.php:1368
+msgid "Percentage off cheapest product price in cart"
+msgstr ""
+
+#: ../includes/class-wad-discount.php:1369
+msgid "Fixed amount off cheapest product price in cart"
+msgstr ""
+
+#: ../includes/class-wad-discount.php:1370
+msgid "Percentage off product with lowest subtotal in cart"
+msgstr ""
+
+#: ../includes/class-wad-discount.php:1371
+msgid "Fixed amount off product with lowest subtotal in cart"
+msgstr ""
+
+#: ../includes/class-wad-discount.php:1372
+msgid "Percentage off order subtotal"
+msgstr "Pourcentage du total du panier"
+
+#: ../includes/class-wad-discount.php:1373
+msgid "Percentage off order subtotal (inc. taxes)"
+msgstr "Pourcentage du total du panier (inc. taxes)"
+
+#: ../includes/class-wad-discount.php:1374
+msgid "Fixed amount off order subtotal"
+msgstr "Montant fixe du total du panier"
+
+#: ../includes/class-wad-discount.php:1375
+msgid "Fixed amount off order subtotal (inc. taxes)"
+msgstr "Montant fixe du total du panier (inc. taxes)"
+
+#: ../includes/class-wad-discount.php:1376
+msgid "Percentage off shipping fees"
+msgstr ""
+
+#: ../includes/class-wad-discount.php:1377
+msgid "Fixed amount off shipping fees"
+msgstr ""
+
+#: ../includes/class-wad-discount.php:1378
+msgid "Fixed shipping fees"
+msgstr ""
+
+#: ../includes/class-wad-discount.php:1379
+#: ../includes/class-wad-discount.php:1887
+msgid "Free gift"
+msgstr "Cadeau"
+
+#: ../includes/class-wad-discount.php:1738
+msgid "You earned a free gift!"
+msgstr "Vous avez obtenu un cadeau!"
+
+#: ../includes/class-wad-discount.php:1744
+msgid "Product"
+msgstr "Produit"
+
+#: ../includes/class-wad-discount.php:1775
+msgid "Add to cart"
+msgstr "Ajouter au panier"
+
+#: ../includes/class-wad-discount.php:1889
+msgid " offered"
+msgstr "offert"
+
+#: ../includes/class-wad-discount.php:1914
+msgid "Start Date"
+msgstr "Date de début"
+
+#: ../includes/class-wad-discount.php:1915
+msgid "End Date"
+msgstr "Date de fin"
+
+#: ../includes/class-wad-discount.php:1916
+msgid "Active"
+msgstr "Actif"
+
+#: ../includes/class-wad-discount.php:1968
+#: ../includes/class-wad-discount.php:1977
+msgid "Quantity Based Pricing"
+msgstr "Prix basé sur la quantité"
+
+#: ../includes/class-wad-discount.php:1989
+msgid "Enabled"
+msgstr "Activé"
+
+#: ../includes/class-wad-discount.php:1993
+msgid "Enable/Disable this feature"
+msgstr "Active/Désactive cette fonctionnalité"
+
+#: ../includes/class-wad-discount.php:1998
+msgid "Discount type"
+msgstr "Type de réduction"
+
+#: ../includes/class-wad-discount.php:2005
+msgid "Give N for free"
+msgstr "Don de N unités gratuites"
+
+#: ../includes/class-wad-discount.php:2008
+msgid "Apply a percentage or a fixed amount discount"
+msgstr "Applique un pourcentage ou une réduction fixe"
+
+#: ../includes/class-wad-discount.php:2012
+msgid "Rules type"
+msgstr "Type de règles"
+
+#: ../includes/class-wad-discount.php:2016
+msgid "Intervals"
+msgstr "Intervalles"
+
+#: ../includes/class-wad-discount.php:2017
+msgid "Steps"
+msgstr "Toutes les X unités"
+
+#: ../includes/class-wad-discount.php:2020
+msgid ""
+"If Intervals, the intervals rules will be used.<br>If Steps, the steps rules "
+"will be used."
+msgstr " "
+
+#: ../includes/class-wad-discount.php:2024
+#: ../includes/class-wad-discount.php:2198
+msgid "Min"
+msgstr "Min"
+
+#: ../includes/class-wad-discount.php:2031
+#: ../includes/class-wad-discount.php:2199
+msgid "Max"
+msgstr "Max"
+
+#: ../includes/class-wad-discount.php:2038
+msgid "Discount / Nb. Free"
+msgstr "Réduction / Nb cadeaux"
+
+#: ../includes/class-wad-discount.php:2046
+msgid "Intervals rules"
+msgstr "Règles d’intervalles"
+
+#: ../includes/class-wad-discount.php:2047
+msgid ""
+"If quantity ordered between Min and Max, then the discount specified will be "
+"applied. <br>Leave Min or Max empty for any value (joker)."
+msgstr ""
+"Si la quantité commandée est comprises entre Min et Max, alors la réduction "
+"spécifiée sera appliquée. <br>Laissez Min ou Max pour n’importe quelle "
+"valeur (joker)."
+
+#: ../includes/class-wad-discount.php:2055
+msgid "Every X items"
+msgstr "Toutes les X unités"
+
+#: ../includes/class-wad-discount.php:2062
+msgid "Steps Rules"
+msgstr ""
+
+#: ../includes/class-wad-discount.php:2063
+msgid ""
+"If quantity ordered is a multiple of the step, then the discount specified "
+"will be applied."
+msgstr ""
+"Si la quantité commandée est un multiple du pas, alors la réduction "
+"spécifiée sera appliquée."
+
+#: ../includes/class-wad-discount.php:2071
+msgid "Tiered pricing"
+msgstr ""
+
+#: ../includes/class-wad-discount.php:2075
+msgid ""
+"Can the discounts be accumulated across defined intervals or steps? <br/"
+"><strong style=\"color:red;\">Note</strong> : Enabling this will disable the "
+"pricing table on the product page. </span>"
+msgstr ""
+
+#: ../includes/class-wad-discount.php:2119
+msgid "Quantity based pricing table"
+msgstr "Grille tarifaire"
+
+#: ../includes/class-wad-discount.php:2163
+msgid "Every multiple of"
+msgstr "Chaque multiple de"
+
+#: ../includes/class-wad-discount.php:2164
+#: ../includes/class-wad-discount.php:2200
+msgid "Unit Price"
+msgstr "Prix unitaire"
+
+#: ../includes/class-wad-discount.php:2223
+msgid "And more."
+msgstr ""
+
+#: ../includes/class-wad-products-list.php:37
+#: ../includes/class-wad-products-list.php:38
+msgid "List"
+msgstr "Liste de produits"
+
+#: ../includes/class-wad-products-list.php:39
+#: ../includes/class-wad-products-list.php:40
+#: ../includes/class-wad-products-list.php:42
+msgid "New list"
+msgstr "Nouvelle liste"
+
+#: ../includes/class-wad-products-list.php:41
+msgid "Edit list"
+msgstr "Modifier liste"
+
+#: ../includes/class-wad-products-list.php:43
+msgid "View list"
+msgstr "Voir liste"
+
+#: ../includes/class-wad-products-list.php:45
+msgid "No list found"
+msgstr "Aucune liste trouvée"
+
+#: ../includes/class-wad-products-list.php:46
+msgid "No list in the trash"
+msgstr "Aucune liste dans la corbeille"
+
+#: ../includes/class-wad-products-list.php:47
+msgid "Lists"
+msgstr "Listes de produits"
+
+#: ../includes/class-wad-products-list.php:80
+msgid "List settings"
+msgstr "Paramètres de la liste"
+
+#: ../includes/class-wad-products-list.php:99
+msgid "Extraction type"
+msgstr "Type d’extraction"
+
+#: ../includes/class-wad-products-list.php:104
+msgid ""
+"How would you like to specify which products you want to include in the list?"
+msgstr ""
+"Comment souhaiteriez vous spécifier les produits à inclure dans la liste?"
+
+#: ../includes/class-wad-products-list.php:123
+msgid "Products IDs"
+msgstr "IDs des produits"
+
+#: ../includes/class-wad-products-list.php:124
+msgid "Values separated by commas"
+msgstr "Valeurs séparées par des virgules"
+
+#: ../includes/class-wad-products-list.php:133
+msgid "Author"
+msgstr "Auteur"
+
+#: ../includes/class-wad-products-list.php:134
+msgid "Retrieves only the elements created by the specified authors"
+msgstr "Retourne uniquement les éléments créés par les auteurs sélectionnés"
+
+#: ../includes/class-wad-products-list.php:144
+msgid "Exclude"
+msgstr "Exclure"
+
+#: ../includes/class-wad-products-list.php:145
+msgid ""
+"Excludes the following elements IDs from the results (values separated by "
+"commas)"
+msgstr ""
+"Exclut les éléments ayant les ID suivants de la liste des résultats (valeurs "
+"séparées par des virgules)"
+
+#: ../includes/class-wad-products-list.php:154
+msgid "Metas relationship"
+msgstr "Relation entre les métis"
+
+#: ../includes/class-wad-products-list.php:167
+msgid "Key"
+msgstr "Clé"
+
+#: ../includes/class-wad-products-list.php:174
+#: ../includes/class-wad-products-list.php:262
+msgid "Operator"
+msgstr "Opérateur"
+
+#: ../includes/class-wad-products-list.php:175
+msgid ""
+"If the operator  is 'IN', 'NOT IN', 'BETWEEN', or 'NOT BETWEEN', make sure "
+"the different values are separated by a comma"
+msgstr ""
+"If l’opérateur est IN', 'NOT IN', 'BETWEEN', or 'NOT BETWEEN', assurez vous "
+"que les différentes valeurs soient séparées par des virgules"
+
+#: ../includes/class-wad-products-list.php:199
+#: ../includes/class-wad-products-list.php:273
+msgid "Value"
+msgstr "Valeur"
+
+#: ../includes/class-wad-products-list.php:206
+msgid "Type"
+msgstr "Type"
+
+#: ../includes/class-wad-products-list.php:231
+msgid "Metas"
+msgstr "Métas"
+
+#: ../includes/class-wad-products-list.php:232
+msgid "Filter by metas"
+msgstr "Filtrer par métas"
+
+#: ../includes/class-wad-products-list.php:241
+msgid "Taxonomies relationship"
+msgstr "Relation entre les taxonomies"
+
+#: ../includes/class-wad-products-list.php:254
+msgid "Taxonomy"
+msgstr "Taxonomie"
+
+#: ../includes/class-wad-products-list.php:281
+msgid "Taxonomies"
+msgstr "Taxonomies"
+
+#: ../includes/class-wad-products-list.php:282
+msgid "Filter by taxonomies (Categories, Tags, Attributes)"
+msgstr "Filtrer par taxonomies (Catégories, Tags et Attributs)"
+
+#: ../includes/class-wad-products-list.php:308
+msgid "Evaluate"
+msgstr "Evaluer"
+
+#: ../includes/class-wad-products-list.php:405
+msgid " result(s) found"
+msgstr " résultat(s) trouvé(s)"
+
+#: ../includes/functions.php:357
+msgid "Not logged in"
+msgstr "Non connecté"
+
+#: ../includes/updaters/class-wad-updater.php:53
+msgid "Downloading package from ORION servers..."
+msgstr "Téléchargement des fichiers à partir des serveurs Orion"
+
+#: ../includes/updaters/class-wad-updater.php:58
+msgid "Error! Can't connect to filesystem"
+msgstr "Erreur! Impossible d’accéder au système de fichiers"
+
+#: ../includes/updaters/class-wad-updater.php:64
+msgid ""
+"To receive automatic updates, license activation is required. Please visit "
+"<a href=\""
+msgstr ""
+"L’activation d’une licence est requise pour recevoir les mises à jour "
+"automatique. Veuillez visiter <a href=« "
+
+#: ../includes/updaters/class-wad-updater.php:87
+#: ../includes/updaters/class-wad-updater.php:91
+msgid "Error! No file found. Please contact the plugin owners."
+msgstr ""
+"Erreur! Fichier non disponible. Veuillez contacter l’auteur de l’extension."
+
+#: ../includes/updaters/class-wad-updater.php:112
+msgid "Error on unzipping package"
+msgstr "Erreur lors de la décompression de l’archive"
+
+#: ../includes/updaters/class-wad-updater.php:114
+msgid "Wrong license key provided."
+msgstr "Clé de licence incorrecte."
+
+#: ../includes/updaters/class-wad-updating-manager.php:166
+msgid "Update Woocommerce All Discounts now."
+msgstr "Mettre à jour Woocommerce All Discount maintenant."
+
+#: ../includes/updaters/class-wad-updating-manager.php:169
+msgid "A license key is needed to update this plugin."
+msgstr "Une licence est requise pour mettre à jour cette extension."
+
+#: ../includes/utils.php:513
+msgid "Add"
+msgstr "Ajouter"
+
+#~ msgid "App ID"
+#~ msgstr "ID App"
+
+#~ msgid "Facebook App ID"
+#~ msgstr "ID App Facebook"
+
+#~ msgid "App Secret"
+#~ msgstr "Clé secrète App"
+
+#~ msgid "Facebook App Secret"
+#~ msgstr "Clé secrète App Facebook"
+
+#~ msgid "Facebook"
+#~ msgstr "Facebook"
+
+#~ msgid "Facebook APP settings"
+#~ msgstr "Paramètres App Facebook"
+
+#~ msgid "Client ID"
+#~ msgstr "ID Client"
+
+#~ msgid "Client Secret"
+#~ msgstr "Clé Secrète"
+
+#~ msgid "Instagram"
+#~ msgstr "Instagram"
+
+#~ msgid "Instagram Client settings"
+#~ msgstr "Paramètres du Client Instagram"
+
+#~ msgid "Twitter Consumer Key"
+#~ msgstr "Clé Client Twitter"
+
+#~ msgid "Twitter Client ID"
+#~ msgstr "ID Client Twitter"
+
+#~ msgid "Twitter Consumer Secret"
+#~ msgstr "Clé Secrète Client Twitter"
+
+#~ msgid "Twitter Client Secret"
+#~ msgstr "Clé Secrète Twitter"
+
+#~ msgid "Social buttons description"
+#~ msgstr "Description des boutons des réseaux sociaux"
+
+#~ msgid ""
+#~ "Description of the social buttons on the cart page to help the customer "
+#~ "understand what to do"
+#~ msgstr ""
+#~ "Descriptions des boutons de réseaux sociaux apparaissant à l’intention du "
+#~ "client sur la page du panier"
+
+#~ msgid "Envato Username"
+#~ msgstr "Nom d’utilisateur Envato"
+
+#~ msgid "Your envato username"
+#~ msgstr "Votre nom d’utilisateur Envato"
+
+#~ msgid "Secret API Key"
+#~ msgstr "Clé Secrète API"
+
+#~ msgid ""
+#~ "You can find your secret api key by following the instructions <a href="
+#~ "\"https://www.youtube.com/watch?v=KnwumvnWAIM\" target=\"blank\">here</a>."
+#~ msgstr ""
+#~ "Vous pouvez trouver votre clé secrète en suivant les instructions <a href="
+#~ "\"https://www.youtube.com/watch?v=KnwumvnWAIM\" target=\"blank\">ici</a>."
+
+#~ msgid "Purchase Code"
+#~ msgstr "Clé de licence"
+
+#~ msgid ""
+#~ "You can find your purchase code by following the instructions <a href="
+#~ "\"https://help.market.envato.com/hc/en-us/articles/202822600-Where-can-I-"
+#~ "find-my-Purchase-Code-\" target=\"blank\">here</a>."
+#~ msgstr ""
+#~ "Vous pouvez trouver votre clé de licence en suivant les instructions <a "
+#~ "href=\"https://help.market.envato.com/hc/en-us/articles/202822600-Where-"
+#~ "can-I-find-my-Purchase-Code-\" target=\"blank\">ici</a>."
+
+#~ msgid "Cache discounts"
+#~ msgstr "Activer le cache"
+
+#~ msgid ""
+#~ "whether or not to store the discounts in the cache to increase the pages "
+#~ "load speed. Cache is valid for 12hours"
+#~ msgstr ""
+#~ "Le stockage dans le cache permet d’améliorer la vitesse de chargement des "
+#~ "pages lorsque les réductions sont active. Valide pour 12heures"
+
+#~ msgid "Welcome to WooCommerce All Discounts"
+#~ msgstr "Bienvenue"
+
+#~ msgid ""
+#~ "Thanks for installing! WooCommerce All Discounts %s is more powerful, "
+#~ "stable and secure than ever before. We hope you enjoy using it."
+#~ msgstr ""
+#~ "Merci de nous faire confiance! WooCommerce All Discounts %s est  plus "
+#~ "puissant, plus stable et sécurisé qu’auparavant. Amusez vous bien!"
+
+#~ msgid "Changelog"
+#~ msgstr "Historique"
+
+#~ msgid "Follow Us"
+#~ msgstr "Suivez nous"
+
+#~ msgid "How to install the demo package?"
+#~ msgstr "Comment installer le package de démonstration?"
+
+#~ msgid "How to set the basic settings?"
+#~ msgstr "Comment définir les réglages de base?"
+
+#~ msgid "How to create a customizable product?"
+#~ msgstr "Comment créer un produit personnalisable?"
+
+#~ msgid "Unable to open file!"
+#~ msgstr "Impossible d’ouvrir le fichier!"
+
+#~ msgid "Previously ordered products count"
+#~ msgstr "Nombre de produits précédemment achetés"
+
+#~ msgid "Previously ordered products"
+#~ msgstr "Produits précédemment achetés"
+
+#~ msgid "If Customer reviewed a product"
+#~ msgstr "Si le client a noté un produit"
+
+#~ msgid "If Customer is following us on Facebook"
+#~ msgstr "Si le client nous suit sur Facebook"
+
+#~ msgid "If Customer is following us on Instagram"
+#~ msgstr "Si le client nous suit sur Instagram"
+
+#~ msgid "If Customer country"
+#~ msgstr "Si le pays du client"
+
+#~ msgid "If Customer shared at least one of the products"
+#~ msgstr "Si client partage au moins un produit"
+
+#~ msgid "Connect to Facebook"
+#~ msgstr "Connexion à Facebook"
+
+#~ msgid "Connect to Instagram"
+#~ msgstr "Connexion à Instragram"
+
+#~ msgid "Percentage"
+#~ msgstr "Pourcentage"
+
+#~ msgid "Fixed amount"
+#~ msgstr "Montant fixe"
+
+#~ msgid "Downloading package from envato market..."
+#~ msgstr "Téléchargement du package d’Envato…"
+
+#~ msgid ""
+#~ "To receive automatic updates license activation is required. Please visit "
+#~ "<a href=\""
+#~ msgstr ""
+#~ "Pour recevoir les mises à jour automatiquement, la licence est "
+#~ "obligatoire. Visitez <a href=\""
+
+#~ msgid "Error! Envato API error"
+#~ msgstr "Erreur de API Envato"
+
+#~ msgid "Download new version from CodeCanyon."
+#~ msgstr "Télécharger la nouvelle version de CodeCanyon"
+
+#~ msgid ""
+#~ "Date from which the discount is applied.<br>Format: <strong>YYYY-MM-DD</"
+#~ "strong>."
+#~ msgstr ""
+#~ "Date à partir de laquelle la réduction sera active.<br>Format: "
+#~ "<strong>YYYY-MM-DD</strong>."
+
+#~ msgid "Date when the discount ends.<br>Format: <strong>YYYY-MM-DD</strong>."
+#~ msgstr ""
+#~ "Date de fin de la réduction.<br>Format: <strong>YYYY-MM-DD</strong>."
+
+#~ msgid "Gifts list"
+#~ msgstr "Liste contenant les cadeaux"

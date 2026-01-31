@@ -1,0 +1,72 @@
+# Translation of Plugins - Preview E-mails for WooCommerce - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - Preview E-mails for WooCommerce - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-05-26 07:07:14+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.0-alpha.11\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - Preview E-mails for WooCommerce - Stable (latest release)\n"
+
+#: includes/Main.php:49
+msgid "Settings"
+msgstr "Настройки"
+
+#: views/form.php:94
+msgid "Submit"
+msgstr "Отправить"
+
+#: views/form.php:65
+msgid "Only use this field if you have particular orders, that are not listed above in the Choose Order Field. Type the Order ID only. Example: 90"
+msgstr "Используйте это поле только в том случае, если у вас есть определенные заказы, которые не указаны выше в поле «Выбор заказа». Введите только ID заказа. Пример: 90"
+
+#: includes/Main.php:138
+msgid "Preview Emails"
+msgstr "Предпросмотр писем"
+
+#: views/form.php:52 views/form.php:62
+msgid "Search Orders"
+msgstr "Поиск заказов"
+
+#. Plugin URI of the plugin
+msgid "https://www.digamberpradhan.com/preview-e-mails-for-woocommerce/"
+msgstr "https://www.digamberpradhan.com/preview-e-mails-for-woocommerce/"
+
+#. Plugin Name of the plugin
+msgid "Preview E-mails for WooCommerce"
+msgstr "Предварительные электронные письма для WooCommerce"
+
+#: includes/Main.php:164
+msgid "Note: E-mails require orders to exist before you can preview them"
+msgstr "Внимание: для просмотра того, как будет выглядеть E-mail, необходимо наличие заказов"
+
+#. Description of the plugin
+msgid "An Extension for WooCommerce that lets you Preview Emails, without having to send them."
+msgstr "Расширение для WooCommerce, которое позволяет просматривать электронные письма, не отправляя их."
+
+#: includes/Main.php:330
+msgid "Back to Admin Area"
+msgstr "Вернуться в админ-панель"
+
+#: views/form.php:72
+msgid "Mail to"
+msgstr "Написано для"
+
+#: views/form.php:32 views/form.php:38
+msgid "Choose Order"
+msgstr "Выбрать заказ"
+
+#: views/form.php:11 views/form.php:15
+msgid "Choose Email"
+msgstr "Выбрать тип E-mail"
+
+#. Author of the plugin
+msgid "Digamber Pradhan"
+msgstr "Digamber Pradhan"
+
+#. Author URI of the plugin
+msgid "https://digamberpradhan.com/"
+msgstr "http://digamberpradhan.com.np/"

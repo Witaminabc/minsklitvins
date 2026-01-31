@@ -1,0 +1,307 @@
+# Translation of Plugins - Advanced Responsive Video Embedder (Rumble, YouTube, Vimeo, HTML5 Video &#8230;) - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - Advanced Responsive Video Embedder (Rumble, YouTube, Vimeo, HTML5 Video &#8230;) - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-05-26 09:08:06+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.0-alpha.7\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - Advanced Responsive Video Embedder (Rumble, YouTube, Vimeo, HTML5 Video &#8230;) - Stable (latest release)\n"
+
+#: php/functions-todo-query-args.php:106
+msgid "Do not show annotations"
+msgstr "Не показывать аннотации"
+
+#: php/functions-todo-query-args.php:177
+msgid "Theme"
+msgstr "Тема"
+
+#: php/functions-todo-query-args.php:174
+msgid "Dark"
+msgstr "Темная"
+
+#: php/functions-todo-query-args.php:168
+msgid "Start"
+msgstr "Начало"
+
+#: php/functions-todo-query-args.php:163
+msgid "Show Info"
+msgstr "Отображать информацию"
+
+#: php/functions-todo-query-args.php:158
+msgid "Related Videos at End"
+msgstr "Похожие видео в конце"
+
+#: php/functions-todo-query-args.php:153
+msgid "playsinline"
+msgstr "playsinline"
+
+#: php/functions-todo-query-args.php:143
+msgid "playerapiid"
+msgstr "playerapiid"
+
+#: php/functions-todo-query-args.php:138
+msgid "Origin"
+msgstr "Источник"
+
+#: php/functions-todo-query-args.php:133
+msgid "Modestbranding"
+msgstr "Ограничение брендинга"
+
+#: php/functions-todo-query-args.php:128
+msgid "Loop"
+msgstr "Цикличность"
+
+#: php/functions-todo-query-args.php:123
+msgid "List Type"
+msgstr "Вид списка"
+
+#: php/functions-todo-query-args.php:121
+msgid "User Uploads"
+msgstr "Загрузки пользователя"
+
+#: php/functions-todo-query-args.php:120
+msgid "Search"
+msgstr "Поиск"
+
+#: php/functions-todo-query-args.php:108
+msgid "iv_load_policy"
+msgstr "iv_load_policy"
+
+#: php/functions-todo-query-args.php:105
+msgid "Show annotations"
+msgstr "Отображать аннотации"
+
+#: php/functions-todo-query-args.php:99 php/functions-todo-query-args.php:113
+msgid "Language???"
+msgstr "Язык???"
+
+#: php/functions-todo-query-args.php:94
+msgid "Fullscreen"
+msgstr "Во весь экран"
+
+#: php/functions-todo-query-args.php:89
+msgid "End"
+msgstr "Конец"
+
+#: php/functions-todo-query-args.php:84
+msgid "JavaScript API"
+msgstr "JavaScript API"
+
+#: php/functions-todo-query-args.php:79
+msgid "disablekb"
+msgstr "disablekb"
+
+#: php/functions-todo-query-args.php:74
+msgid "Controls"
+msgstr "Управление"
+
+#: php/functions-todo-query-args.php:72
+msgid "Yes load after click"
+msgstr "Да, загружать после клика"
+
+#: php/functions-todo-query-args.php:64
+msgid "Color"
+msgstr "Цвет"
+
+#: php/functions-todo-query-args.php:62
+msgid "White"
+msgstr "Белый"
+
+#: php/functions-todo-query-args.php:61
+msgid "Red"
+msgstr "Красный"
+
+#: php/functions-settings.php:775 php/functions-todo-query-args.php:60
+#: php/functions-todo-query-args.php:69 php/functions-todo-query-args.php:104
+#: php/functions-todo-query-args.php:118 php/functions-todo-query-args.php:173
+msgid "Default"
+msgstr "По умолчанию"
+
+#: php/functions-todo-query-args.php:55
+msgid "cc_load_policy"
+msgstr "cc_load_policy"
+
+#: php/functions-todo-query-args.php:45
+msgid "Autohide"
+msgstr "Автоматически скрывать"
+
+#: php/functions-todo-query-args.php:32
+msgid "Byline"
+msgstr "Автор"
+
+#: php/functions-todo-query-args.php:31
+msgid "Badge"
+msgstr "Бейдж"
+
+#: php/functions-todo-query-args.php:175
+msgid "Light"
+msgstr "Светлый"
+
+#: php/functions-todo-query-args.php:119 php/functions-todo-query-args.php:148
+msgid "Playlist"
+msgstr "Плейлист"
+
+#: php/functions-settings.php:459
+msgid "Right"
+msgstr "Справа"
+
+#. Author URI of the plugin
+msgid "https://nextgenthemes.com"
+msgstr "https://nextgenthemes.com"
+
+#: php/functions-html-output.php:320 php/functions-settings.php:41
+msgid "ARVE"
+msgstr "ARVE"
+
+#: php/functions-shortcode-args.php:295
+msgid "Not a valid thumbnail URL or Media ID given"
+msgstr "Предоставленная ссылка изображения для миниатюры или Media ID указана неверно"
+
+#: php/functions-shortcode-args.php:287
+msgid "No attachment with that ID"
+msgstr "Вложения для данного ID отсутствуют"
+
+#: php/functions-settings.php:586
+msgid "Parameters"
+msgstr "Параметры"
+
+#: php/functions-settings.php:577
+msgid "Aspect Ratio"
+msgstr "Вид пропорции изображения"
+
+#: php/functions-settings.php:572
+msgid "In px, Needed! Must be 100+ to work."
+msgstr "Значение должно быть в пикселях и больше 100."
+
+#: php/functions-settings.php:315
+msgid "Upload Date"
+msgstr "Дата загрузки"
+
+#: php/functions-settings.php:301
+msgid "Description"
+msgstr "Описание"
+
+#: php/functions-settings.php:287
+msgid "Title"
+msgstr "Заголовок"
+
+#: php/functions-settings.php:371 php/functions-settings.php:372
+msgid "Select Image"
+msgstr "Выберите изображение"
+
+#: php/functions-settings.php:468
+msgid "Shows a small 'ARVE' link below the videos. Be the most awesome person and help promoting this plugin."
+msgstr "Вы можете помочь в распространении информации об этом плагине включив отображение короткой ссылки \"ARVE\" под воспроизводимым видео."
+
+#: php/functions-settings.php:458
+msgid "Left"
+msgstr "Слева"
+
+#: php/functions-settings.php:438 php/functions-settings.php:457
+#: php/functions-todo-query-args.php:70
+msgid "None"
+msgstr "Отсутствует"
+
+#: php/functions-settings.php:453
+msgid "Alignment"
+msgstr "Выравнивание"
+
+#: php/functions-settings.php:272
+msgid "Video URL / iframe Embed Code"
+msgstr "Ссылка на видео / iframe Embed Code"
+
+#: php/functions-settings.php:465
+msgid "ARVE Link"
+msgstr "Поддержать ARVE"
+
+#: php/Common/Admin/functions-settings.php:127
+msgid "Upload Image"
+msgstr "Загрузить изображение"
+
+#. Author of the plugin
+msgid "Nicolas Jonas"
+msgstr "Nicolas Jonas"
+
+#. Description of the plugin
+msgid "Easy responsive video embeds via URL (like WordPress) or Shortcodes. Supports almost anything you can imagine."
+msgstr "Встраивайте с лёгкостью ваши видео с помощью ссылок (как в WordPress) или коротких кодов. Мы осуществили поддержку практически любой функции, которую вы можете себе представить."
+
+#. Plugin Name of the plugin
+#: php/Admin/functions-shortcode-creator.php:11
+msgid "ARVE Advanced Responsive Video Embedder"
+msgstr "ARVE Advanced Responsive Video Embedder"
+
+#: php/functions-html-output.php:319
+msgid "Powered by ARVE Advanced Responsive Video Embedder WordPress plugin"
+msgstr "Встроено с помощью плагина WordPress ARVE Advanced Responsive Video Embedder"
+
+#. Translators: Alignment
+#: php/functions-shortcode-args.php:244
+msgid "Align <code>%s</code> not valid"
+msgstr "Выравнивание <code>%s</code> не верно"
+
+#: php/functions-settings.php:333
+msgid "Normal"
+msgstr "Обычный"
+
+#: php/functions-settings.php:368 build/block.js:1
+msgid "Thumbnail"
+msgstr "Миниатюра"
+
+#: php/functions-settings.php:460
+msgid "Center"
+msgstr "По центру"
+
+#: php/functions-settings.php:329
+msgid "Mode"
+msgstr "Режим"
+
+#: php/Admin/functions-admin.php:214 php/Admin/functions-admin.php:221
+msgid "No"
+msgstr "Нет"
+
+#: php/Admin/functions-admin.php:210 php/Admin/functions-admin.php:225
+#: php/functions-todo-query-args.php:71
+msgid "Yes"
+msgstr "Да"
+
+#: php/functions-settings.php:23
+msgid "Debug Info"
+msgstr "Отладочная информация"
+
+#: php/functions-settings.php:21
+msgid "URL Parameters"
+msgstr "Параметры ссылки"
+
+#: php/functions-settings.php:570
+msgid "Align Maximal Width"
+msgstr "Максимальная ширина при выравнивании"
+
+#: php/functions-settings.php:488
+msgid "Maximal Width"
+msgstr "Максимальная ширина"
+
+#: php/functions-settings.php:481 php/functions-todo-query-args.php:30
+#: php/functions-todo-query-args.php:50
+msgid "Autoplay"
+msgstr "Автозапуск"
+
+#: php/Admin/functions-admin.php:181
+msgid "Donate"
+msgstr "Поддержать разработку"
+
+#: php/Admin/functions-admin.php:175
+msgid "Buy Pro Addon"
+msgstr "Купить ПРО версию"
+
+#: php/Admin/functions-admin.php:131 php/Admin/functions-admin.php:187
+msgid "Settings"
+msgstr "Настройки"
+
+#: php/Admin/functions-admin.php:312
+msgid "Advanced Responsive Video Embedder Settings"
+msgstr "Настройки Advanced Responsive Video Embedder"
